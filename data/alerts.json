@@ -1,6 +1,631 @@
 {
- "updated": "2026-12-14T22:06:14.895644+00:00",
+ "updated": "2026-12-15T16:00:13.754372+00:00",
  "alerts": [
+  {
+   "id": "tg:presstv/218992",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "▶️ Gaza continues to reel from Israeli attacks as Palestinian nurse Hamam Eid succumbs to injuries sustained in a missile strike on the Nuseirat refugee camp.\n\n@PressTV",
+   "url": "https://t.me/presstv/218992",
+   "time": "2026-12-15T15:55:19+00:00",
+   "keywords": [
+    "strike",
+    "attack",
+    "missile"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:ClashReport/110554",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Trump:\n\nIran shot 11 missiles toward our aircraft carrier.\n\nWe destroyed them all.\n\nThat's impossible to believe.",
+   "url": "https://t.me/ClashReport/110554",
+   "time": "2026-12-15T15:46:45+00:00",
+   "keywords": [
+    "missile",
+    "carrier"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135321",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "הנשיא טראמפ על ראש הממשלה גדי איזנקוט:\n\nאני חושב שאיזנקוט יגיע בשבוע הבא. נסתדר איתו מצוין.\n\nראש הממשלה החדש של ישראל לא יאפשר לאיראן להשיג נשק גרעיני.\n\nמבחינה זו אין הבדל בינו לבין נתניהו.\n\n2 תגובות",
+   "url": "https://t.me/abualiexpress/135321",
+   "time": "2026-12-15T15:43:26+00:00",
+   "keywords": [
+    "איראן"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ1ZIQTdvTU5PVlNPVzJ1am1sNGV5UGdBenNxTEFxME5JbVh3ZUxIXzFTSTkydE1XU2VZa2pSc0ViVWwyNGo4RTg5SUMweWdodkR0eGJHNFV4c2YzM1BlMUktekc0UThzbXoxRW03ZlJKLU00NzMybEtqRFFTRFNidGlUbnljdlhVY0ZydUkzMy03MHBDaFd6cDdDMjFONGFNMTZGb1d0bWhnRVBXNGx6WDdDVEUxVGloVktIWHhHUTRMRmg4aElWN3E0ckVJMWdoTTJfNU8xWWZzdnM?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran’s Security Chief Pledges Strikes on Any Military Base Used by U.S. or Israel to Attack Iran - Democracy Now! — Iran’s Security Chief Pledges Strikes on Any Military Base Used by U.S. or Israel to Attack Iran  Democracy Now!",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ1ZIQTdvTU5PVlNPVzJ1am1sNGV5UGdBenNxTEFxME5JbVh3ZUxIXzFTSTkydE1XU2VZa2pSc0ViVWwyNGo4RTg5SUMweWdodkR0eGJHNFV4c2YzM1BlMUktekc0UThzbXoxRW03ZlJKLU00NzMybEtqRFFTRFNidGlUbnljdlhVY0ZydUkzMy03MHBDaFd6cDdDMjFONGFNMTZGb1d0bWhnRVBXNGx6WDdDVEUxVGloVktIWHhHUTRMRmg4aElWN3E0ckVJMWdoTTJfNU8xWWZzdnM?oc=5",
+   "time": "2026-12-15T15:21:54+00:00",
+   "keywords": [
+    "strike",
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeWNrazRkZGRhdm5zV0dqdV9FQktpZ29wYUctRnJ0TURxVXl2VGZXaW5TMUF1STB1QWZSN2ZJdGh3R1dzbTNremVyaWpSUnlnd291ZzRMQnB4N0JkZEFDMFU2Qmc5S1lFZXJlckxfekxZeHotX1EwdDZQZ0hCbkE0a3BQQVkxdDVId2k3LTFfQVV6WGMwNnVVaEt5S1dSdTFneG9QMnVHaDE2cjdhVXdEczJRX1dUOTZ6Y2NDa29pZktDSHpVc1g5eWVXTHFWbl9DVHQxV0daSjFNVWY0NmpmVGVPcGdTel9YUUdPVzlWN3ltNkZldVhN0gH8AUFVX3lxTE5VTDhFblBpZWJ0YXJ6c0Ytb3JuZDFzMi1FQmkzRWI0VFZRaFhORDdYaVNELVZaTHczcHJXUjVMemkzbG5xeVV3bGpoVjZna2lvZ0lXZDMxcUltWjdHMk9LbWZHeXpRZ0JDbGFpVEU2bVNfM0Y2RHozNUVYQjNwTGZMVEY2V3dzTTBocXRsSk54Wm1pZ29LTzF5R3VualdtdlhxN3FGQ0lTVU82UkwyWlg1MHFVRmNpSnNEdVNuMDBQbEJtcWRqbzdHQ3pITUxZeEtiVDBVVlNaUjNCTURRbDZoV3VHMW9rTGZ1a1YxX0stRXItcVVqakh2bldYRg?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "'Wherever U.S. Aircraft Take Off, We Will Strike': Iran Issues Warning To America & Israel - The Times of India — 'Wherever U.S. Aircraft Take Off, We Will Strike': Iran Issues Warning To America & Israel  The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeWNrazRkZGRhdm5zV0dqdV9FQktpZ29wYUctRnJ0TURxVXl2VGZXaW5TMUF1STB1QWZSN2ZJdGh3R1dzbTNremVyaWpSUnlnd291ZzRMQnB4N0JkZEFDMFU2Qmc5S1lFZXJlckxfekxZeHotX1EwdDZQZ0hCbkE0a3BQQVkxdDVId2k3LTFfQVV6WGMwNnVVaEt5S1dSdTFneG9QMnVHaDE2cjdhVXdEczJRX1dUOTZ6Y2NDa29pZktDSHpVc1g5eWVXTHFWbl9DVHQxV0daSjFNVWY0NmpmVGVPcGdTel9YUUdPVzlWN3ltNkZldVhN0gH8AUFVX3lxTE5VTDhFblBpZWJ0YXJ6c0Ytb3JuZDFzMi1FQmkzRWI0VFZRaFhORDdYaVNELVZaTHczcHJXUjVMemkzbG5xeVV3bGpoVjZna2lvZ0lXZDMxcUltWjdHMk9LbWZHeXpRZ0JDbGFpVEU2bVNfM0Y2RHozNUVYQjNwTGZMVEY2V3dzTTBocXRsSk54Wm1pZ29LTzF5R3VualdtdlhxN3FGQ0lTVU82UkwyWlg1MHFVRmNpSnNEdVNuMDBQbEJtcWRqbzdHQ3pITUxZeEtiVDBVVlNaUjNCTURRbDZoV3VHMW9rTGZ1a1YxX0stRXItcVVqakh2bldYRg?oc=5",
+   "time": "2026-12-15T15:21:01+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14106",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "Shin ✓  @hey_itsmyturn\n\nUAV activity, Jask\n\n18:40 local | 1510Z\nHormozgan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/GhoDuTrGwSzo2dAdIb3nnBlO\n\nترجمه خودکار فارسی\n\nفعالیت پهپادی، جاسک\n\n۱۸:۴۰ به وقت محلی | 1510Z (۱۸:۴۰ به وقت تهران)\nاستان هرمزگان، ایران\n\n[پست با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/GhoDuTrGwSzo2dAdIb3nnBlO\n\n𝕏  ·  @shin_persian",
+   "url": "https://t.me/shin_persian/14106",
+   "time": "2026-12-15T15:14:54+00:00",
+   "keywords": [
+    "پهپاد"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14105",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "Shin ✓  @hey_itsmyturn\n\nUAV activity over Jask.\n\n18:38 local | 1508Z\nHormozgan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/aEi-7oOAf-TK4vzOrz7QFPJQ\n\nترجمه خودکار فارسی\n\nفعالیت پهپادی بر فراز جاسک.\n\n۱۸:۳۸ به وقت محلی | 1508Z (۱۸:۳۸ به وقت تهران)\nاستان هرمزگان، ایران\n\n[ارسال با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/aEi-7oOAf-TK4vzOrz7QFPJQ\n\n𝕏  ·  @shin_persian",
+   "url": "https://t.me/shin_persian/14105",
+   "time": "2026-12-15T15:11:26+00:00",
+   "keywords": [
+    "پهپاد"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14104",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "Shin ✓  @hey_itsmyturn\n\nMissile launched toward the sea.\n\n18:37 local | 1507Z\nJask, Hormozgan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/ta-nl7rR44-MmQlG8Y5Lddch\n\nترجمه خودکار فارسی\n\nموشکی به سوی دریا شلیک شد.\n\n۱۸:۳۷ به وقت محلی | 1507Z (۱۸:۳۷ به وقت تهران)\nجاسک، استان هرمزگان، ایران\n\n[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/ta-nl7rR44-MmQlG8Y5Lddch\n\n𝕏  ·  @shin_persian",
+   "url": "https://t.me/shin_persian/14104",
+   "time": "2026-12-15T15:09:27+00:00",
+   "keywords": [
+    "missile",
+    "موشک"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Gaza’s conjoined newborn twins need urgent evacuation — Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
+   "time": "2026-12-15T15:02:43+00:00",
+   "keywords": [
+    "evacuat"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135318",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "נשיא איראן מסעוד פזשכיאן חוסך באנרגיה: הולך למשרד ברגל במקום בכלי תחבורה.\n\nתגובה אחת",
+   "url": "https://t.me/abualiexpress/135318",
+   "time": "2026-12-15T14:59:01+00:00",
+   "keywords": [
+    "איראן"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/371605",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "دونالد ترامپ ضمن دفاع از حمله به جمهوری اسلامی، از تمایل به توافق برای پایان جنگ گفت. رهبران منطقه نیز بر امنیت تنگه هرمز و باب‌المندب و کاهش تنش‌ها تاکید کردند.\nجزییات بیشتر با مریم رحمتی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
+   "url": "https://t.me/IranintlTV/371605",
+   "time": "2026-12-15T14:58:57+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14103",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "Shin ✓  @hey_itsmyturn\n\nMissile launch toward the sea near Jask.\n\n17:44 local | 1414Z\nHormozgan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/kl_9oq5JsFr95zKfxGF5rqBq\n\nترجمه خودکار فارسی\n\nپرتاب موشک به سمت دریا در نزدیکی جاسک.\n\n۱۷:۴۴ به وقت محلی | 1414Z (۱۷:۴۴ به وقت تهران)\nاستان هرمزگان، ایران\n\n[پست با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/kl_9oq5JsFr95zKfxGF5rqBq\n\n𝕏  ·  @shin_persian",
+   "url": "https://t.me/shin_persian/14103",
+   "time": "2026-12-15T14:16:47+00:00",
+   "keywords": [
+    "missile",
+    "موشک"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135315",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "תקיפה ברצועת עזה:\n\nהרוג ושלושה פצועים בתקיפת כטב\"מ ישראלי לפני זמן קצר על רכב בכניסה למחנה הפליטים אלמע'אזי במרכז רצועת עזה (על ציר צלאח א-דין).\n\nשם ההרוג: השאם אבו אלחצין.\n\nהרוג ראשון להיום ברצועה כתוצאה מתקיפות צה\"ל.\n\nכדי להגיב לכתבה לחצו כאן",
+   "url": "https://t.me/abualiexpress/135315",
+   "time": "2026-12-15T13:52:34+00:00",
+   "keywords": [
+    "תקיפה"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/297636",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻محمدباقر قالیباف به برد کوپر، فرمانده ستاد فرماندهی مرکزی آمریکا (سنتکام)، طعنه زد که برنامه‌اش برای جنگ با ایران مثل «سناریوهای نتفلیکس» بود.\n\nرئیس مجلس ایران در پیامی به زبان انگلیسی در ایکس نوشت آقای کوپر پیش از جنگ در حال برنامه‌ریزی برای برگزاری «مراسم تسلیم ایران» روی ناو هواپیمابر آبراهام لینکلن بود اما در میانه جنگ امیدوار بود خلبان اف-۱۶ سرنگون‌شده «مرده باشد» تا به اسارت ایران درنیاید.\n\nآقای قالیباف گفت برد کوپر پیش از آغاز نبرد «از قبل مدالِ من جنگ را بردم را به خودش اعطا کرده بود.» او همچنین تصویری طنزآمیز یا میم منتشر کرد که فرمانده سنتکام را در حال اعطای مدال به خودش نشان می‌دهد",
+   "url": "https://t.me/bbcpersian/297636",
+   "time": "2026-12-15T13:44:44+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43326",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "سماع دوي انفجار قرب جزيرة قشم الإيرانية",
+   "url": "https://t.me/Alibk3/43326",
+   "time": "2026-12-15T13:16:40+00:00",
+   "keywords": [
+    "انفجار"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMigwFBVV95cUxPM3R2QVlZQVhmV1FEblpBNFBwQWs0RFJFQ1FtLVV3c2dHVGZzVEMzZFd1clk5MWt1V2ZaTnNwdXFCd2ZQdkpmelRvTVFxdGUzcG9jWlhNM2FLNHlVWjk1MGV4ZEVxOEtUek5CSkpneWtmR0dDN01Udmp6NjFHeWJ0MnhVb9IBiAFBVV95cUxPdlRodmZ6cm9wTzJXenYtT3B6djZienA4UFZabXJWNWZMSUJkWG80RGVBU2s1bXB1VzBObXEzZXJCTmxTN0NEeGpXckk0d3VCUDhnODFFSGJWcHl2SzJjYjNZaEJJaURYOVVUd0pXLXRRbVExdWdnMVU0MXVaeWlKc3FNSVBhT2xS?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran-US tensions simmer as Qatari tanker hit in Hormuz - The New Arab — Iran-US tensions simmer as Qatari tanker hit in Hormuz  The New Arab",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM3R2QVlZQVhmV1FEblpBNFBwQWs0RFJFQ1FtLVV3c2dHVGZzVEMzZFd1clk5MWt1V2ZaTnNwdXFCd2ZQdkpmelRvTVFxdGUzcG9jWlhNM2FLNHlVWjk1MGV4ZEVxOEtUek5CSkpneWtmR0dDN01Udmp6NjFHeWJ0MnhVb9IBiAFBVV95cUxPdlRodmZ6cm9wTzJXenYtT3B6djZienA4UFZabXJWNWZMSUJkWG80RGVBU2s1bXB1VzBObXEzZXJCTmxTN0NEeGpXckk0d3VCUDhnODFFSGJWcHl2SzJjYjNZaEJJaURYOVVUd0pXLXRRbVExdWdnMVU0MXVaeWlKc3FNSVBhT2xS?oc=5",
+   "time": "2026-12-15T13:11:34+00:00",
+   "keywords": [
+    "tanker"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14102",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "Shin ✓  @hey_itsmyturn\n\nMissile launch toward the sea near Jask.\n\n16:31 local | 1301Z\nHormozgan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/pjKisY1slv98xtMujscjKc1h\n\nترجمه خودکار فارسی\n\nشلیک موشک به سوی دریا در نزدیکی جاسک.\n\n۱۶:۳۱ به وقت محلی | 1301Z (۱۶:۳۱ به وقت تهران)\nاستان هرمزگان، ایران\n\n[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/pjKisY1slv98xtMujscjKc1h\n\n𝕏  ·  @shin_persian",
+   "url": "https://t.me/shin_persian/14102",
+   "time": "2026-12-15T13:03:38+00:00",
+   "keywords": [
+    "missile",
+    "موشک"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14099",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "Shin ✓  @hey_itsmyturn\n\nMissiles launched again.\n\n16:04 local | 1234Z\nJask, Hormozgan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/bCUQ17adVee1BCml82OSxvYn\n\nترجمه خودکار فارسی\n\nموشک‌ها دوباره شلیک شدند.\n\n۱۶:۰۴ به وقت محلی | 1234Z (۱۶:۰۴ به وقت تهران)\nجاسک، استان هرمزگان، ایران\n\n[ارسال با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/bCUQ17adVee1BCml82OSxvYn\n\n𝕏  ·  @shin_persian",
+   "url": "https://t.me/shin_persian/14099",
+   "time": "2026-12-15T12:36:50+00:00",
+   "keywords": [
+    "missile",
+    "موشک"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/297630",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻سخنگوی قوه قضائیه ایران غرق‌شدن کشتی «مروارید دریا» در دریای خزر را ناشی از «خطای انسانی» دانست.\n\nعلی کاظمی در نشست خبری هفتگی در تهران گفت دو پرونده قضائی با موضوع بی‌احتیاطی و بی‌مبالاتی در هدایت وسیله نقلیه موتوری دریایی منجر به فوت تشکیل شده است.\n\nاو گفت: «در شب حادثه هوا طوفانی می‌شود و موج‌هایی تا ارتفاع پنج متر بالا می‌رود. چون نیمه شب بوده، ملوان‌های کشتی در خواب بودند. سه نفر که بیدار بودند به دریا می‌زنند و خود را نجات می‌دهند. متاسفانه سه ملوان هم فوت می‌کنند و اجساد آنها پیدا می‌شود.»\n\nبه گفته آقای کاظمی، «ظاهرا ناخدا کاری نتوانسته انجام دهد. موتور کشتی خاموش بوده و کشتی در عرض چن",
+   "url": "https://t.me/bbcpersian/297630",
+   "time": "2026-12-15T11:51:39+00:00",
+   "keywords": [
+    "تخلیه"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43324",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "هجوم بطائرة مسيّرة يمنية على مقر خفر السواحل التابع للقوات الموالية للسعودية في مدينة عدن.",
+   "url": "https://t.me/Alibk3/43324",
+   "time": "2026-12-15T11:28:19+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135310",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "מחסן רזאאי, מזכיר המועצה העליונה לביטחון לאומי של איראן באיום לעבר ראש הממשלה אייזנקוט:  \"אם יתקוף באיראן נביא להפלת ממשלתו בתוך פחות מכמה חודשים.\"  ## עוד הוסיף רזאאי בראיון כי איראן החלה בפעולות לשבירת המצור האמריקאי וסיכולו - ובכלל זה ניתנה הוראה לתקוף…",
+   "url": "https://t.me/abualiexpress/135310",
+   "time": "2026-12-15T11:12:01+00:00",
+   "keywords": [
+    "איראן"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135309",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "שרת החוץ של האיחוד האירופאי קאיה קאלאס במסיבת העיתונאים עם שר החוץ יאיר לפיד:\n\n1. על הממשלה הקודמת ואיו\"ש: הממשלה החדשה בישראל מעוניינת בשינוי, ובהתנערות מהמדיניות הקיצונית של הממשלה הקודמת.\nישראל היא דמוקרטיה תוססת. עם זאת, חלק מצעדי המדיניות שננקטו לאחרונה בגדה המערבית מעוררים דאגה ויש לטפל בהם.\n2. על המצב בעזה: מר לפיד, אתה עצמך אמרת ביום ראשון שהסבל בעזה הוא טרגדיה אנושית שאינה תורמת לביטחון ישראל. אני מסכימה איתך.\nהאיחוד האירופי מוכן לעבוד עם ישראל כדי להבטיח שסיוע רב יותר יגיע למי שזקוקים לו.\n\n\n3. על הגברת הסיוע הישראלי לאוקראינה: \nשיתוף הפעולה הצבאי בין רוסיה לאיראן ממחיש עד כמה ביטחונה",
+   "url": "https://t.me/abualiexpress/135309",
+   "time": "2026-12-15T10:56:01+00:00",
+   "keywords": [
+    "איראן"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMijwFBVV95cUxONVpGdFVwcTR3UVJidHdON2xaZ2Q4MHJYMFZsZ0hwYlVNRC03aXJUQjd0NmhCMV9zbDZfRHp5MlpiTGNyclZ4WFRlSHoxZkp4YWhzNkRGdC14YVFDUkFlU2tfVW00eFh1emV1UUU5SV9LUzhINWlYUnRUSUhQZ2tNaUtvai0tR3kxVzJ5OHlwcw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran says 2 more oil tankers struck mines east of Hormuz - Muslim Network TV — Iran says 2 more oil tankers struck mines east of Hormuz  Muslim Network TV",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONVpGdFVwcTR3UVJidHdON2xaZ2Q4MHJYMFZsZ0hwYlVNRC03aXJUQjd0NmhCMV9zbDZfRHp5MlpiTGNyclZ4WFRlSHoxZkp4YWhzNkRGdC14YVFDUkFlU2tfVW00eFh1emV1UUU5SV9LUzhINWlYUnRUSUhQZ2tNaUtvai0tR3kxVzJ5OHlwcw?oc=5",
+   "time": "2026-12-15T10:44:01+00:00",
+   "keywords": [
+    "tanker"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMib0FVX3lxTE13aU5NdWQ0VlFBcERLUFNWMnRnSjlXd3lTLVpoeWJQVTc4QlpzNUM4WE56endjUGNxOEhfQjdqbzZXcXByTmlCelFiTEJOUlpNXzBWM0hwYldvcWg3UkxvU0VESUpCQlNzSURHOHMxcw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran Says It Ordered Forces to Strike US Warships to Break Blockade - The Defense Post — Iran Says It Ordered Forces to Strike US Warships to Break Blockade  The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13aU5NdWQ0VlFBcERLUFNWMnRnSjlXd3lTLVpoeWJQVTc4QlpzNUM4WE56endjUGNxOEhfQjdqbzZXcXByTmlCelFiTEJOUlpNXzBWM0hwYldvcWg3UkxvU0VESUpCQlNzSURHOHMxcw?oc=5",
+   "time": "2026-12-15T10:35:23+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMivgJBVV95cUxPbGRSTzAtal9UaWRlcTJ3ZHNfczItMXlBYnQydE84S0lXQlFuWGZra3lzdVNGbnZnM3k2Z2dGUlh3V1hBS21WbkFJZ2I3ZTY0SU9Ob1BVNXZYbHBsZUVaLV9PTTdBc0JhRkJ4N0VkaURQM0NCMVhva0UwbExBbDM5ZEJ3eVpwY1hlOGMtYnhZczAyMU5DTUx5NmJ4bFlOcW1pbGk5eTUtZV9kaHg5anV1Q0RDRWVhdnQwT21ZeGFuSE9nTGdmbGU5cEhtZFJReHFTUVVQLTF3b3Y2NnVHOW1uTy1CM3lUb3FzVy1mX3lMY0MyY2lJWkVpUHU4aXd2M3lqbGJmcUZ2QmxleEh2cUtaYS05amlEY3pabjRqRlVaMFN5anVtZ05ScVhUVVBwckc2dkJOQmhpTDM4ZXJZbHc?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "ايران تصعّد.. ترامب: ربما ننتقل لـ«الهجوم» وننهي الأمر برمّته - عين ليبيا — ايران تصعّد.. ترامب: ربما ننتقل لـ«الهجوم» وننهي الأمر برمّته  عين ليبيا",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPbGRSTzAtal9UaWRlcTJ3ZHNfczItMXlBYnQydE84S0lXQlFuWGZra3lzdVNGbnZnM3k2Z2dGUlh3V1hBS21WbkFJZ2I3ZTY0SU9Ob1BVNXZYbHBsZUVaLV9PTTdBc0JhRkJ4N0VkaURQM0NCMVhva0UwbExBbDM5ZEJ3eVpwY1hlOGMtYnhZczAyMU5DTUx5NmJ4bFlOcW1pbGk5eTUtZV9kaHg5anV1Q0RDRWVhdnQwT21ZeGFuSE9nTGdmbGU5cEhtZFJReHFTUVVQLTF3b3Y2NnVHOW1uTy1CM3lUb3FzVy1mX3lMY0MyY2lJWkVpUHU4aXd2M3lqbGJmcUZ2QmxleEh2cUtaYS05amlEY3pabjRqRlVaMFN5anVtZ05ScVhUVVBwckc2dkJOQmhpTDM4ZXJZbHc?oc=5",
+   "time": "2026-12-15T10:20:53+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMisANBVV95cUxOYmY0ZzNWOGRZLXUwal9qc3Fwenk1cWNrcWxZUmdNR3JOUGhRdmE3RTgxYWRjZkdJS2d4U2o3ZDExRThWcE1GRXRacHpOUWtrb25NRVV4V2VORUZmNVg5Z2VSS1dGTUE4eGJqekNsZ0Jac0pNUmliVnpMY3BNMDQ0cnFsbERkWTZZeU5NTEQ2UTVUZWtWbjNucEs3Z3BTbmxEVEhYWm9PVlJqQVE3T05vcnRyMVJFd1JMMHZfVVppRkFtWXRlNzVzLW5sYzliQjdIVGo3UTlMQXRraVdZa1IxTnJjU2ttSHNsNUxncTZFelZYdXAtQkJJX3dFNU1SbUlrX3hsNFBwaEhwVkhUTGpZOGJsUnliS0JjbG5OT3BmWWhDUjFuaFVkNlMyTGdqcko4SmlPbHY4SXBKMG9jMTZERk5FUFhDSEhDbE93N3NSdlc4Qm45MVVpYllrQTREWkQ2RllIQURYUXpGdERqLUI0NHNXZjgzZUpSWGNIQU9xb3R4NVB0QnBpdUJMYUdVN3E1VVd6YjZNdHhjd1V5TEt5Y1kwaVBJSHB1am02VmlNMHU?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "عقوبات أوروبية على إيران إثر هجوم على ثلاجات في فرنسا - العربي الجديد — عقوبات أوروبية على إيران إثر هجوم على ثلاجات في فرنسا  العربي الجديد",
+   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxOYmY0ZzNWOGRZLXUwal9qc3Fwenk1cWNrcWxZUmdNR3JOUGhRdmE3RTgxYWRjZkdJS2d4U2o3ZDExRThWcE1GRXRacHpOUWtrb25NRVV4V2VORUZmNVg5Z2VSS1dGTUE4eGJqekNsZ0Jac0pNUmliVnpMY3BNMDQ0cnFsbERkWTZZeU5NTEQ2UTVUZWtWbjNucEs3Z3BTbmxEVEhYWm9PVlJqQVE3T05vcnRyMVJFd1JMMHZfVVppRkFtWXRlNzVzLW5sYzliQjdIVGo3UTlMQXRraVdZa1IxTnJjU2ttSHNsNUxncTZFelZYdXAtQkJJX3dFNU1SbUlrX3hsNFBwaEhwVkhUTGpZOGJsUnliS0JjbG5OT3BmWWhDUjFuaFVkNlMyTGdqcko4SmlPbHY4SXBKMG9jMTZERk5FUFhDSEhDbE93N3NSdlc4Qm45MVVpYllrQTREWkQ2RllIQURYUXpGdERqLUI0NHNXZjgzZUpSWGNIQU9xb3R4NVB0QnBpdUJMYUdVN3E1VVd6YjZNdHhjd1V5TEt5Y1kwaVBJSHB1am02VmlNMHU?oc=5",
+   "time": "2026-12-15T09:39:37+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:idfofficial/19615",
+   "kind": "tg",
+   "src": "idfofficial",
+   "text": "IDF: Overnight (Tuesday), IDF soldiers apprehended a suspect affiliated with the Hamas terrorist organization in the area of Nablus.\n\nFollowing his apprehension, the detainee suddenly collapsed. IDF medical personnel performed extensive life-saving resuscitation efforts, successfully restoring his pulse.\n\nShortly afterward, the detainee was transferred to the Palestinian Red Crescent, which evacuated him to a hospital in the Nablus area for further medical treatment.\n\nThe incident is under review, and its findings will be presented to the relevant authorities.",
+   "url": "https://t.me/idfofficial/19615",
+   "time": "2026-12-15T09:33:50+00:00",
+   "keywords": [
+    "evacuat"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVXI3UmpBeG5BRVljb3hZeHB5OTVNMVU1WmltMWIxbnIzTUhWUU5PbXQ2SnpnMEJSMW1mMUJUMGx6RzljMjF3SFRzY0JtU2llMWxRQ0FmbTF6eDcyXzBPSDhsMTBuS2FQV1pwV3JqbFVWS2Z0R0hTWEpXNnlUUmpqMGwyVjFUcEdSaDU5RC1CcWhDQUwzN0RjeElfU0RFREF3dENVenUwVTA?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Guterres said US attacks on Iran and Israel’s Gaza campaign undermined international law - ABNA English — Guterres said US attacks on Iran and Israel’s Gaza campaign undermined international law  ABNA English",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVXI3UmpBeG5BRVljb3hZeHB5OTVNMVU1WmltMWIxbnIzTUhWUU5PbXQ2SnpnMEJSMW1mMUJUMGx6RzljMjF3SFRzY0JtU2llMWxRQ0FmbTF6eDcyXzBPSDhsMTBuS2FQV1pwV3JqbFVWS2Z0R0hTWEpXNnlUUmpqMGwyVjFUcEdSaDU5RC1CcWhDQUwzN0RjeElfU0RFREF3dENVenUwVTA?oc=5",
+   "time": "2026-12-15T09:22:00+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEhla1NJNTdnVGhVUW91ZW56V3pTaEdLY19RS2dKNldKNmtndkxnSkZsLU9kTnRjX2FGOEV3bmhOLTBkNjA1MFNCbmlUczRVb25PMEEyeFRXcEtWTzFQWngweHloc1FUNGR1ZXllWW9ramR3NmpOYzlYQWZpSDR1cWZWWmUybi1Tc0VDMmtrYnJQeWpuRWlyeGlKcDBDYUdKdldQcjB5dl9XczdiaGZR0gG0AUFVX3lxTE05RE44NDZsYzZFWS1IRlo0VktjdEhmdHc3NUZiS0h3WXVnRkNCU21SUTdnNEF1MWEzejJ0QV8yWGl3Qm9qOEVySWxuQnpSa2VMd1JXY0lsZ0U5Yng3c013aEpOYnpNYkFnQ2Y2M2s2YnNGZlRKTlBtcDRTdTJVSDRDcC1LMUd3aGUxLVkzY0c5YXphVUtHX0lpVnRFd1YxRXpESWxfaGU0RTJEWGFDVUo3aUdlYg?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz - Al Jazeera — Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz  Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEhla1NJNTdnVGhVUW91ZW56V3pTaEdLY19RS2dKNldKNmtndkxnSkZsLU9kTnRjX2FGOEV3bmhOLTBkNjA1MFNCbmlUczRVb25PMEEyeFRXcEtWTzFQWngweHloc1FUNGR1ZXllWW9ramR3NmpOYzlYQWZpSDR1cWZWWmUybi1Tc0VDMmtrYnJQeWpuRWlyeGlKcDBDYUdKdldQcjB5dl9XczdiaGZR0gG0AUFVX3lxTE05RE44NDZsYzZFWS1IRlo0VktjdEhmdHc3NUZiS0h3WXVnRkNCU21SUTdnNEF1MWEzejJ0QV8yWGl3Qm9qOEVySWxuQnpSa2VMd1JXY0lsZ0U5Yng3c013aEpOYnpNYkFnQ2Y2M2s2YnNGZlRKTlBtcDRTdTJVSDRDcC1LMUd3aGUxLVkzY0c5YXphVUtHX0lpVnRFd1YxRXpESWxfaGU0RTJEWGFDVUo3aUdlYg?oc=5",
+   "time": "2026-12-15T08:37:23+00:00",
+   "keywords": [
+    "carrier"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://www.bbc.com/persian/articles/c6e3d03w5y7lo?at_medium=RSS&at_campaign=rss",
+   "kind": "rss",
+   "src": "feeds.bbci.co.uk",
+   "text": "از تغییر رویکرد اسرائیل تا نفوذ محسن رضایی؛ رسانه‌های آمریکا درباره جنگ ایران چه می‌گویند؟ — کنار رفتن بنیامین نتانیاهو از قدرت و رویکرد متفاوت نخست‌وزیر جدید اسرائیل در قبال ایران، تلاش آمریکا برای مذاکره مستقیم با محسن رضایی و گسترش تهدیدهای منتسب به جمهوری اسلامی به خارج از خاورمیانه، از موضوعاتی است که رسانه‌های آمریکایی به آنها پرداخته‌اند. همزمان، روایت حمله به یک کشتی حامل گاز در تنگ",
+   "url": "https://www.bbc.com/persian/articles/c6e3d03w5y7lo?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-15T08:15:17+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXdodmRxbklvRU1PYWcwMENvX093YXBROW13c212ekt3QUZTVDByc0ZiSkdpelBRQ2hLcEJIcTEzYU8yZ28tTGV4VWtNdi1BLW9BbGV2NWtRWUFXMUg5anJ4ZEtpZkNsM0EtNjJEU1E5aldyU3JRYmFBTU1ZemlTM2tnRHdNRklfMy1UaURwakZHQjRVdzFfdDdtSzRZbHRrWjZNLVQtRDdDeFlSeXFIY2NEbw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Ben-Gvir says Iran attempted to attack Israel, accuses government of cover-up - JNS — Ben-Gvir says Iran attempted to attack Israel, accuses government of cover-up  JNS",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXdodmRxbklvRU1PYWcwMENvX093YXBROW13c212ekt3QUZTVDByc0ZiSkdpelBRQ2hLcEJIcTEzYU8yZ28tTGV4VWtNdi1BLW9BbGV2NWtRWUFXMUg5anJ4ZEtpZkNsM0EtNjJEU1E5aldyU3JRYmFBTU1ZemlTM2tnRHdNRklfMy1UaURwakZHQjRVdzFfdDdtSzRZbHRrWjZNLVQtRDdDeFlSeXFIY2NEbw?oc=5",
+   "time": "2026-12-15T07:41:30+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMizgJBVV95cUxNYUpNOXNycmRCWWVmQm0xVU9tc1N1dmg5LWlQbW52LTN0eUsxRklnYVpEekZSLTRFWkdlRlUxR0poLUJnUXYtTzdWY1NaeHZqT1dqNnVYNlhiWXBMSG95MWI2b3ZOQ2QtbXMtclBHSERKOE5HbEZNRjFuM2pHckZUYkZSYUJ6R3dleHUtektRbm5vRW9EWTVJWkNIWXBUaWVNc1AtbWRLMnAxVnRtTWVKazhxalM2UUdVOE5PT3d6TDhHd1VQNm5wamFWN3NCUHlBSFJKQ0NiQUVxWFppOWNkTGV0TWhaQ3YtT0VueWl6NXVrbEo5OGE4X0haMC1LbjBTMVV3RDJOXzVaNC11UXQ5M0JsT1JUNFJORGRoYzZtQ3FFUUg5d0NGekUweFk5TW0wQmp6TVA2Nl9pY0ZsdWJkVnl3M2JucUpOVklfVTRn?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "ترامب يصعد لهجته تجاه إيران ويلوح بهجوم عسكري جديد. - موقع الصحفيين التونسيين بصفاقس — ترامب يصعد لهجته تجاه إيران ويلوح بهجوم عسكري جديد.  موقع الصحفيين التونسيين بصفاقس",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNYUpNOXNycmRCWWVmQm0xVU9tc1N1dmg5LWlQbW52LTN0eUsxRklnYVpEekZSLTRFWkdlRlUxR0poLUJnUXYtTzdWY1NaeHZqT1dqNnVYNlhiWXBMSG95MWI2b3ZOQ2QtbXMtclBHSERKOE5HbEZNRjFuM2pHckZUYkZSYUJ6R3dleHUtektRbm5vRW9EWTVJWkNIWXBUaWVNc1AtbWRLMnAxVnRtTWVKazhxalM2UUdVOE5PT3d6TDhHd1VQNm5wamFWN3NCUHlBSFJKQ0NiQUVxWFppOWNkTGV0TWhaQ3YtT0VueWl6NXVrbEo5OGE4X0haMC1LbjBTMVV3RDJOXzVaNC11UXQ5M0JsT1JUNFJORGRoYzZtQ3FFUUg5d0NGekUweFk5TW0wQmp6TVA2Nl9pY0ZsdWJkVnl3M2JucUpOVklfVTRn?oc=5",
+   "time": "2026-12-15T07:31:40+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiwwFBVV95cUxOblROV2oyQkN4VHo4MDI5Mm01M2QzTzdwcHlWYWowcGRXTXZqTFR0M1RPbUhIZE03ekJlbGs5Q0xXRGhpUHJfYzVrY3M1bXJLOUNGZ1NVQ0lpVTh1Nmx0NmhvY0NGUTlDRU9QOExUVGd0c1dhZzl3VzlpV25LeHByR1U0V1VWOEpnd2JrUUtkQ2F4bGo5cUUwTnpCLVJpdEEwQV8tR2hZbnNtRmtrSTlfejBNT0xVeUVpM2pmeC1pQzJjSGs?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran’s parliament speaker blames US-Israeli attacks for much of country’s energy shortages - Anadolu Ajansı — Iran’s parliament speaker blames US-Israeli attacks for much of country’s energy shortages  Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOblROV2oyQkN4VHo4MDI5Mm01M2QzTzdwcHlWYWowcGRXTXZqTFR0M1RPbUhIZE03ekJlbGs5Q0xXRGhpUHJfYzVrY3M1bXJLOUNGZ1NVQ0lpVTh1Nmx0NmhvY0NGUTlDRU9QOExUVGd0c1dhZzl3VzlpV25LeHByR1U0V1VWOEpnd2JrUUtkQ2F4bGo5cUUwTnpCLVJpdEEwQV8tR2hZbnNtRmtrSTlfejBNT0xVeUVpM2pmeC1pQzJjSGs?oc=5",
+   "time": "2026-12-15T06:55:52+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43316",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "هجوم يمني في جيزان بالسعودية.",
+   "url": "https://t.me/Alibk3/43316",
+   "time": "2026-12-15T05:23:39+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS09SbDZiTjBlSXV4YnI3TXg3NXBnN3p5VDBlalBRTk90bXZQSWhVWlNoQ0tYS1RaNF9FTjhNZ1Y0cUhvS2Q3YlBBVDA4cTgxSDZ4VnVfb0tiakF0U1I4MDFVVWprTVhNSmVuVVlFLTdxSkZiZ0pGM09RbzJteEN0UDZtb2RqbFMyT0FCenhNelhid1BBQWtPa2RqNXA3QnFFN0hVNTFnOElsb3V4Zk94YndkNEtMbjJmSXRlVF8yb3Y0MlFCR0V3Yw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Rezaei Says Iran Ordered Forces to Break US Blockade, Strike Nearby US Ships: 9 outlets compared - NewsCord — Rezaei Says Iran Ordered Forces to Break US Blockade, Strike Nearby US Ships: 9 outlets compared  NewsCord",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS09SbDZiTjBlSXV4YnI3TXg3NXBnN3p5VDBlalBRTk90bXZQSWhVWlNoQ0tYS1RaNF9FTjhNZ1Y0cUhvS2Q3YlBBVDA4cTgxSDZ4VnVfb0tiakF0U1I4MDFVVWprTVhNSmVuVVlFLTdxSkZiZ0pGM09RbzJteEN0UDZtb2RqbFMyT0FCenhNelhid1BBQWtPa2RqNXA3QnFFN0hVNTFnOElsb3V4Zk94YndkNEtMbjJmSXRlVF8yb3Y0MlFCR0V3Yw?oc=5",
+   "time": "2026-12-15T05:21:51+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMi3gJBVV95cUxNOFRSZm00YkR5M2RqdXFkMms1RXhyNzlzR01FT0VhbUducENfNFp6dWpobnRwRGJXc19yR2xRejVQaUswT05PNmpLb0hVTEo0dFdzYjJfWXlVUkdENXY2RmR1V1gwZUhlVWtiSDhSY2RyM2RtZ1k1d3d0OE5SeHg4cnZBenlSVENjNVQ3N2ZUeE95dVFEREhVRUhYdjRDZnZlZ21pT2RTMDJPZ28zQWVyMlNGdEVEZzJGVlpHQ2hENjQ3eFB5SGc2NlVreU12SFBwcmk5cUJta3Nhbmh4d3o3XzZXejhMSG04U1JHbFlEWFBLX2IxZC1hRmNJX0lUanhpbGhZY09ISjNvdnVvLVdxTFpDam5nU3VQZHp3aUNvMzFzcm8yTHk0VlV1T1JaNE9wcl9JM3pDMHVudGwybXNPRDEyWXJEOEF1SlBYMExYby1FWXhKUkVCU0MtMUR5UQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "سنهاجم أي قاعدة تُستخدم للهجوم على إيران - خبرگزاری مهر — سنهاجم أي قاعدة تُستخدم للهجوم على إيران  خبرگزاری مهر",
+   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNOFRSZm00YkR5M2RqdXFkMms1RXhyNzlzR01FT0VhbUducENfNFp6dWpobnRwRGJXc19yR2xRejVQaUswT05PNmpLb0hVTEo0dFdzYjJfWXlVUkdENXY2RmR1V1gwZUhlVWtiSDhSY2RyM2RtZ1k1d3d0OE5SeHg4cnZBenlSVENjNVQ3N2ZUeE95dVFEREhVRUhYdjRDZnZlZ21pT2RTMDJPZ28zQWVyMlNGdEVEZzJGVlpHQ2hENjQ3eFB5SGc2NlVreU12SFBwcmk5cUJta3Nhbmh4d3o3XzZXejhMSG04U1JHbFlEWFBLX2IxZC1hRmNJX0lUanhpbGhZY09ISjNvdnVvLVdxTFpDam5nU3VQZHp3aUNvMzFzcm8yTHk0VlV1T1JaNE9wcl9JM3pDMHVudGwybXNPRDEyWXJEOEF1SlBYMExYby1FWXhKUkVCU0MtMUR5UQ?oc=5",
+   "time": "2026-12-15T04:18:00+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IZGdXcHBzNzBOd1dXZXVQNlMtRFNJVDR6ZkIxMjFKU1lCYXlzcXNUMjk3QWh5emljS2hXMkhqSFIwcVA1YjVXd3Nhbm5vWkRuZmg0eFl2bmsxZEZzanR0cVBwM20?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "إيران تدعي الهجوم على منشأة أمريكية في الكويت - NHKニュース — إيران تدعي الهجوم على منشأة أمريكية في الكويت  NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IZGdXcHBzNzBOd1dXZXVQNlMtRFNJVDR6ZkIxMjFKU1lCYXlzcXNUMjk3QWh5emljS2hXMkhqSFIwcVA1YjVXd3Nhbm5vWkRuZmg0eFl2bmsxZEZzanR0cVBwM20?oc=5",
+   "time": "2026-12-15T04:12:53+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXpqV25BQlZGcFUycUVndVlwd0ZFMlhNYVNkNGZleFJHS0NSRVhQbUdJRWJiQVROMUZkbE1hV2k4MmVOODdDLTJ1Mjd5U1Jwc0NYN1dpTXcyRXp6OVJueGhrcXhXSWdteDVmbzd3anNLVEcxOENNR2ZBVGI1MlotajNCckNPQW1qa0p5eWdB?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran threatens US over blockade, warns Israel against attack - The Arab Weekly — Iran threatens US over blockade, warns Israel against attack  The Arab Weekly",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXpqV25BQlZGcFUycUVndVlwd0ZFMlhNYVNkNGZleFJHS0NSRVhQbUdJRWJiQVROMUZkbE1hV2k4MmVOODdDLTJ1Mjd5U1Jwc0NYN1dpTXcyRXp6OVJueGhrcXhXSWdteDVmbzd3anNLVEcxOENNR2ZBVGI1MlotajNCckNPQW1qa0p5eWdB?oc=5",
+   "time": "2026-12-15T04:04:24+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMirgVBVV95cUxOX3hVUUJJcy1DNnlOSTNlYUNnYm9mZHF0ZHQwSFpzQWVWbDQ5aG5tU0FQSGtiZTBHVkRBeGlCdXZSZ3plN0w4aWFWbk8taFc4aVhWM0k0TW9pbDVfOWFSZlc0Wkc1UDdTVjg1SDlYelJKTHdZUkh3MnNlRHlMTy1tZ3NkelBHcmg3UW1lM3JfZmt6WE1vMGxHRU9RRHVUSFRCTF9MbE42dHZHQm5tSUo0dTlhUzlJT2Y3eXhhSWY0dzFJcE53bG1iWE0yZXg0MVBNSXdJcUI5R1YyU3lWalhENzczUE9zLTRVdHlmWWVqWmc5NTJ1R3lsMnRRd3JxNmd3RGNQR1JPZFRtOVlVN3p0Rnd4dm5wT1lGS1dIUGYyOHVXOTg4aXNlTlBkWWhXYUp4TUlzeU1SeEd5N3h6ak1raGNOcUoxdk5Ea0ZLM24zVVJHRzZ3SkVFVUg5NEp1aDh2QjVHaktUYWhjNTFwa3NCSnhfa1pNcFYtY0w4T3ZQR0JpQ1cyRGZRa3hQV05FdW1ENXloa25jRmxrc3pNOUtYMXNVMnk0TUtBTXFsVnNVeUZrTWw5Ty1VN1U1U1NwUEhuSXdPV2l5dVFQSVgtYWpoaXduYm5NWVkyQTNuYUlzRWNFX3lmNm15bFo2VTdJb3FFRmZwX3ljMkhuVVZYcnR0dzNfVVFzVmFkZnRVbWFodFFhOUJZT0ZiVkhDcmdDRmxqQ3pub0lsRlAyNElMeUhTclNrRS1NM2RPTnJZX0d5OGU2TVhzVnpteXhFSEI5bWowMlpleUZkS2o5NGp3dEdVcFVLMUlHR2RPTnNQS2ZnbjQzcHg2cXZpcldPZ1RET3l1VURTcW53c1pYTXNhLTY5dk5DMHczb3Q5RlZ3M1Z0RWdXck93MC1pVF9kcGhOUQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "السعودية تعلن إحباط هجوم حوثي على الرياض وإيران تهدد باستهداف السفن الأمريكية - France 24 — السعودية تعلن إحباط هجوم حوثي على الرياض وإيران تهدد باستهداف السفن الأمريكية  France 24",
+   "url": "https://news.google.com/rss/articles/CBMirgVBVV95cUxOX3hVUUJJcy1DNnlOSTNlYUNnYm9mZHF0ZHQwSFpzQWVWbDQ5aG5tU0FQSGtiZTBHVkRBeGlCdXZSZ3plN0w4aWFWbk8taFc4aVhWM0k0TW9pbDVfOWFSZlc0Wkc1UDdTVjg1SDlYelJKTHdZUkh3MnNlRHlMTy1tZ3NkelBHcmg3UW1lM3JfZmt6WE1vMGxHRU9RRHVUSFRCTF9MbE42dHZHQm5tSUo0dTlhUzlJT2Y3eXhhSWY0dzFJcE53bG1iWE0yZXg0MVBNSXdJcUI5R1YyU3lWalhENzczUE9zLTRVdHlmWWVqWmc5NTJ1R3lsMnRRd3JxNmd3RGNQR1JPZFRtOVlVN3p0Rnd4dm5wT1lGS1dIUGYyOHVXOTg4aXNlTlBkWWhXYUp4TUlzeU1SeEd5N3h6ak1raGNOcUoxdk5Ea0ZLM24zVVJHRzZ3SkVFVUg5NEp1aDh2QjVHaktUYWhjNTFwa3NCSnhfa1pNcFYtY0w4T3ZQR0JpQ1cyRGZRa3hQV05FdW1ENXloa25jRmxrc3pNOUtYMXNVMnk0TUtBTXFsVnNVeUZrTWw5Ty1VN1U1U1NwUEhuSXdPV2l5dVFQSVgtYWpoaXduYm5NWVkyQTNuYUlzRWNFX3lmNm15bFo2VTdJb3FFRmZwX3ljMkhuVVZYcnR0dzNfVVFzVmFkZnRVbWFodFFhOUJZT0ZiVkhDcmdDRmxqQ3pub0lsRlAyNElMeUhTclNrRS1NM2RPTnJZX0d5OGU2TVhzVnpteXhFSEI5bWowMlpleUZkS2o5NGp3dEdVcFVLMUlHR2RPTnNQS2ZnbjQzcHg2cXZpcldPZ1RET3l1VURTcW53c1pYTXNhLTY5dk5DMHczb3Q5RlZ3M1Z0RWdXck93MC1pVF9kcGhOUQ?oc=5",
+   "time": "2026-12-15T02:46:11+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiR0FVX3lxTE5VTDcwNDE1ZlY3MjYwOGhpUmdYZVUwRGlkT0VwWlAyaHFfbzBfVHVGNnNOSkxZVHpfemVxb0lTTFdpQmxNOUcw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "توم واريك: لا أتوقع أن يضغط آيزنكوت على ترامب لشن هجوم على إيران - صدى البلد — توم واريك: لا أتوقع أن يضغط آيزنكوت على ترامب لشن هجوم على إيران  صدى البلد",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5VTDcwNDE1ZlY3MjYwOGhpUmdYZVUwRGlkT0VwWlAyaHFfbzBfVHVGNnNOSkxZVHpfemVxb0lTTFdpQmxNOUcw?oc=5",
+   "time": "2026-12-15T02:09:00+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiwARBVV95cUxPMWtXVjNaNlVEaFBLWkNDb3ZzSERMay1VdUo2Ymc2bkFoem9hRjF0S013bFNZc2FXR1YyQVUwNDdmZjVqVHlVWjctSGxZVkVueVVRRWpZRS0xekNJeWFFaVRQWFdlNVdVX3lGRmxHeVFYdDhCcGlTUmpFMjQyMW1ZTHdLNjdveXI5TF9QQmprWF94eUtrdnFucldSelVKNWFrdFBNV1NLZkZJX1dnQWE5QmtWQUdtXzJqbVFWVHVlTDhRVWM5dmhIX3FEVzZIY2xwRmRnM2pUWDhrcnF1OVJFUlQ0Q1k5eGF6UnNqSEprVnR0WVk0NUFSWnlZRWZVNUhZSlIwS0tkd3ZXajlCUFFyU3dqSXVhUFhMa0JJMHc0RVZzOHZiUE11VmM1bGQtS3VXRzY0MFVVVm55Vk1wOVU3WXhqbVFncGZaamZHbklEc29DOGRhT0pJSm1aWEQzbVBVY2ZyNGpiYm5ScVJuSE00Z3Fub0hqNlVxY2c2cXJhZlVoN1pkNzdWWHRmRkVjdFdPVzhHWE8zZVlSNWRsOHE3cnlDMWllWU11YzFIQ2Y5MnNwUzVFQl9sTHZYUGJCdFRESkhucDZlQmFFTkhkQlZaTWJhX0tfRWNSMXNJUUZJcXhIZXpiWlVLU3BpczhSSHMwSDZ4VkZmbWZ5aVIwcm1LcmVvbXhXVXhwYklTSGpmYms3bk1YMWt1MFBwLWxpUThwS0FvaHg1WFpMMlppdDNnNGkzWDdvMi1laHAycDZzV0nSAcYEQVVfeXFMTjhPUEhGUmpTaTdTczN4ZEFuMUJkQ2t2alRaWHI2TkM1RnFJMWtCMC1wZlBWMmhULXh1R3BPUlQ4MkxoYU5obE90WHVPRlhtWjlnWkJMOUFRZm5PVmgzTFY3dTZYTTM4UEI3WUoyTlR6Zlh4MEdOYmEzWjNzd0lBSjlnRXU3bTZjWGNVOFE4ZmRCd3pPdGhieV9yc3BwV3JtcW9naTkzdnRfZ2ZnY1E2VjMwS05yUGlPWmJCbmJJamplNE4yY0huNFI3dWhmQUdZMHpJTUNER1V3NWQ5YmtJNGx0OGxVQUYycUZwZGNxWWpDWEdGaUNGZ0dvVThoU0RybkE1akVfVDdQTDQ4YzJLUDdKY0hWeFczS2xIaE9mb252TWVWRDVpblV4Q0dUcms0QzhZQk90NXB1eDg5cVN3ZzNIcFJxM1k0LV9RODZCaWdqNDZaM0FKVXhvbkkwUE1ZbFYwZzVZWkk5a0ZkbVN3LUJfQTIyYWQ4NGFLU0VsdEZGU3FBaF9SR0ZqaDVHcUlEWjZmSWpxWHpvMFlVQ28yb2hqUlFoNS1nRWd3T3o2Zmw3RHdld3RrTnRFbFVyOFRFTENOalRmWW5Ub1JpQld5M24xQVBmdkFLN09mWlNXUHIyWmhXVTFYbGhSMG1XYXE1Q1dmS2d3MHpkVFExeGttZUpnMG9uelBJZEd5SHNnU0x5Qzh1M3VHU2h1S2VqSFFRNmdta2dEN0ZERkFuT0lLQlItTlNxLU1xZjZFX3RwS2hBYU0tTEJR?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "محسن رضائي لـ جادي آيزنكوت: أي هجوم جديد سيقابل برد ولن تصمد حكومتك - Masrawy — محسن رضائي لـ جادي آيزنكوت: أي هجوم جديد سيقابل برد ولن تصمد حكومتك  Masrawy",
+   "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxPMWtXVjNaNlVEaFBLWkNDb3ZzSERMay1VdUo2Ymc2bkFoem9hRjF0S013bFNZc2FXR1YyQVUwNDdmZjVqVHlVWjctSGxZVkVueVVRRWpZRS0xekNJeWFFaVRQWFdlNVdVX3lGRmxHeVFYdDhCcGlTUmpFMjQyMW1ZTHdLNjdveXI5TF9QQmprWF94eUtrdnFucldSelVKNWFrdFBNV1NLZkZJX1dnQWE5QmtWQUdtXzJqbVFWVHVlTDhRVWM5dmhIX3FEVzZIY2xwRmRnM2pUWDhrcnF1OVJFUlQ0Q1k5eGF6UnNqSEprVnR0WVk0NUFSWnlZRWZVNUhZSlIwS0tkd3ZXajlCUFFyU3dqSXVhUFhMa0JJMHc0RVZzOHZiUE11VmM1bGQtS3VXRzY0MFVVVm55Vk1wOVU3WXhqbVFncGZaamZHbklEc29DOGRhT0pJSm1aWEQzbVBVY2ZyNGpiYm5ScVJuSE00Z3Fub0hqNlVxY2c2cXJhZlVoN1pkNzdWWHRmRkVjdFdPVzhHWE8zZVlSNWRsOHE3cnlDMWllWU11YzFIQ2Y5MnNwUzVFQl9sTHZYUGJCdFRESkhucDZlQmFFTkhkQlZaTWJhX0tfRWNSMXNJUUZJcXhIZXpiWlVLU3BpczhSSHMwSDZ4VkZmbWZ5aVIwcm1LcmVvbXhXVXhwYklTSGpmYms3bk1YMWt1MFBwLWxpUThwS0FvaHg1WFpMMlppdDNnNGkzWDdvMi1laHAycDZzV0nSAcYEQVVfeXFMTjhPUEhGUmpTaTdTczN4ZEFuMUJkQ2t2alRaWHI2TkM1RnFJMWtCMC1wZlBWMmhULXh1R3BPUlQ4MkxoYU5obE90WHVPRlhtWjlnWkJMOUFRZm5PVmgzTFY3dTZYTTM4UEI3WUoyTlR6Zlh4MEdOYmEzWjNzd0lBSjlnRXU3bTZjWGNVOFE4ZmRCd3pPdGhieV9yc3BwV3JtcW9naTkzdnRfZ2ZnY1E2VjMwS05yUGlPWmJCbmJJamplNE4yY0huNFI3dWhmQUdZMHpJTUNER1V3NWQ5YmtJNGx0OGxVQUYycUZwZGNxWWpDWEdGaUNGZ0dvVThoU0RybkE1akVfVDdQTDQ4YzJLUDdKY0hWeFczS2xIaE9mb252TWVWRDVpblV4Q0dUcms0QzhZQk90NXB1eDg5cVN3ZzNIcFJxM1k0LV9RODZCaWdqNDZaM0FKVXhvbkkwUE1ZbFYwZzVZWkk5a0ZkbVN3LUJfQTIyYWQ4NGFLU0VsdEZGU3FBaF9SR0ZqaDVHcUlEWjZmSWpxWHpvMFlVQ28yb2hqUlFoNS1nRWd3T3o2Zmw3RHdld3RrTnRFbFVyOFRFTENOalRmWW5Ub1JpQld5M24xQVBmdkFLN09mWlNXUHIyWmhXVTFYbGhSMG1XYXE1Q1dmS2d3MHpkVFExeGttZUpnMG9uelBJZEd5SHNnU0x5Qzh1M3VHU2h1S2VqSFFRNmdta2dEN0ZERkFuT0lLQlItTlNxLU1xZjZFX3RwS2hBYU0tTEJR?oc=5",
+   "time": "2026-12-15T01:41:51+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWUlhlamJfcWdLR2RSX01iRDJNQWhjZFlYTGtQRmtseHlEOGhoU3VpclhEWnRieDVzeS0tYVFETTJEV2N3WGc4M3lOY0FaTzJUSUU3anpaU2N1SnNWeENfbVhKRQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran claims strike on US facility in Kuwait | NHK WORLD-JAPAN News - NHKニュース — Iran claims strike on US facility in Kuwait | NHK WORLD-JAPAN News  NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWUlhlamJfcWdLR2RSX01iRDJNQWhjZFlYTGtQRmtseHlEOGhoU3VpclhEWnRieDVzeS0tYVFETTJEV2N3WGc4M3lOY0FaTzJUSUU3anpaU2N1SnNWeENfbVhKRQ?oc=5",
+   "time": "2026-12-15T00:57:15+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiU0FVX3lxTE52MVdUS2x1OEVNdFVZcElBNHNBYTc2bjAzWUtLWEdKOV9PU2hBTzNXelJrZ2JyZDZHb1U5ZzFJUVA4OHRxLXRIbk9RSHRoMEdXNDBv?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "إيران تحذر آيزنكوت من هجوم جديد وتربط فتح مضيق هرمز بقبول شروطها - شبكة تواصل الإخبارية — إيران تحذر آيزنكوت من هجوم جديد وتربط فتح مضيق هرمز بقبول شروطها  شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52MVdUS2x1OEVNdFVZcElBNHNBYTc2bjAzWUtLWEdKOV9PU2hBTzNXelJrZ2JyZDZHb1U5ZzFJUVA4OHRxLXRIbk9RSHRoMEdXNDBv?oc=5",
+   "time": "2026-12-15T00:00:28+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMioAFBVV95cUxQNGtoNFplMndqOHdrcjM3bG45Njg1REcxNUJwUVVWdXRzWW1rdkNsVjRVTWtDd0RzNVktRkZpUFVoSlk0SlFIcWhLRWk0enB4VGpIbGJhcnAtc3Bob1ZPVHNHUVlxdUZzeU9jeVpZeFB2N0J0bTluMjdCcU13V2U5cy00djhadmw2SlZFWlQ2ZmE4VzZldDN1cmNzWWFZNFI50gGmAUFVX3lxTFBMYS13LTAybzRZR05jVkE5dnRvMnpVR2ZPd2ROYmp1WTRWNnRKQU45TnNuSHpjQTUyYjg1RDJwYzJxdW5UbDRyWWQ0V0h4XzlrYXN6M2hNakI2dXJxTTJHV3F5UXNMSUs2RjVjWWZMUXpmeWltNXE3cVNqRGFnYXpTVU9OeC1KZlNWRTdoN0YzZmZtUGRlNFFSaHNReWtQelVmUmVKSVE?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack - Fox News — US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack  Fox News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNGtoNFplMndqOHdrcjM3bG45Njg1REcxNUJwUVVWdXRzWW1rdkNsVjRVTWtDd0RzNVktRkZpUFVoSlk0SlFIcWhLRWk0enB4VGpIbGJhcnAtc3Bob1ZPVHNHUVlxdUZzeU9jeVpZeFB2N0J0bTluMjdCcU13V2U5cy00djhadmw2SlZFWlQ2ZmE4VzZldDN1cmNzWWFZNFI50gGmAUFVX3lxTFBMYS13LTAybzRZR05jVkE5dnRvMnpVR2ZPd2ROYmp1WTRWNnRKQU45TnNuSHpjQTUyYjg1RDJwYzJxdW5UbDRyWWQ0V0h4XzlrYXN6M2hNakI2dXJxTTJHV3F5UXNMSUs2RjVjWWZMUXpmeWltNXE3cVNqRGFnYXpTVU9OeC1KZlNWRTdoN0YzZmZtUGRlNFFSaHNReWtQelVmUmVKSVE?oc=5",
+   "time": "2026-12-14T22:26:54+00:00",
+   "keywords": [
+    "strike",
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
   {
    "id": "tg:presstv/218846",
    "kind": "tg",
@@ -85,6 +710,20 @@
    "emojis": [],
    "alert": true,
    "collected": "2026-12-14T22:06:14.895644+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDdDRWgtZWlRTmJiQ1ljc0s1eU10M3hmNnJmYzZHbnJ6bzdWcjg5aTNpZVE3Q21Xc0tZU29VXzVWQkV5WUxQcnlOTnpsa3FIU0E1cjFkQUNfV3JiN2QweW83ZEtQRTZFT0pSUlNLMWFCcTJQY25DVDhadlFPRXEwa0VyY1RlWjNLanZ0bDVSczF0UE8wcDE2UlluYVJnZ1d1ZnJYRzB0NlNqLXRrSDgyaHV5emVkTXl1QXU4eUJQaw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "President Trump Seeks Iran Deal as Tehran Reports 5 Tankers Ablaze in Strait of Hormuz - The Media Line — President Trump Seeks Iran Deal as Tehran Reports 5 Tankers Ablaze in Strait of Hormuz  The Media Line",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDdDRWgtZWlRTmJiQ1ljc0s1eU10M3hmNnJmYzZHbnJ6bzdWcjg5aTNpZVE3Q21Xc0tZU29VXzVWQkV5WUxQcnlOTnpsa3FIU0E1cjFkQUNfV3JiN2QweW83ZEtQRTZFT0pSUlNLMWFCcTJQY25DVDhadlFPRXEwa0VyY1RlWjNLanZ0bDVSczF0UE8wcDE2UlluYVJnZ1d1ZnJYRzB0NlNqLXRrSDgyaHV5emVkTXl1QXU4eUJQaw?oc=5",
+   "time": "2026-12-14T21:41:31+00:00",
+   "keywords": [
+    "tanker"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
   },
   {
    "id": "tg:idfofficial/19614",
@@ -1008,6 +1647,20 @@
    "collected": "2026-12-14T22:06:14.895644+00:00"
   },
   {
+   "id": "rss:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdk1NbjdYS2NCdzVpTHZvdEZnZzJYNnBTaGpxNllscFdaUURnemRBeVRyakY5SXNrSjRFeHp1N0lkbmVUVmNHQ2VBbjB3SDhHQTdOSXJOUGVqUW9haExnZmtiZzdwNTlmcFRWVXBxLVgwUHZIU1otbldzTDFQelY4MmVpdnRZMTJWSzZkSnRtSlUzcnZoT2lSMU1KNHNWQkZ2Y3FHeFFTN2txSTU1YWN1REUzdVpJMEJ6YllNcHdTVE9Sdw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran claims drone attack on Kuwaiti air base used by U.S. military - Spectrum News — Iran claims drone attack on Kuwaiti air base used by U.S. military  Spectrum News",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdk1NbjdYS2NCdzVpTHZvdEZnZzJYNnBTaGpxNllscFdaUURnemRBeVRyakY5SXNrSjRFeHp1N0lkbmVUVmNHQ2VBbjB3SDhHQTdOSXJOUGVqUW9haExnZmtiZzdwNTlmcFRWVXBxLVgwUHZIU1otbldzTDFQelY4MmVpdnRZMTJWSzZkSnRtSlUzcnZoT2lSMU1KNHNWQkZ2Y3FHeFFTN2txSTU1YWN1REUzdVpJMEJ6YllNcHdTVE9Sdw?oc=5",
+   "time": "2026-12-14T13:38:00+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
    "id": "rss:https://news.google.com/rss/articles/CBMibkFVX3lxTE1yaEU2SjFGakVkY2dYWTRnNGJ0Z0t0M2RvM3kxMFQ3aWxTMnFiV3FGX2JFc2owVS1PbnhqLVdGSEVPWkFDWUZfMjEtR0gyMDNuZ1RteFRGUDRnelFVcE1lRDhncjQ4RURlbzN4ZGtB?oc=5",
    "kind": "rss",
    "src": "news.google.com",
@@ -1146,6 +1799,20 @@
    "emojis": [],
    "alert": true,
    "collected": "2026-12-14T22:06:14.895644+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGRTFDcnFsVmJWUjNYRmx5amROc3UyVzAxTndVbkpsRFF5Y0hVellXNlhQdW9ndWVUbTM5eTl0cnFOVEUzT2xHbktKMmwyYkRjc0ZzSldTQQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "عقوبات أوروبية على إيران بسبب هجوم إلكتروني على متاجر فرنسية - زاكروس عربية — عقوبات أوروبية على إيران بسبب هجوم إلكتروني على متاجر فرنسية  زاكروس عربية",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGRTFDcnFsVmJWUjNYRmx5amROc3UyVzAxTndVbkpsRFF5Y0hVellXNlhQdW9ndWVUbTM5eTl0cnFOVEUzT2xHbktKMmwyYkRjc0ZzSldTQQ?oc=5",
+   "time": "2026-12-14T13:05:47+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
   },
   {
    "id": "rss:https://news.google.com/rss/articles/CBMiugFBVV95cUxNdTRCeHFBZVlfb1hvWG50WFpMX3hxakJsSVVNQ2F1LURvRlRLUDY4dmlMeHluTmxPT2Vjd2tCSnpwUXJob2dvSmlvZXlsdzY4UHNkRjdJcDNvN2UyMHhOaU1YNHVlN2lKNWdSMFhjNGRlLW9iZlNpRTdINTVpNTNDa3htd3lvY0ZiSkZIREZDWm9memdCcVVsY2g2RVN4QTd0R2M2OXp3WmhZSzJtVFY1OEh2UVZhSjlzMUE?oc=5",
@@ -1471,6 +2138,21 @@
    "collected": "2026-12-14T22:06:14.895644+00:00"
   },
   {
+   "id": "rss:https://news.google.com/rss/articles/CBMiwwJBVV95cUxQMEVxajJKMXhRUGxIc3lxaUxNVEVOcjBaS0NONDlmNjhSeFdUdEg0cGo4eUhCc3Q4ZHVjRGlobm9FVjFMWkU1UGtTX1UtaTNTb1Vfc3BYdkFVekRIMUFSZlBaMXdlN2pqYmU2N3FjdlZKb3lORVJFdllpS3VWTXZob3N3N1NKU2U3LTEwY285cXFzdExCLUw5aTFJSXdkMllPOWtYMHdKMjk1NUVvbWFQV0pyZUQwZUV6dUYyQU9PR2M5TUFROVc1UXlDNUg2YVBqX0dyNVFkNGU3Qjloc3dUWnhDOTBqaEhpMzJrSlJVTHpRcEVkYWRsUG40Y3FhTzJHZTU0Z25EVEIzekxFeHc3TFIycjNMbndlalJFcjZwVnowZXFBQVpzeXFud2sxakVSaWxGaHhVNnkzUlh0Mkx6b1Vjbw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "ישראל כ\"ץ נגד איזנקוט: תקיפה באיראן שנמנעה, לטענתו - סרוגים — ישראל כ\"ץ נגד איזנקוט: תקיפה באיראן שנמנעה, לטענתו  סרוגים",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQMEVxajJKMXhRUGxIc3lxaUxNVEVOcjBaS0NONDlmNjhSeFdUdEg0cGo4eUhCc3Q4ZHVjRGlobm9FVjFMWkU1UGtTX1UtaTNTb1Vfc3BYdkFVekRIMUFSZlBaMXdlN2pqYmU2N3FjdlZKb3lORVJFdllpS3VWTXZob3N3N1NKU2U3LTEwY285cXFzdExCLUw5aTFJSXdkMllPOWtYMHdKMjk1NUVvbWFQV0pyZUQwZUV6dUYyQU9PR2M5TUFROVc1UXlDNUg2YVBqX0dyNVFkNGU3Qjloc3dUWnhDOTBqaEhpMzJrSlJVTHpRcEVkYWRsUG40Y3FhTzJHZTU0Z25EVEIzekxFeHc3TFIycjNMbndlalJFcjZwVnowZXFBQVpzeXFud2sxakVSaWxGaHhVNnkzUlh0Mkx6b1Vjbw?oc=5",
+   "time": "2026-12-14T09:45:22+00:00",
+   "keywords": [
+    "תקיפה",
+    "איראן"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
    "id": "rss:https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3dWxfVkVYWTNPa3ZYVXpZTTIzeHJIZlhyWUZoZGtrQ3hHVjNKTFpOWkh0ekFxNGZ1MS1WQVVTNEFzbDJuS09wMFczVVdsdw?oc=5",
    "kind": "rss",
    "src": "news.google.com",
@@ -1527,6 +2209,20 @@
    "collected": "2026-12-14T22:06:14.895644+00:00"
   },
   {
+   "id": "rss:https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3hiVFZSd1ctLVRaZUg4NTVxeDdQUGRnQnJoLUNkeTl0N2dWWWpQb0N3aUtiMEpobGU2T1hLVXJiWi1DcGo2YUNDR3pEVk5NQUIzbXVQMi1QOTlwbTJ4eXp3LUJmN09uV0VFbDVkbFFSNklpMmpOOExJaGZQU0U3ZVlraEtHODFC?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Trump says renewed strikes on Iran ‘up to’ Israel - JNS — Trump says renewed strikes on Iran ‘up to’ Israel  JNS",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3hiVFZSd1ctLVRaZUg4NTVxeDdQUGRnQnJoLUNkeTl0N2dWWWpQb0N3aUtiMEpobGU2T1hLVXJiWi1DcGo2YUNDR3pEVk5NQUIzbXVQMi1QOTlwbTJ4eXp3LUJmN09uV0VFbDVkbFFSNklpMmpOOExJaGZQU0U3ZVlraEtHODFC?oc=5",
+   "time": "2026-12-14T07:37:20+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
+  },
+  {
    "id": "rss:https://news.google.com/rss/articles/CBMikAFBVV95cUxQazlpNldCZUlxYm1wdUpJY3FkdmNqazVHc2ZNSVgwQ0VMVndvd1hsUm0tUE5SZUZYbFZ2a3otRXVQU3VpNDB0S0xCR2x1d0Vhall5enVnbktOX3Rad2pLVXlLUERDWDRkdlRULVFjek8zajExNDB5SjVpWUdMRGRqZVVXdDdhX3VyVkhnSjBrbGI?oc=5",
    "kind": "rss",
    "src": "news.google.com",
@@ -1553,6 +2249,21 @@
    "emojis": [],
    "alert": true,
    "collected": "2026-12-14T22:06:14.895644+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XMlNWRUhhZ0puNmdaMjRXYllNeVVtbl9RSlVvVWtkcHpOano4R0o4TU82WDVnV0p5R2FReG01RnJ2NHZwMG9ya25KVjZWUQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "מה קורה לתוכניות התקיפה באיראן מאז חילופי השלטון? - C14 — מה קורה לתוכניות התקיפה באיראן מאז חילופי השלטון?  C14",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XMlNWRUhhZ0puNmdaMjRXYllNeVVtbl9RSlVvVWtkcHpOano4R0o4TU82WDVnV0p5R2FReG01RnJ2NHZwMG9ya25KVjZWUQ?oc=5",
+   "time": "2026-12-14T06:22:41+00:00",
+   "keywords": [
+    "תקיפה",
+    "איראן"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-15T16:00:13.754372+00:00"
   },
   {
    "id": "rss:https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YWkN0VG84NEJfZVowZ1VkUU5OVjZYNDRQRDFvcTVrMUFwRk5ZT01rUnVpU3NtQUdPM2ZXQVphV0luZHJvcFpXaEZXZVlKdWNxa3FHeU1XSldyUkVZRmZr?oc=5",
@@ -2132,720 +2843,6 @@
    "emojis": [],
    "alert": true,
    "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiswJBVV95cUxQVllHdGYwRUlEbUdYR1V3ZGJtV2hQNWowV3hwcE52a1pPUEpPQVRPZE0yMzktaFhPaXUyajFlRi1pZ1B1VE0ybG1uUmNuWWdQMXZUU0E4Qks0QWo5WnMtbGRaVWlSOEczRlY0czRNVFQ2SUxwd2V4TmNTTksyd1VJZ3hfSXRDTWhlZW1Ncl9tcXJPQWFEcng2UVJ4b2RmX3YtZTdXMXUwTlBUWURweXZramhEbTllY2dSZlFhSmZsZWdWbE1iUTR0NU9JX2pRRVhaUjVVWmN4THVlUHpDMGdxNTRkc3pNX2dqSXE0UkxYdVFqeUp3d0pnYXJNNHdES3EyeVhqRlNsWVZyZkx1VUc3Y3dMSGt5ZVpTZXB3SWYtU1pEUjZMM0xvS3NvSFRydk9HZUVR?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "ترامب لا يستبعد الهجوم على إيران: قريبون من إنهاء الحرب - أخبار الغد — ترامب لا يستبعد الهجوم على إيران: قريبون من إنهاء الحرب  أخبار الغد",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQVllHdGYwRUlEbUdYR1V3ZGJtV2hQNWowV3hwcE52a1pPUEpPQVRPZE0yMzktaFhPaXUyajFlRi1pZ1B1VE0ybG1uUmNuWWdQMXZUU0E4Qks0QWo5WnMtbGRaVWlSOEczRlY0czRNVFQ2SUxwd2V4TmNTTksyd1VJZ3hfSXRDTWhlZW1Ncl9tcXJPQWFEcng2UVJ4b2RmX3YtZTdXMXUwTlBUWURweXZramhEbTllY2dSZlFhSmZsZWdWbE1iUTR0NU9JX2pRRVhaUjVVWmN4THVlUHpDMGdxNTRkc3pNX2dqSXE0UkxYdVFqeUp3d0pnYXJNNHdES3EyeVhqRlNsWVZyZkx1VUc3Y3dMSGt5ZVpTZXB3SWYtU1pEUjZMM0xvS3NvSFRydk9HZUVR?oc=5",
-   "time": "2026-12-14T01:34:10+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiR0FVX3lxTE9xbGFxUm9lT1lDcFhtYWhRSVhTd3VZMnFTaWhRVXlScVVMeXNhb0F1RlFqa3ZmWjJqaVlBeUZHMUZQc1RlZG1v?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "ترامب يلوح بالهجوم على إيران.. ويعلن اقتراب «النصر الكامل» - صدى البلد — ترامب يلوح بالهجوم على إيران.. ويعلن اقتراب «النصر الكامل»  صدى البلد",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9xbGFxUm9lT1lDcFhtYWhRSVhTd3VZMnFTaWhRVXlScVVMeXNhb0F1RlFqa3ZmWjJqaVlBeUZHMUZQc1RlZG1v?oc=5",
-   "time": "2026-12-14T01:20:00+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DMXh0eVdTLXNnaVdxSkdhODE4WENsWVE3MXRlaHR2aDFpalpIaEZXclpSd3E1cjNURDhKMlo2NmVRV1FnbjV2a05PcmxISkZqMThVS29n?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "ترامب يقول إنه قد «يذهب إلى الهجوم» بشأن الحرب مع إيران - بوابة الأهرام — ترامب يقول إنه قد «يذهب إلى الهجوم» بشأن الحرب مع إيران  بوابة الأهرام",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DMXh0eVdTLXNnaVdxSkdhODE4WENsWVE3MXRlaHR2aDFpalpIaEZXclpSd3E1cjNURDhKMlo2NmVRV1FnbjV2a05PcmxISkZqMThVS29n?oc=5",
-   "time": "2026-12-14T01:12:00+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T22:06:14.895644+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMipANBVV95cUxPM2x0UGVFa1dEMVhJZFVtMnFPdGE0VDZJRXFHQUVJaDA0T1Y5NUU0OXNoRTVSWkgzWDJ4d1lUbGhXNTlhN215OTQ2dUM5U05CVFp0YlBPRElYRHZ6djRjLWdMX2NWZ1d1VXU1WGVYNnFlelF1Qnp3OE1NTDlRMmVfVGktUHRWUTItcVFHTnY5ZmVPamE0eXhDd1QwRVJzUDRCeXB5T2J1ekE2MUFuVlRFMkhnaDlCY0RydVpMZ0hLZnpxakhGbVY4Z3lLUVlXZTRCaDNoTlRqTWEyV3VEUFBVWVFHN2RZZVNpdjNHckFWVzJlS1FOU0FqWlB1V0FDTTN5ajNUd05TSnctS1VwSUh6RnZKNVNVbFBwVUtPbmlrRXFRYWpwTGs1REplRUlqUUtwbU16amdWUFItZVVQSkxqMFRXNU1ySTU1bzlhUC12R0VPd0RMNExmS1JIMVpsdllhN1UtX2FHaF9UeTJUeTdWZGM3UXVOOWZINmhpM0NtVlllU2tyLWdXWF9PVUJ3OXF5M1VJR1VSd1ZfSzZJMXc4RnhRWHI?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "ترامب بشأن الحرب مع إيران: قد نذهب إلى الهجوم - أخبار 24 — ترامب بشأن الحرب مع إيران: قد نذهب إلى الهجوم  أخبار 24",
-   "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPM2x0UGVFa1dEMVhJZFVtMnFPdGE0VDZJRXFHQUVJaDA0T1Y5NUU0OXNoRTVSWkgzWDJ4d1lUbGhXNTlhN215OTQ2dUM5U05CVFp0YlBPRElYRHZ6djRjLWdMX2NWZ1d1VXU1WGVYNnFlelF1Qnp3OE1NTDlRMmVfVGktUHRWUTItcVFHTnY5ZmVPamE0eXhDd1QwRVJzUDRCeXB5T2J1ekE2MUFuVlRFMkhnaDlCY0RydVpMZ0hLZnpxakhGbVY4Z3lLUVlXZTRCaDNoTlRqTWEyV3VEUFBVWVFHN2RZZVNpdjNHckFWVzJlS1FOU0FqWlB1V0FDTTN5ajNUd05TSnctS1VwSUh6RnZKNVNVbFBwVUtPbmlrRXFRYWpwTGs1REplRUlqUUtwbU16amdWUFItZVVQSkxqMFRXNU1ySTU1bzlhUC12R0VPd0RMNExmS1JIMVpsdllhN1UtX2FHaF9UeTJUeTdWZGM3UXVOOWZINmhpM0NtVlllU2tyLWdXWF9PVUJ3OXF5M1VJR1VSd1ZfSzZJMXc4RnhRWHI?oc=5",
-   "time": "2026-12-14T01:09:23+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IVGFHZXNJTUR4WnBCSVphLXowUEZkSVBNNWxxTUpBQWZCbWo3ZU1PR2pjbUtrVzljdFd3dXgxWUc0eTZSWmJQZnFYSF9NaTRX0gFKQVVfeXFMTUNsaTlxSmZIWUM3Qy03TkhkV01XTG4xMGc0OW5RNmNjYkdPc00zZkl5UTAyVXFKODUwVWxEaXAwaG82cVp6ekdfNFE?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "‏ترمب عن إيران: قد نتجه لشن هجوم جديد - هذا اليوم — ‏ترمب عن إيران: قد نتجه لشن هجوم جديد  هذا اليوم",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IVGFHZXNJTUR4WnBCSVphLXowUEZkSVBNNWxxTUpBQWZCbWo3ZU1PR2pjbUtrVzljdFd3dXgxWUc0eTZSWmJQZnFYSF9NaTRX0gFKQVVfeXFMTUNsaTlxSmZIWUM3Qy03TkhkV01XTG4xMGc0OW5RNmNjYkdPc00zZkl5UTAyVXFKODUwVWxEaXAwaG82cVp6ekdfNFE?oc=5",
-   "time": "2026-12-14T01:09:03+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMi6AJBVV95cUxPWWh3bkFMWmRBYnUyaWI1TjdZUlk2RWV4OGJzWlV1TUprdHI3UXBOeG8zUU1TdTFaXzA5MWZsbFJvVHZEN0o4eFdDSElrMi14OFFHd3A1cG15N1RpWm9CNk1YOVU0R1ZpWTJFRFJ6dmpaZU9QWU5pM0hCdS1sZVZySEx6d2hDSk5vSXdaVVprZXNQMU9JZFk5VXF6d2FBS3BmMjZBZURrYlRyOVQxX0VRN2wtRXNrV1g5cV80SlF4WkUzR3dmVmpmUFhPejFNeGdNWkhpclMzcW5MNkZmVkpSTE5yY2Y0RnRJSjRCMmF2cXVVeHNSRkZJQVhZY2RyZ1Y1WUlCdkVIdDd4YUkxNHJqdHotLUNkSU9VR2ZyQUF2YUpOYkQyaThqVEJPTFFYaThKSXJ3Q3U5SHJueUM1UVFWTDRXcEM4czdfdzNIMlJCbFJxeHlENnBGN1BXQUhlRm82Z2tVRzFzMmPSAe4CQVVfeXFMUFU2V3g0SmpKNmJWeGJUUmpkTjg2cC1ieGdNa25LeFRCRmIzbXptRHpDV2txelZkWHd4OGRJUmNiYUdtclphdW1CaWFsdXhuaUxDVWlNV2NiMFUzUzJLR2VlMS1TUUxfZDVRYUVIVlh5QU5xTUw0aC1kNWpSNHEydDRScDJBZkkxNEJLMTZLb1NUbXNVTnBiZ21QdDlOdnFQckdGX1p2QlBURTEtMkFFUlFPWDVwV2I0QWdSMEFTeUk5TlE2eE5pZXJRRGJZMjZ5M21Qckp0d2RUcEI4T3hOZmNOSzQtR1BFS2VvblhWZ0FYQkp1TnpfMnJSeHBtd1ZDN1NJMnpZeHo2YzAwbzNLcWNvTUpZTk1JXzVQam9Memo2QzBBNFF5aXktOFFMWFJqSnJrSDl0MHdYSGxrQnBUMk93Uk1sYkRhcGhFQjdiVDJVUmxYNWxQbEkyWnZERTU2d0RNOXFfenZVSWJNLUN3?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "ترامب: قد نذهب إلى الهجوم على إيران - Masrawy — ترامب: قد نذهب إلى الهجوم على إيران  Masrawy",
-   "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPWWh3bkFMWmRBYnUyaWI1TjdZUlk2RWV4OGJzWlV1TUprdHI3UXBOeG8zUU1TdTFaXzA5MWZsbFJvVHZEN0o4eFdDSElrMi14OFFHd3A1cG15N1RpWm9CNk1YOVU0R1ZpWTJFRFJ6dmpaZU9QWU5pM0hCdS1sZVZySEx6d2hDSk5vSXdaVVprZXNQMU9JZFk5VXF6d2FBS3BmMjZBZURrYlRyOVQxX0VRN2wtRXNrV1g5cV80SlF4WkUzR3dmVmpmUFhPejFNeGdNWkhpclMzcW5MNkZmVkpSTE5yY2Y0RnRJSjRCMmF2cXVVeHNSRkZJQVhZY2RyZ1Y1WUlCdkVIdDd4YUkxNHJqdHotLUNkSU9VR2ZyQUF2YUpOYkQyaThqVEJPTFFYaThKSXJ3Q3U5SHJueUM1UVFWTDRXcEM4czdfdzNIMlJCbFJxeHlENnBGN1BXQUhlRm82Z2tVRzFzMmPSAe4CQVVfeXFMUFU2V3g0SmpKNmJWeGJUUmpkTjg2cC1ieGdNa25LeFRCRmIzbXptRHpDV2txelZkWHd4OGRJUmNiYUdtclphdW1CaWFsdXhuaUxDVWlNV2NiMFUzUzJLR2VlMS1TUUxfZDVRYUVIVlh5QU5xTUw0aC1kNWpSNHEydDRScDJBZkkxNEJLMTZLb1NUbXNVTnBiZ21QdDlOdnFQckdGX1p2QlBURTEtMkFFUlFPWDVwV2I0QWdSMEFTeUk5TlE2eE5pZXJRRGJZMjZ5M21Qckp0d2RUcEI4T3hOZmNOSzQtR1BFS2VvblhWZ0FYQkp1TnpfMnJSeHBtd1ZDN1NJMnpZeHo2YzAwbzNLcWNvTUpZTk1JXzVQam9Memo2QzBBNFF5aXktOFFMWFJqSnJrSDl0MHdYSGxrQnBUMk93Uk1sYkRhcGhFQjdiVDJVUmxYNWxQbEkyWnZERTU2d0RNOXFfenZVSWJNLUN3?oc=5",
-   "time": "2026-12-14T01:07:04+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ3Y1aTM5ZEdZaDBidHJrNF8xTkpzN2t1V3BEeW1Xa2xVTzR4M2FLMXMwOGRfYWZjVVpmVFJWQm1ZMDZVbzNMclpLV0UwcEJZX3JvbUJtb0hQSXU4bkhWSXBZUVhIcDVwanprN21TTEJna054b2ZfWEJ5Y3FSZklYRy1uUEdxRUZqc3l5X3hkSzk1WWozb3Y4UG9Fb2xieHh3a1RFS3BQUl95d1AyZkpaZ2tmd0VKQWt5dVBiR2pja1VGaHQ4dmhheFlZZW5QNDVYZjN1UXh0SDE1R28zVTlOU2liWXFudHZ3U05fekljcWhKQTctamUtMl9n?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump Says Iran Strikes up to Israel; Hopes Saudis Join Abraham Accords Soon - Haaretz — Trump Says Iran Strikes up to Israel; Hopes Saudis Join Abraham Accords Soon  Haaretz",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ3Y1aTM5ZEdZaDBidHJrNF8xTkpzN2t1V3BEeW1Xa2xVTzR4M2FLMXMwOGRfYWZjVVpmVFJWQm1ZMDZVbzNMclpLV0UwcEJZX3JvbUJtb0hQSXU4bkhWSXBZUVhIcDVwanprN21TTEJna054b2ZfWEJ5Y3FSZklYRy1uUEdxRUZqc3l5X3hkSzk1WWozb3Y4UG9Fb2xieHh3a1RFS3BQUl95d1AyZkpaZ2tmd0VKQWt5dVBiR2pja1VGaHQ4dmhheFlZZW5QNDVYZjN1UXh0SDE1R28zVTlOU2liWXFudHZ3U05fekljcWhKQTctamUtMl9n?oc=5",
-   "time": "2026-12-14T01:05:00+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMihgFBVV95cUxOd2VZbndCWkRrTTJPazUyQnVxU1FOTlBueURTU2FIRnpWdVZrN201eTBxUG94UUhUWEhKRk0ybWJTckNmMDNadnBDRl9odmV1emN5VDhFeHV0LWNDc3BXTlozRGYwVjdIN2xGRGc3V09fakpqUUk1Ynh0emI5eEduU1RCTy1mdw?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump: Resuming strikes on Iran up to Israel - Egyptian Gazette — Trump: Resuming strikes on Iran up to Israel  Egyptian Gazette",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd2VZbndCWkRrTTJPazUyQnVxU1FOTlBueURTU2FIRnpWdVZrN201eTBxUG94UUhUWEhKRk0ybWJTckNmMDNadnBDRl9odmV1emN5VDhFeHV0LWNDc3BXTlozRGYwVjdIN2xGRGc3V09fakpqUUk1Ynh0emI5eEduU1RCTy1mdw?oc=5",
-   "time": "2026-12-14T01:03:13+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sRlllanUza29pTjh6ZDVBLVVLdjFUNDNIVW83Q3N2WVdzNERiVFVQS1lkVk5Hd2Nqdnl6QVB3VVJSVWFDYzZRUl9JakFXTHMtWHNqNFlGM1pvREJCdjA4?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Donald Trump says choice to strike Iran is Israel's to make - The Jerusalem Post — Donald Trump says choice to strike Iran is Israel's to make  The Jerusalem Post",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sRlllanUza29pTjh6ZDVBLVVLdjFUNDNIVW83Q3N2WVdzNERiVFVQS1lkVk5Hd2Nqdnl6QVB3VVJSVWFDYzZRUl9JakFXTHMtWHNqNFlGM1pvREJCdjA4?oc=5",
-   "time": "2026-12-14T01:01:46+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:presstv/218705",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "New York mayor links mosque shooting to 'normalization of anti-Muslim rhetoric' in US\n\nNew York Mayor Zohran Mamdani has condemned the deadly Milwaukee mosque shooting, linking such attacks to \"normalization\" of anti-Muslim political rhetoric in the United States.\n\n@PressTV",
-   "url": "https://t.me/presstv/218705",
-   "time": "2026-12-14T00:41:14+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:farsna/479812",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "حملهٔ رژیم صهیونیستی به اردوگاه آوارگان در غزه  🔹المیادین: درپی حملۀ رژیم صهیونیستی به اردوگاه آوارگان جبالیا در شمال نوار غزه، تاکنون ۳ نفر شهید و تعدادی مجروح شدند. @Farsna",
-   "url": "https://t.me/farsna/479812",
-   "time": "2026-12-14T00:03:05+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive — IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting 'oil smuggling' in Hormuz Strait.",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-   "time": "2026-12-14T00:00:00+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMivwRBVV95cUxOMGVOQ1J2SVpZZk94NWp5S1d2THYzdGo1eVV3Tm94Q0lYQkRXZHJQeHM4SlJJYTdiWTR4V283M3FtbWdxSTUyRFJkVmhlNk9GcXZYSG5IY1dwdGtEdGpiZUVYams0VThmTFh4aFZ4VWpJQnFPVjRQWTJlNEw4cXFWd214THBNbW95VXlsYzl4TS12SGN0c3lRREVIU3ZVWjBaM3BEYUttNXJFczFBaHhEaEZoWDVEbmZMMFpTQzIwWnhlSXdWNnJJUmxVd21CZDRoX2lidXE3RXpXcnFyRUxKZm5uTzFabEdEeS1KS3VtdzZaVVl5TDk5NlowRHc3TzBNR2dmUTVwbGZHbXY3M1RDZjd4c2FZcWZBa0kyMHJzNi03eFNWcF90cE82VXpoUmFMaW1nODZUemV1enE0U0FQYTVlOXV5cE5GOUpHSFduQTNQOTl3dGR6SERfaVhxNXpOUXhlQUN2YklCMXhYazh3R2RVdlFJbVZNRngtQ2dOc2dld29yaHFlakxUWlA5RWVUS3MxVXFJRnV1bW5sbGtyaklweS1BS1ZrdXViVTZIY0ktNzYtRDJhcTU0d245YkllcTF2UXVIanRleXl6Y0d4RkMzd1pjcmFFZnpTZjZxckZoejJ6dEFTeHktajVUY2V0cnB5U1dqdjdlN1VCcG0tVlcxcGROeEhrWERVSDl4U1hjQ3JZRXdTOXpxbVl5Sy1lS2ZYWkg5SE9BUk5GOVNSNUhKS19hWjhNU292ZkJLUQ?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "ترمب يلوح بهجوم على إيران والكويت تتصدى لمسيّرات - اندبندنت عربية — ترمب يلوح بهجوم على إيران والكويت تتصدى لمسيّرات  اندبندنت عربية",
-   "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxOMGVOQ1J2SVpZZk94NWp5S1d2THYzdGo1eVV3Tm94Q0lYQkRXZHJQeHM4SlJJYTdiWTR4V283M3FtbWdxSTUyRFJkVmhlNk9GcXZYSG5IY1dwdGtEdGpiZUVYams0VThmTFh4aFZ4VWpJQnFPVjRQWTJlNEw4cXFWd214THBNbW95VXlsYzl4TS12SGN0c3lRREVIU3ZVWjBaM3BEYUttNXJFczFBaHhEaEZoWDVEbmZMMFpTQzIwWnhlSXdWNnJJUmxVd21CZDRoX2lidXE3RXpXcnFyRUxKZm5uTzFabEdEeS1KS3VtdzZaVVl5TDk5NlowRHc3TzBNR2dmUTVwbGZHbXY3M1RDZjd4c2FZcWZBa0kyMHJzNi03eFNWcF90cE82VXpoUmFMaW1nODZUemV1enE0U0FQYTVlOXV5cE5GOUpHSFduQTNQOTl3dGR6SERfaVhxNXpOUXhlQUN2YklCMXhYazh3R2RVdlFJbVZNRngtQ2dOc2dld29yaHFlakxUWlA5RWVUS3MxVXFJRnV1bW5sbGtyaklweS1BS1ZrdXViVTZIY0ktNzYtRDJhcTU0d245YkllcTF2UXVIanRleXl6Y0d4RkMzd1pjcmFFZnpTZjZxckZoejJ6dEFTeHktajVUY2V0cnB5U1dqdjdlN1VCcG0tVlcxcGROeEhrWERVSDl4U1hjQ3JZRXdTOXpxbVl5Sy1lS2ZYWkg5SE9BUk5GOVNSNUhKS19hWjhNU292ZkJLUQ?oc=5",
-   "time": "2026-12-13T22:44:30+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiTkFVX3lxTE95QnVvR2RJUlMxRDdlMW9iWXRrb044NFBSQm1URmtrX01sRkRzT1U3QWFQdWFKMnZxRFZwTFVlb0tzQnRoZ004cVhuYlJnZw?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "אתגרי הביטחון וחילופי השלטון - האם איראן ירדה מהפרק? - C14 — אתגרי הביטחון וחילופי השלטון - האם איראן ירדה מהפרק?  C14",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95QnVvR2RJUlMxRDdlMW9iWXRrb044NFBSQm1URmtrX01sRkRzT1U3QWFQdWFKMnZxRFZwTFVlb0tzQnRoZ004cVhuYlJnZw?oc=5",
-   "time": "2026-12-13T22:36:12+00:00",
-   "keywords": [
-    "איראן"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbW5vZWZGN0ExM2czR0cxSkV6REprbHBMYkhNM2FuWEZGNVB5N3lOQTFNVGQ4bU1FTElETlQyLVI2UW9sNkNwRmJfQ1VBWVNha055Q3lXaDJhQkNXS3lBYm9HMjYwSlJjbGdKN3Nhb1pabGloR2VqNWtFYWVFcFJvSzhaYk9fa2I40gGcAUFVX3lxTFB5b1FabEhXR0JKSi13NkduZ01XajIyOXZXaEh2SS1YRTNteWxVRktkOEM1bFlRQnJjc2x6N0JNTmp4MkYwRTZrbVpWdW96X0JtNTFFVjNnUmVQUk15dl83bnRCNDdEdXFQWS1NUVRnRFpKeXV5SEJHemtZTTlRODEzTk5DVG5wQ3l5QV9LMGFNdzUtLXdHaTJueDdUag?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump to meet Israel's new prime minister as Iran strikes loom - Chosunbiz — Trump to meet Israel's new prime minister as Iran strikes loom  Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbW5vZWZGN0ExM2czR0cxSkV6REprbHBMYkhNM2FuWEZGNVB5N3lOQTFNVGQ4bU1FTElETlQyLVI2UW9sNkNwRmJfQ1VBWVNha055Q3lXaDJhQkNXS3lBYm9HMjYwSlJjbGdKN3Nhb1pabGloR2VqNWtFYWVFcFJvSzhaYk9fa2I40gGcAUFVX3lxTFB5b1FabEhXR0JKSi13NkduZ01XajIyOXZXaEh2SS1YRTNteWxVRktkOEM1bFlRQnJjc2x6N0JNTmp4MkYwRTZrbVpWdW96X0JtNTFFVjNnUmVQUk15dl83bnRCNDdEdXFQWS1NUVRnRFpKeXV5SEJHemtZTTlRODEzTk5DVG5wQ3l5QV9LMGFNdzUtLXdHaTJueDdUag?oc=5",
-   "time": "2026-12-13T22:36:00+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Milwaukee mourns David Alston, mosque volunteer killed in shooting — David Alston, is being remembered as a hero after being shot dead in an attack on a Milwaukee mosque.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
-   "time": "2026-12-13T21:55:19+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:ClashReport/110169",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Ukrainian drone attack on Voronezh  started a large fire at an industrial plant. \n\nThe target has been identified as the Voronezhsintezkauchuk synthetic rubber factory.\n\nIt is one of Russia's largest synthetic rubber producers. \n\nUkrainian sources describe its output as dual-use, including tires for military vehicles and materials linked to solid rocket fuel.",
-   "url": "https://t.me/ClashReport/110169",
-   "time": "2026-12-13T21:43:54+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:shin_persian/13947",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Shin ✓  @hey_itsmyturn\n\nMissiles launched nearby.\n\n01:08 local | 2138Z\nJask, Hormozgan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/nnSqpTPFkXqH7x-CA9UV0pi9\n\nترجمه خودکار فارسی\n\nموشک‌هایی در نزدیکی شلیک شدند.\n\n۰۱:۰۸ به وقت محلی | 2138Z (۰۱:۰۸ به وقت تهران)\nجاسک، استان هرمزگان، ایران\n\n[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/nnSqpTPFkXqH7x-CA9UV0pi9\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/13947",
-   "time": "2026-12-13T21:42:30+00:00",
-   "keywords": [
-    "missile",
-    "موشک"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/297504",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "🔻 ایران از هدف قرار دادن یک پهپاد آمریکایی در شرق تنگه هرمز خبر داد\n\nمنابع نظامی در ایران از هدف قرار دادن یک فروند پهپاد ام‌کیو۹ ارتش آمریکا خبر داده‌اند و مدعی شده‌اند که هواپیمای بدون سرنشین را در روز یکشنبه در شرق تنگه هرمز سرنگون کرده‌اند.\n\nخبرگزاری‌های رسمی در ایران تصاویر ویدیویی هم منتشر کرده‌اند که آن را همزمان با اطلاعیه ارتش این کشور و مرتبط به لحظه هدف قرار گرفتن این پهپاد گزارش کرده‌اند.\n\nفرماندهی مرکزی ارتش آمریکا - سنتکام - به این گزارش واکنشی نشان نداده است.\n\nhttps://bbc.in/4AfkWXP\n@BBCPersian",
-   "url": "https://t.me/bbcpersian/297504",
-   "time": "2026-12-13T21:42:01+00:00",
-   "keywords": [
-    "پهپاد"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:ClashReport/110168",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Two Turkish-operated merchant ships, the MIRA and AURELIA, were reportedly hit by drones in the Black Sea while sailing to Russian ports. \n\nUkrainian monitoring channels attributed the strikes to Ukrainian kamikaze drones.\n\nBoth are operated by Türkiye's Kalyoncu Shipping and fly the Cameroonian flag. \n\nBoth kept moving under their own power and headed for the Turkish coast off Bafra. \n\nThe MIRA had rescued the 15-member crew of the LIDER ILYAS on December 6, after drones hit that ship about 130 km off Tuapse. \n\nThe AURELIA was also struck in January 2026, off Samsun.",
-   "url": "https://t.me/ClashReport/110168",
-   "time": "2026-12-13T21:41:33+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3lOdHh4ZVFZVHRvcUU3SjVtN3g0NnI4SVpjWUM3c2c1VEpNWldqajV2aG8tTVRDakw1MDA4VXp6WmQyMzZvc2MxWlVrYzRSOTZkazZYMGlpVWtWRFM1Z0p5Umo5YjhDU0VfZ2ZUU3B5WVhMSkVaOHBfY0NRS2xLd2tVQ25aLUZ3eC1IOUJWdzBkZDNmWHYzenQ1bmRrekVsV084Ynlzbk1rbXJQbUJSTjUxbzE5QTNhZWFTSmUxbllNZw?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Iran claims mines hit five tankers in Strait of Hormuz, US denies any ships hit - The Times of Israel — Iran claims mines hit five tankers in Strait of Hormuz, US denies any ships hit  The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3lOdHh4ZVFZVHRvcUU3SjVtN3g0NnI4SVpjWUM3c2c1VEpNWldqajV2aG8tTVRDakw1MDA4VXp6WmQyMzZvc2MxWlVrYzRSOTZkazZYMGlpVWtWRFM1Z0p5Umo5YjhDU0VfZ2ZUU3B5WVhMSkVaOHBfY0NRS2xLd2tVQ25aLUZ3eC1IOUJWdzBkZDNmWHYzenQ1bmRrekVsV084Ynlzbk1rbXJQbUJSTjUxbzE5QTNhZWFTSmUxbllNZw?oc=5",
-   "time": "2026-12-13T21:25:41+00:00",
-   "keywords": [
-    "tanker"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:shin_persian/13946",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Shin ✓  @hey_itsmyturn\n\nMissile launch toward the sea.\n\n00:41 local | 2111Z\nJask, Hormozgan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/Iog8Sg4lJeRv7i2aCE00GplI\n\nترجمه خودکار فارسی\n\nپرتاب موشک به سوی دریا.\n\n۰۰:۴۱ به وقت محلی | 2111Z (۰۰:۴۱ به وقت تهران)\nجاسک، استان هرمزگان، ایران\n\n[پست با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/Iog8Sg4lJeRv7i2aCE00GplI\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/13946",
-   "time": "2026-12-13T21:13:31+00:00",
-   "keywords": [
-    "missile",
-    "موشک"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:shin_persian/13945",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Eye OSINT ✓  @AlexiaNoel94927\n\n🚨🇮🇷Iranian Air Defense Forces Down US MQ-9 Drone Over the Strait of Hormuz\n\nIranian Army Public Relations:\n\"Continuing its ongoing monitoring of regional aerial activity, the Iranian Army's Air Defense Force operating under the country's Integrated Air Defense Network targeted and destroyed an American MQ-9 drone over the eastern Strait of Hormuz using domestically produced systems.\"\n\nترجمه خودکار فارسی\n\n🚨🇮🇷نیروهای پدافند هوایی ایران پهپاد آمریکایی ام‌کیو-۹ را بر فراز تنگه هرمز سرنگون کردند\n\nروابط عمومی ارتش ایران:\n«در ادامه رصد مستمر فعالیت‌های هوایی منطقه، نیرو",
-   "url": "https://t.me/shin_persian/13945",
-   "time": "2026-12-13T21:11:15+00:00",
-   "keywords": [
-    "پهپاد"
-   ],
-   "emojis": [
-    "🇮🇷"
-   ],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:shin_persian/13943",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Shin ✓  @hey_itsmyturn\n\nMissile launch toward the sea.\n\n23:26 local | 1956Z\nJask, Hormozgan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/PeTNiVyFnB7hd0gAh093Itjd\n\nترجمه خودکار فارسی\n\nشلیک موشک به سمت دریا.\n\n۲۳:۲۶ به وقت محلی | 1956Z (۲۳:۲۶ به وقت تهران)\nجاسک، استان هرمزگان، ایران\n\n[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/PeTNiVyFnB7hd0gAh093Itjd\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/13943",
-   "time": "2026-12-13T19:59:24+00:00",
-   "keywords": [
-    "missile",
-    "موشک"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes - Axios — Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes  Axios",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5",
-   "time": "2026-12-13T19:48:18+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:shin_persian/13941",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Shin ✓  @hey_itsmyturn\n\nMissile launch from Sardasht.\n\n22:58 local | 1928Z\nKhuzestan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/ZsPxlhSWHHABkEkSuzMRStsR\n\nترجمه خودکار فارسی\n\nپرتاب موشک از سردشت.\n\n۲۲:۵۸ به وقت محلی | 1928Z (۲۲:۵۸ به وقت تهران)\nاستان خوزستان، ایران\n\n[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/ZsPxlhSWHHABkEkSuzMRStsR\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/13941",
-   "time": "2026-12-13T19:30:59+00:00",
-   "keywords": [
-    "missile",
-    "موشک"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:shin_persian/13940",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Shin ✓  @hey_itsmyturn\n\nMissile launch in Jask.\n\n22:46 local | 1916Z\nHormozgan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/SwPprff_G2OUoSkaGTWj-7RE\n\nترجمه خودکار فارسی\n\nپرتاب موشک در جاسک.\n\n۲۲:۴۶ به وقت محلی | 1916Z (۲۲:۴۶ به وقت تهران)\nاستان هرمزگان، ایران\n\n[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/SwPprff_G2OUoSkaGTWj-7RE\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/13940",
-   "time": "2026-12-13T19:18:53+00:00",
-   "keywords": [
-    "missile",
-    "موشک"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:idfofficial/19605",
-   "kind": "tg",
-   "src": "idfofficial",
-   "text": "Joint IDF, ISA, Israel Police and COGAT announcement:\n\nAs part of the Interagency Task Force's activities: Security forces conducted enforcement operations at three illegal outposts in the Samaria and Binyamin Regional Brigades and apprehended nine suspects during a riot\n\nEarlier today (Sunday), security forces, guided by the ISA, operated to evacuate an illegal outpost established in a closed military zone near the Beit Lid area. The outpost has been established and evacuated numerous times in the past, in accordance with the political echelon’s decision. \n\nDuring the enforcement operation, t",
-   "url": "https://t.me/idfofficial/19605",
-   "time": "2026-12-13T19:17:56+00:00",
-   "keywords": [
-    "evacuat"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:abualiexpress/135229",
-   "kind": "tg",
-   "src": "abualiexpress",
-   "text": "צרות באיחוד האירופי : מארין לה פן נגד האיחוד האירופי והתשלומים שנדרשת צרפת לשלם לו. מזהירה מפני מחטף של מקרון בנושא\n\nמועמדת הימין לנשיאות צרפת, מארין לה פן במהלך ביקורה במאיוט (מחוז צרפתי ליד מדגסקר באוקיינוס ההודי) :\n\n\"צרפת משלמת כיום 26 מיליארד אירו בשנה לאיחוד האירופי. \nגברת פון דר ליין (נשיאת נציבות האיחוד) רוצה שנשלם 36 מיליארד אירו בשנה החל מ-2028, ואף עד 42 מיליארד אירו אם לא תצליח להטיל את המסים האירופיים החדשים שהיא מבקשת לקדם. זאת בשעה שהחוב של ארצנו עולה על 3.5 טריליון אירו. \nאין בכך שום היגיון. \n\nצרפת אינה צריכה לשאת, מכספי המסים שלנו, במחיר ההחלטות השגויות והמגמה הפדרליסטית של ארג",
-   "url": "https://t.me/abualiexpress/135229",
-   "time": "2026-12-13T19:15:27+00:00",
-   "keywords": [
-    "טיל"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:shin_persian/13939",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Shin ✓  @hey_itsmyturn\n\nMissile launch from Behbahan.\n\n22:31 local | 1901Z\nKhuzestan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/va4YdcHixtK1Z2cxhZGtYOEB\n\nترجمه خودکار فارسی\n\nشلیک موشک از بهبهان.\n\n۲۲:۳۱ به وقت محلی | 1901Z (۲۲:۳۱ به وقت تهران)\nاستان خوزستان، ایران\n\n[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/va4YdcHixtK1Z2cxhZGtYOEB\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/13939",
-   "time": "2026-12-13T19:03:20+00:00",
-   "keywords": [
-    "missile",
-    "موشک"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:shin_persian/13937",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Shin ✓  @hey_itsmyturn\n\n2 missiles launched from around Omidiyeh.\n\n22:17 local | 1847Z\nKhuzestan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/MEUi1p284BTaybM8R4snfeJw\n\nترجمه خودکار فارسی\n\n۲ موشک از حوالی امیدیه شلیک شدند.\n\n۲۲:۱۷ به وقت محلی | 1847Z (۲۲:۱۷ به وقت تهران)\nاستان خوزستان، ایران\n\n[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/MEUi1p284BTaybM8R4snfeJw\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/13937",
-   "time": "2026-12-13T18:49:26+00:00",
-   "keywords": [
-    "missile",
-    "موشک"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:abualiexpress/135228",
-   "kind": "tg",
-   "src": "abualiexpress",
-   "text": "מחירי סוף שנה מטורפים במילגה!\n\nמבצעי דצמבר כבר כאן עם מחירים שאסור לפספס!\n\nפופים, כורסאות רביצה, מצעים ועוד המון מוצרים שאתם אוהבים במחירים שווים במיוחד!\n\n💥 זה הזמן לקנות, להתחדש ולחסוך בגדול!\n\nאל תפספסו >>\nhttps://is.gd/D98kDp",
-   "url": "https://t.me/abualiexpress/135228",
-   "time": "2026-12-13T18:30:01+00:00",
-   "keywords": [],
-   "emojis": [
-    "💥"
-   ],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVBZTlVldzNQZXlGa1hEYmRWWllMTzlGWTRGaE9Nc2habWo4aWNhclZJUUZXeU1hLU5PY2RHM0ZLMGxmT2FxdHdIc2hqS0FFY0d1bktfcllmNXhhS2ZMSkdFUnRTNkhMYklqSms4dHlINEtCSmdYYlI2THdQbmR3cDBSZFFMUW1JbE9aQ1hwUGJneEN2VFlEV0Z1ZHlVbGtfR1dtZ2ZPQQ?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Gold Star family demands answers on Iranian attack that hit strategic U.S. position - CBS News — Gold Star family demands answers on Iranian attack that hit strategic U.S. position  CBS News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVBZTlVldzNQZXlGa1hEYmRWWllMTzlGWTRGaE9Nc2habWo4aWNhclZJUUZXeU1hLU5PY2RHM0ZLMGxmT2FxdHdIc2hqS0FFY0d1bktfcllmNXhhS2ZMSkdFUnRTNkhMYklqSms4dHlINEtCSmdYYlI2THdQbmR3cDBSZFFMUW1JbE9aQ1hwUGJneEN2VFlEV0Z1ZHlVbGtfR1dtZ2ZPQQ?oc=5",
-   "time": "2026-12-13T18:11:28+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T22:06:14.895644+00:00"
-  },
-  {
-   "id": "tg:abualiexpress/135226",
-   "kind": "tg",
-   "src": "abualiexpress",
-   "text": "שמות ההרוגים בתקיפה בדיר אלבלח : קאסם אבו ג'מיזה מואמן אבו ג'מיזה פצ'ל חמדאן (אבו אסמאעיל)  כדי להגיב לכתבה לחצו כאן",
-   "url": "https://t.me/abualiexpress/135226",
-   "time": "2026-12-13T18:04:35+00:00",
-   "keywords": [
-    "תקיפה"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qSHI4NnB2dFhUbVRBdjVyNmpuRDdZdE9zQXNURzlEaWNmbUx0VnlPWVF0V0VGZllzR3FxbHRoZG95Vi1yOEtfMzY1UTd2MVoxbVJz?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "استطلاع: 65% من الإسرائيليين يؤيدون شن هجوم على إيران - شبكة تواصل الإخبارية — استطلاع: 65% من الإسرائيليين يؤيدون شن هجوم على إيران  شبكة تواصل الإخبارية",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qSHI4NnB2dFhUbVRBdjVyNmpuRDdZdE9zQXNURzlEaWNmbUx0VnlPWVF0V0VGZllzR3FxbHRoZG95Vi1yOEtfMzY1UTd2MVoxbVJz?oc=5",
-   "time": "2026-12-13T17:54:31+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMirgNBVV95cUxQQUViWDRTZWJYMDRQRGlUaUQybGZ3SEdoVEpCU1plQ1hLMjVWZ2NmUHJtQkhETThwbTRPQ3pBamctOEJrdl84WEdfNGdFOG91UWZzQ2NpclZ0M2JkRlAtY0Y4UndRaWpldTIxSHFsTTVQVGc5OG5WMmlrU1hKOExmVzlLLTRkQ0NXM1plSnplQXhQcGptRU5GY190bVl2WXFfaDJFdzRQTUJtaURsMGkwVDJkZ3pjNU5sZ21nRnJCMk8tWVVwS29TbVEtNEhlU2JjUVFwcGNsR3Y2RmlNUUE3ZGZYN1Etc3duYmdON2xWNW5Na2J6Ync2N1ZmWjhUR1VtaVQ5cE0zcjU0T0cwZy1pZzE4TklETFJoLXJJdHJhMllnS25OR3lNR2hBaEFweDNMZ0MwMkQ2NzBHM0kxaEd4eDMzWFRVd1R6dldrZDdkS0d4aGRwV3YzTmhRbUh4LUFGUUZ1VFRLWWVjeWYwMXBEZzVralUzWEJ5em5YNFZxVmZOU1VxLTFlSTNwZVRDeGxSanVUTG5FeENpeEs2a3pGSDhyR3VRamtUOXVzcWNR0gGzA0FVX3lxTE9OY1lsSDlzbzY5LXl6Yjh1a194YVY2d1ZNQWhCWURFbWViNVNpLVU3d1pFOGx3b2k2UEtiZE9tMG1qQmxUNnNjekFNOXBUdktlbzN3aTZ2alhvZlNwRWU0d2M4bi1iUXVOTFEwdHI1bWFVaEdjdlV4OGdVR2JKdk5pVktIdHRRMFEySm5CY3dTaTlnY0NTSXN3ejFoWUhBOVBPSzJ2NEU0SFBjT3hfa1gxV2g2a3ZvNGZBYVFQU21teHE0MUQ3MnFaOFVIVnc4eWJETl9SQldvbGJmLVBoX1l5c0VPMTZLc01TaDljYkV0N2F6WWhFU3ZaX2sxZnROTWxGR3NWbE8tUFVoU0xuVVJRQzJ6SWl2eGpHc0xXenNabFFKaUFRd3pFR0xuRmZzREZIcVNqRzdKdjFZRm9LNU5VZnlldm1WRmFwOVhPTi0ydDZXcmxYaTJFZHRLOGVkV2hjSFgzb1pOazFOUmtBSW01U0pXZlpJUE1iU1RjMVpxcThlWnY4YVNwNklVVEVfR2gxTlVoWHF4emYxNG9JVm1wWUJzc2VfSmdyVXF3d1UtWUlWOA?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "استطلاع: 65% من الإسرائيليين يؤيدون شن هجوم على إيران - المدن — استطلاع: 65% من الإسرائيليين يؤيدون شن هجوم على إيران  المدن",
-   "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQQUViWDRTZWJYMDRQRGlUaUQybGZ3SEdoVEpCU1plQ1hLMjVWZ2NmUHJtQkhETThwbTRPQ3pBamctOEJrdl84WEdfNGdFOG91UWZzQ2NpclZ0M2JkRlAtY0Y4UndRaWpldTIxSHFsTTVQVGc5OG5WMmlrU1hKOExmVzlLLTRkQ0NXM1plSnplQXhQcGptRU5GY190bVl2WXFfaDJFdzRQTUJtaURsMGkwVDJkZ3pjNU5sZ21nRnJCMk8tWVVwS29TbVEtNEhlU2JjUVFwcGNsR3Y2RmlNUUE3ZGZYN1Etc3duYmdON2xWNW5Na2J6Ync2N1ZmWjhUR1VtaVQ5cE0zcjU0T0cwZy1pZzE4TklETFJoLXJJdHJhMllnS25OR3lNR2hBaEFweDNMZ0MwMkQ2NzBHM0kxaEd4eDMzWFRVd1R6dldrZDdkS0d4aGRwV3YzTmhRbUh4LUFGUUZ1VFRLWWVjeWYwMXBEZzVralUzWEJ5em5YNFZxVmZOU1VxLTFlSTNwZVRDeGxSanVUTG5FeENpeEs2a3pGSDhyR3VRamtUOXVzcWNR0gGzA0FVX3lxTE9OY1lsSDlzbzY5LXl6Yjh1a194YVY2d1ZNQWhCWURFbWViNVNpLVU3d1pFOGx3b2k2UEtiZE9tMG1qQmxUNnNjekFNOXBUdktlbzN3aTZ2alhvZlNwRWU0d2M4bi1iUXVOTFEwdHI1bWFVaEdjdlV4OGdVR2JKdk5pVktIdHRRMFEySm5CY3dTaTlnY0NTSXN3ejFoWUhBOVBPSzJ2NEU0SFBjT3hfa1gxV2g2a3ZvNGZBYVFQU21teHE0MUQ3MnFaOFVIVnc4eWJETl9SQldvbGJmLVBoX1l5c0VPMTZLc01TaDljYkV0N2F6WWhFU3ZaX2sxZnROTWxGR3NWbE8tUFVoU0xuVVJRQzJ6SWl2eGpHc0xXenNabFFKaUFRd3pFR0xuRmZzREZIcVNqRzdKdjFZRm9LNU5VZnlldm1WRmFwOVhPTi0ydDZXcmxYaTJFZHRLOGVkV2hjSFgzb1pOazFOUmtBSW01U0pXZlpJUE1iU1RjMVpxcThlWnY4YVNwNklVVEVfR2gxTlVoWHF4emYxNG9JVm1wWUJzc2VfSmdyVXF3d1UtWUlWOA?oc=5",
-   "time": "2026-12-13T17:50:41+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T22:06:14.895644+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XSEN6X3JGWW5pZ1g5NFQyNl90OVE0OXdFcUtJMXhZZWlEYzc1VThXdWxsSkJYMHkwbTRYYjJhQ1dIWGlhOGV4WndBT2VmUVVwTE5v?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Israel's new government declines large-scale strike on Iran - شبكة تواصل الإخبارية — Israel's new government declines large-scale strike on Iran  شبكة تواصل الإخبارية",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XSEN6X3JGWW5pZ1g5NFQyNl90OVE0OXdFcUtJMXhZZWlEYzc1VThXdWxsSkJYMHkwbTRYYjJhQ1dIWGlhOGV4WndBT2VmUVVwTE5v?oc=5",
-   "time": "2026-12-13T17:35:23+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:idfofficial/19604",
-   "kind": "tg",
-   "src": "idfofficial",
-   "text": "IDF: Operational Cooperation at Sea: The Israeli Navy in a Multinational Naval Exercise\n\nLast week, a joint naval exercise took place between the Israeli and Hellenic Navies. The exercise was commanded by the Commander of the Haifa Naval Base and the Deputy Chief of the Hellenic Navy.\n\nThe exercise was led by the Israeli Navy's Missile Boat Flotilla , with the participation of forces from the 916th Patrol Squadron, the Underwater Missions Unit, the 193rd Squadron, and additional forces. During the exercise, forces practiced building a joint maritime situational picture, air defense drills, and",
-   "url": "https://t.me/idfofficial/19604",
-   "time": "2026-12-13T17:31:30+00:00",
-   "keywords": [
-    "missile"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:ClashReport/110157",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Mamdani on anti-Muslim attacks:\n\nWhat we've seen for far too long across this country is a normalization of bigotry in general, and also specifically towards Muslims.\n\nIt is one that creates a permission structure for this kind of violence.\n\nEven in this moment of mourning, you have seen prominent figures, especially within the Republican Party, for whom this is not a moment of mourning, but rather it is one simply of silence, because it is the natural conclusion of so much of what has been said.",
-   "url": "https://t.me/ClashReport/110157",
-   "time": "2026-12-13T17:06:48+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:warmonitors/46998",
-   "kind": "tg",
-   "src": "warmonitors",
-   "text": "⚡️ Russian Geran-5k5 jet-drone strikes targeted the ruins of the Antonovskyi Bridge in Kherson Oblast and the hydroelectric power plant in Zaporizhzhia City.\n\n💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18",
-   "url": "https://t.me/warmonitors/46998",
-   "time": "2026-12-13T15:50:56+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:abualiexpress/135219",
-   "kind": "tg",
-   "src": "abualiexpress",
-   "text": "האיראנים מאיימים בתקיפת בסיס ירדני \n\nכך פרסמה סוכנות הידיעות תסנים המזוהה עם משמרות המהפכה האיראנים: \n\n🔹 הפרת המרחב האווירי של הרפובליקה האסלאמית של איראן על ידי כטב\"מים צבאיים אמריקאיים, ללא קשר למקום שממנו המריאו, נחשבת לפעולה המסלימה את המתיחות.\n\n🔹 הכוחות המזוינים של הרפובליקה האסלאמית של איראן שומרים לעצמם את הזכות להגיב באופן מידתי לפעולות התוקפניות של צבא ארה\"ב, במסגרת הזכות להגנה עצמית לגיטימית.\n\n🔸 הסבר למפה: נתיב הטיסה של הכטב\"ם האמריקאי ה-59 מדגם MQ-9, מבסיס חיל האוויר מוופק א-סלטי בירדן ועד לאזור המפרץ הפרסי, והשמדתו מדרום לבושהר.\n\n2 תגובות",
-   "url": "https://t.me/abualiexpress/135219",
-   "time": "2026-12-13T15:49:14+00:00",
-   "keywords": [
-    "איראן"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:presstv/218657",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "Iraqi resistance group voices full solidarity with Yemeni nation, Ansarullah \n\nAn Iraqi anti-terror resistance group has denounced the ongoing Saudi onslaught and crippling blockade against Yemen, voicing solidarity with the nation and its Ansarullah resistance group as Saudi Arabia escalates its airstrikes on civilian infrastructure across the country.\n\n@PressTV",
-   "url": "https://t.me/presstv/218657",
-   "time": "2026-12-13T13:54:00+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-13T13:55:02.436384+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC — U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz  CNBC",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?oc=5",
-   "time": "2026-12-13T13:40:33+00:00",
-   "keywords": [
-    "tanker"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-14T04:54:22.318191+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/371308",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "ولادیمیر پوتین، رییس‌جمهوری روسیه، از عملیاتی شدن موشک بالستیک قاره‌پیمای سارمات با قابلیت حمل کلاهک هسته‌ای خبر داد و گفت روسیه آماده مقابله با هرگونه حمله احتمالی کشورهای اروپایی است.\n\nهم‌زمان، فایننشال تایمز گزارش داد دونالد ترامپ، ولودیمیر زلنسکی را به مانع‌تراشی در مسیر صلح متهم کرده و از او خواسته است برای مذاکره مستقیم با پوتین به مسکو سفر کند. روسیه در تازه‌ترین حملات شبانه خود، ۱۰۵ پهپاد به سوی اوکراین شلیک کرده است.\n\nگفت‌وگو با لی‌لی نیکفر، خبرنگار ایران‌اینترنشنال\n@iranintltv",
-   "url": "https://t.me/IranintlTV/371308",
-   "time": "2026-12-13T13:24:29+00:00",
-   "keywords": [
-    "حمله",
-    "موشک",
-    "پهپاد"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-13T13:55:02.436384+00:00"
-  },
-  {
-   "id": "tg:presstv/218652",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "Iran attends Vietnam defense expo, showcases advanced missiles, drones \n\nIran’s Defense Ministry has participated in the Vietnam International Defense Expo (VIDEX 2026), putting on display a wide range of domestically developed achievements and capabilities in the fields of missiles, drones, air defenses, radars, electro-optical systems, naval industries, and aerospace.\n\n@PressTV",
-   "url": "https://t.me/presstv/218652",
-   "time": "2026-12-13T13:21:09+00:00",
-   "keywords": [
-    "missile"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-13T13:55:02.436384+00:00"
-  },
-  {
-   "id": "tg:shin_persian/13912",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Shin ✓  @hey_itsmyturn\n\nMissile launch.\n\n16:43 local | 1313Z\nJask, Hormozgan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/oLM2p5RhYvDW6b0ewyimEarW\n\nترجمه خودکار فارسی\n\nشلیک موشک.\n\n۱۶:۴۳ به وقت محلی | 1313Z (۱۶:۴۳ به وقت تهران)\nجاسک، استان هرمزگان، ایران\n\n[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/oLM2p5RhYvDW6b0ewyimEarW\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/13912",
-   "time": "2026-12-13T13:15:47+00:00",
-   "keywords": [
-    "missile",
-    "موشک"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-13T13:55:02.436384+00:00"
-  },
-  {
-   "id": "tg:shin_persian/13911",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Shin ✓  @hey_itsmyturn\n\nAnother launch of 2 missiles from the area around Behbahan.\n\n16:41 local | 1311Z\nKhuzestan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/YM6Dbpe68_O3PcXaKS4cK_rU\n\nترجمه خودکار فارسی\n\nشلیک ۲ موشک دیگر از حوالی بهبهان.\n\n۱۶:۴۱ به وقت محلی | 1311Z (۱۶:۴۱ به وقت تهران)\nاستان خوزستان، ایران\n\n[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/YM6Dbpe68_O3PcXaKS4cK_rU\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/13911",
-   "time": "2026-12-13T13:13:17+00:00",
-   "keywords": [
-    "missile",
-    "موشک"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-13T13:55:02.436384+00:00"
-  },
-  {
-   "id": "tg:shin_persian/13908",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Shin ✓  @hey_itsmyturn\n\nAnother missile launch from Sardasht near Behbahan.\n\n16:24 local | 1254Z\nKhuzestan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/CHvVJ-dO5tQAyEH3DDh1_Z_O\n\nترجمه خودکار فارسی\n\nیک پرتاب موشک دیگر از سردشت در نزدیکی بهبهان.\n\n۱۶:۲۴ به وقت محلی | 1254Z (۱۶:۲۴ به وقت تهران)\nاستان خوزستان، ایران\n\n[پست با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]\nhttps://fromiran.sh1n.org/incidents/CHvVJ-dO5tQAyEH3DDh1_Z_O\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/13908",
-   "time": "2026-12-13T12:56:18+00:00",
-   "keywords": [
-    "missile",
-    "موشک"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-13T13:55:02.436384+00:00"
-  },
-  {
-   "id": "tg:shin_persian/13906",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Shin ✓  @hey_itsmyturn\n\nAnother explosion heard from the vicinity of Omidiyeh’s 5th Fighter Base.\n\n16:11 local | 1241Z\nKhuzestan Province, Iran\n\n[Delayed Post via FromIran · 120-second delay]\nhttps://fromiran.sh1n.org/incidents/gT7te8pnpEUIYZqKhSe8aJvu\n\nترجمه خودکار فارسی\n\nصدای انفجار دیگری از حوالی پایگاه پنجم شکاری امیدیه شنیده شد.\n\n۱۶:۱۱ به وقت محلی | 1241Z (۱۶:۱۱ به وقت تهران)\nاستان خوزستان، ایران\n\n[انتشار با تأخیر از طریق FromIran · ۱۲۰ ثانیه تأخیر]\nhttps://fromiran.sh1n.org/incidents/gT7te8pnpEUIYZqKhSe8aJvu\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/13906",
-   "time": "2026-12-13T12:43:18+00:00",
-   "keywords": [
-    "انفجار"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-13T13:55:02.436384+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMi_wNBVV95cUxQZTBleVRvdEk5dDRnWDJiY1dwbWZxR0JsOXhmTmdpTjZpYTZNVjRoQ1Zwb1kzNnJmcmVSaUFWaTVFYnV2V1FoQkdzeEw5ajBwcmticDYtb3NpNkFpM2lIRkVCYVhZdzZPZTRkX1FVYkF6WUx3MlNqTV9ndE53SlpBT0dwUjFGSHVhekx4cFFyV1NEYWp6dGVnZTNjTnlOTUR2X2Y4TlVjRnMzcElhaHVTa1RSX0JJdVZrOXR1elk3RFU4dW9VcXdEbHB6QmpGbnJLWFJuZ2VZYnJxWGQ5bzlDM2hBUzBoMmtNLWhSVG9VTk5nMS1EUkEwVFNSNGVEY0pzRDZ1UExyYVdIVTZzNjJlUWFua2E1bEVib01USTVqUFp0eGhxQ3dlSXBIaXQ2TWJHSFpya2l3Zm9PaDZUNFoycFpKMGZpU3dfYUhDX2FXR0ZPLVdVa2txdHk4TUpzZkNfYWJILVJkN0xkVVA0Y09UZEQtU3FJLWR3VjVlQ2FfR1h4Q3JESUpoTjVRSVZ0NlJCTTlmbFlZMFhUc2ZOckRyWldkVE5YcHc0LW5vc2hOWUEyTWhXTU5rWTRfMTN2TEstSzNpVE9vZ1Y2Mlh0dWNRbmJYdUtUbnRVaFpnNW12bG92M0g3dWcwUk12NkEzS0JxNkdYTkZ1Z1JiajBOM2tr?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "المؤسسات والقوى العالمية وقعت تحت تأثير وسحر الصهاينة / وأي هجوم على إيران سيكون أمراً بالغ السوء - AhlulBayt News Agency (ABNA — المؤسسات والقوى العالمية وقعت تحت تأثير وسحر الصهاينة / وأي هجوم على إيران سيكون أمراً بالغ السوء  AhlulBayt News Agency (ABNA",
-   "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQZTBleVRvdEk5dDRnWDJiY1dwbWZxR0JsOXhmTmdpTjZpYTZNVjRoQ1Zwb1kzNnJmcmVSaUFWaTVFYnV2V1FoQkdzeEw5ajBwcmticDYtb3NpNkFpM2lIRkVCYVhZdzZPZTRkX1FVYkF6WUx3MlNqTV9ndE53SlpBT0dwUjFGSHVhekx4cFFyV1NEYWp6dGVnZTNjTnlOTUR2X2Y4TlVjRnMzcElhaHVTa1RSX0JJdVZrOXR1elk3RFU4dW9VcXdEbHB6QmpGbnJLWFJuZ2VZYnJxWGQ5bzlDM2hBUzBoMmtNLWhSVG9VTk5nMS1EUkEwVFNSNGVEY0pzRDZ1UExyYVdIVTZzNjJlUWFua2E1bEVib01USTVqUFp0eGhxQ3dlSXBIaXQ2TWJHSFpya2l3Zm9PaDZUNFoycFpKMGZpU3dfYUhDX2FXR0ZPLVdVa2txdHk4TUpzZkNfYWJILVJkN0xkVVA0Y09UZEQtU3FJLWR3VjVlQ2FfR1h4Q3JESUpoTjVRSVZ0NlJCTTlmbFlZMFhUc2ZOckRyWldkVE5YcHc0LW5vc2hOWUEyTWhXTU5rWTRfMTN2TEstSzNpVE9vZ1Y2Mlh0dWNRbmJYdUtUbnRVaFpnNW12bG92M0g3dWcwUk12NkEzS0JxNkdYTkZ1Z1JiajBOM2tr?oc=5",
-   "time": "2026-12-13T12:41:00+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-13T13:55:02.436384+00:00"
   }
  ]
 }
