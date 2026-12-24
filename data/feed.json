@@ -1,17 +1,1625 @@
 {
- "updated": "2026-12-24T02:49:39.820982+00:00",
+ "updated": "2026-12-24T09:39:15.046001+00:00",
  "aircraft": [
   {
-   "hex": "896c3c",
-   "cs": "ZABEEL03",
-   "type": "A332",
-   "lat": 24.569963,
-   "lon": 55.67118,
-   "alt": 22000,
-   "time": "2026-12-24T02:50:01.501000+00:00"
+   "hex": "4b82e1",
+   "cs": "TURNA66",
+   "type": "AT76",
+   "lat": 36.733841,
+   "lon": 30.567055,
+   "alt": 16500,
+   "time": "2026-12-24T09:39:39.001000+00:00"
+  },
+  {
+   "hex": "4b82da",
+   "cs": "HANDE11",
+   "type": "BE20",
+   "lat": 39.976639,
+   "lon": 32.619141,
+   "alt": 3850,
+   "time": "2026-12-24T09:39:39.001000+00:00"
+  },
+  {
+   "hex": "738a4d",
+   "cs": "VEGAS",
+   "type": "GLF5",
+   "lat": 31.743709,
+   "lon": 35.098639,
+   "alt": 20400,
+   "time": "2026-12-24T09:39:39.001000+00:00"
+  },
+  {
+   "hex": "8940c0",
+   "cs": "BAH16",
+   "type": "GA6C",
+   "lat": 31.754725,
+   "lon": 39.267938,
+   "alt": 40000,
+   "time": "2026-12-24T09:39:39.001000+00:00"
+  },
+  {
+   "hex": "ae5fa7",
+   "cs": "",
+   "type": "B762",
+   "lat": 25.41144,
+   "lon": 55.408636,
+   "alt": 25500,
+   "time": "2026-12-24T09:39:39.001000+00:00"
   }
  ],
  "items": [
+  {
+   "id": "rss:https://www.bbc.co.uk/persian/live/cmpqqd2yx92pt?at_medium=RSS&at_campaign=rss",
+   "kind": "rss",
+   "src": "feeds.bbci.co.uk",
+   "text": "کاترین پولارد به‌عنوان دبیرکل موقت سازمان ملل سوگند یاد کرد — کاترین پولارد، دیپلمات اهل گویان، به عنوان دبیرکل موقت سازمان ملل متحد سوگند یاد کرد. او نخستین زن در تاریخ این نهاد جهانی است که در این سمت آغاز به کار می‌کند. بحرین و کویت هشدار حملات هوایی صادر کرده‌اند. آتش‌بس کریسمس میان روسیه و اوکراین آغاز شده است. دونالد ترامپ از تمدید توافق با چین بر سر توق",
+   "url": "https://www.bbc.co.uk/persian/live/cmpqqd2yx92pt?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-24T09:39:15.046001+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111622",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Argentine President Javier Milei:\n\nI am clear that Argentina's geopolitical alignment with the United States will eventually enable Argentina to recover the Malvinas (Falkland Islands).\n\nThe United States has behaved toward Argentina in a way it has not behaved toward any other country in the world.",
+   "url": "https://t.me/ClashReport/111622",
+   "time": "2026-12-24T09:38:23+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481812",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🎥 گل‌آرایی مزار شهید امیرموسوی به‌مناسبت ولادت امام علی (ع) و روز پدر\n\n@Farsna - Link",
+   "url": "https://t.me/farsna/481812",
+   "time": "2026-12-24T09:38:05+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481811",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🎥 انفجار شدید در ساحل عمان  🔹منابع اوسینت از وقوع یک انفجار شدید در سواحل عمان خبر دادند.  🔸طبق اطلاعات منابع عربی، یک عضو خدمه کشتی کشته شده، درحالی که گفته می‌شود ۴ عضو دیگر خدمه در حادثه‌ای مربوط به تانکر \"ال طرف\" مجروح شده‌اند.   @Farsna - Link",
+   "url": "https://t.me/farsna/481811",
+   "time": "2026-12-24T09:36:19+00:00",
+   "keywords": [
+    "انفجار"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111621",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Argentine President Javier Milei:\n\nIf I have to choose between the Allies and the Nazis, I choose the Allies. \n\nIf I have to choose between the United States and Russia, or the Soviet Union, I choose the United States.\n\nThe third position is like hot ice cream, an obese skeleton or a square circle. It doesn't work.",
+   "url": "https://t.me/ClashReport/111621",
+   "time": "2026-12-24T09:36:15+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220223",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "UKMTO: Oil tanker struck by unknown projectile off Oman’s coast  @PressTV",
+   "url": "https://t.me/presstv/220223",
+   "time": "2026-12-24T09:36:10+00:00",
+   "keywords": [
+    "tanker"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111620",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Bangladesh is set to sign a deal with China today to buy J-10CE multi-role fighter jets for its air force.\n\nThe package covers 20 J-10CE jets, the export version of China's J-10C, at an estimated $2.3 billion including training, logistics and equipment. \n\nPayments are spread over 10 fiscal years. \n\nBangladesh becomes the second confirmed export customer for the J-10C after Pakistan.",
+   "url": "https://t.me/ClashReport/111620",
+   "time": "2026-12-24T09:35:33+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111619",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Argentine President Javier Milei:\n\nThere is nothing more absurd than defending the Palestinians, aside from the fact that they are accomplices of those who planted bombs here. \n\nJust causes must be defended. That is the difference in how I conduct politics.",
+   "url": "https://t.me/ClashReport/111619",
+   "time": "2026-12-24T09:34:45+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481810",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🖼 سبک زندگی نادرست چه بلایی سر سلامت‌مان می‌آورد؟\n\n@Farsna - Link",
+   "url": "https://t.me/farsna/481810",
+   "time": "2026-12-24T09:32:33+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111618",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Spain will boycott the 2027 Eurovision Song Contest in protest at Israel's participation.\n\nSpain had taken part in 65 consecutive editions before boycotting the 2026 contest. \n\nThe Netherlands and Ireland have also said they won't take part next year in Burgas, Bulgaria.",
+   "url": "https://t.me/ClashReport/111618",
+   "time": "2026-12-24T09:32:10+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111617",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Q: Do you believe what Israel is doing in Gaza is legitimate self-defense?\n\nMilei: Everything Israel does is legitimate self-defense.\n\nQ: Are you denying that Palestinians, including Palestinian children, have been killed?\n\nMilei: The Palestinians don't play fair. They play dirty.",
+   "url": "https://t.me/ClashReport/111617",
+   "time": "2026-12-24T09:32:08+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111616",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Q: Why did you support the war against Iran even though you knew it would harm the interests of Argentinians?\n\nMilei: Moral considerations are above economic considerations. Israel had every right to defend itself. It has every right to defend itself.",
+   "url": "https://t.me/ClashReport/111616",
+   "time": "2026-12-24T09:30:52+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43831",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "الرحلة الثالثة خلال أيام، لطائرتي الشحن Il-76TD إلى تل أبيب لنقل معدات عسكرية إلى البحرين.",
+   "url": "https://t.me/Alibk3/43831",
+   "time": "2026-12-24T09:30:13+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220222",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Iran ranks third in West Asia for overall kidney transplants, leads in brain-dead donor procedures\n\nIran ranks third in West Asia in terms of the total number of kidney transplants, while leading the region in transplants involving brain-dead donors, according to the secretary of the Iranian Society of Kidney Transplantation.\n\n@PressTV",
+   "url": "https://t.me/presstv/220222",
+   "time": "2026-12-24T09:29:45+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111615",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "📸 Moments before impact: Russian ballistic missile streaks toward a road full of traffic in Ukraine.",
+   "url": "https://t.me/ClashReport/111615",
+   "time": "2026-12-24T09:26:45+00:00",
+   "keywords": [
+    "missile"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.bbc.com/persian/articles/cw3dde17kn58o?at_medium=RSS&at_campaign=rss",
+   "kind": "rss",
+   "src": "feeds.bbci.co.uk",
+   "text": "جنگ ایران؛ اختلاف بر سر حمله دوباره و فشار فزاینده بر اقتصاد ایران — در حالی که دونالد ترامپ می‌گوید گزینه حمله دوباره به ایران همچنان روی میز است، گزارش‌هایی از اختلاف در دولت آمریکا بر سر ادامه عملیات نظامی منتشر شده است. همزمان، محاصره دریایی ایران و پیامدهای سنگین اقتصادی آن، به یکی دیگر از محورهای اصلی پوشش رسانه‌های آمریکایی تبدیل شده است.",
+   "url": "https://www.bbc.com/persian/articles/cw3dde17kn58o?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-24T09:25:49+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372870",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "یک خودروی پژو ۲۰۷ با دو سرنشین، چهارشنبه دوم دی، به داخل استخر سیاه‌ورود در فومن سقوط کرد. جسد زن سرنشین خودرو پیدا شده و جست‌وجو برای یافتن مرد مفقودشده به دلیل گل‌ولای زیاد استخر ادامه دارد.\n@iranintltv",
+   "url": "https://t.me/IranintlTV/372870",
+   "time": "2026-12-24T09:24:59+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111614",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Trump defended JD Vance after he was booed at AmericaFest but stopped short of endorsing him for the 2028 presidential election.\n\n“JD is a good man. He’s a very good guy, and I didn’t think that was appropriate—the jeering, as opposed to cheering,” Trump said.\n\nAsked about a potential endorsement, Trump replied: “At some point, I’ll make a decision. But it’s a way off.”\n\nTrump added that Vance had not sought his endorsement: “He’s been very respectful. He hasn’t asked me. He stays away from the subject.”\n\nSource: WSJ",
+   "url": "https://t.me/ClashReport/111614",
+   "time": "2026-12-24T09:23:42+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43830",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "استهداف ناقلة نفط بمسيّرات قبالة البصرة جنوب العراق.",
+   "url": "https://t.me/Alibk3/43830",
+   "time": "2026-12-24T09:23:35+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111613",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "The BBC has appealed to the UN after an Iranian military official suggested the broadcaster could be a military target.",
+   "url": "https://t.me/ClashReport/111613",
+   "time": "2026-12-24T09:22:11+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111612",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "NEW: Türkiye's Defense Ministry says it has started the process of divesting its Russian-made S-400 air defense systems, clearing the way to work on lifting US CAATSA sanctions and returning to the F-35 program.\n\nThe ministry also said building warships needed by the US in Turkish shipyards was discussed in Washington, and that the process will be run between the ministry and the US Department of War.",
+   "url": "https://t.me/ClashReport/111612",
+   "time": "2026-12-24T09:20:32+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111611",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "North Korea’s arms shipments to Russia have nearly ground to a halt. \n\nOnly five shipments were recorded in 2026, compared with 111 between September 2023 and the end of 2025. \n\nSource: Bloomberg",
+   "url": "https://t.me/ClashReport/111611",
+   "time": "2026-12-24T09:20:17+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220221",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Washington announced that the United States and China have agreed to extend their trade truce by six months.\n\n@PressTV",
+   "url": "https://t.me/presstv/220221",
+   "time": "2026-12-24T09:20:13+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43829",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "استهداف سفينة بطائرة مسيّرة بالقرب من صحار في عُمان قبل قليل.",
+   "url": "https://t.me/Alibk3/43829",
+   "time": "2026-12-24T09:20:08+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372869",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "در سال ۲۰۲۶ بسته شدن تنگه هرمز، اقتصادهای آسیا و اقیانوسیه را با شوک انرژی روبه‌رو کرد. بحران از خلیج فارس تا استرالیا گسترش یافت و جهش قیمت نفت و اختلال در تامین سوخت، دولت‌های منطقه را به اتخاذ تدابیر اضطراری واداشت.\n\nعلیرضا محبی، خبرنگار ایران‌اینترنشنال، گزارش می‌دهد\n\n\n@iranintltv",
+   "url": "https://t.me/IranintlTV/372869",
+   "time": "2026-12-24T09:19:40+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481808",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🎥 ماه در یک قدمی زمین؛ قاب تماشایی از روسیه\n\n@Farsna",
+   "url": "https://t.me/farsna/481808",
+   "time": "2026-12-24T09:15:41+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43828",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "البحرية البريطانية تعلن استهداف ناقلة نفط ثانية قبالة سواحل عُمان.",
+   "url": "https://t.me/Alibk3/43828",
+   "time": "2026-12-24T09:14:41+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220220",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Gaza children’s hospital facing ‘genuine catastrophe’ as Israel continues blockade\n\nGaza’s Health Ministry has warned of a “genuine catastrophe” at the al-Rantisi specialized children's hospital as its generators and the oxygen production station have stopped working due to the illegal Israeli siege of the Palestinian territory.\n\n@PressTV",
+   "url": "https://t.me/presstv/220220",
+   "time": "2026-12-24T09:08:15+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298437",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻گزارش‌ها از حمله به یک نفتکش در سواحل عمان\nسازمان عملیات تجارت دریایی بریتانیا، در آخرین اطلاعیه خود از حمله به یک نفتکش در آب‌‌های عمان خبر داده است.\nبه گفته این سازمان، صبح امروز یک نفتکش در حالی که در نزدیکی شناص، شهری ساحلی در عمان و نزدیک به مرز امارات، لنگر انداخته بود، مورد اصابت یک پرتابه ناشناس قرار گرفت.\nاین سازمان افزود که آسیبی به خدمه این نفتکش نرسیده و هیچ‌ گزارشی از نشت بار این شناور دریافت نشده است.\n\nhttps://bbc.in/4m6Ktit\n@BBCPersian",
+   "url": "https://t.me/bbcpersian/298437",
+   "time": "2026-12-24T09:07:59+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14780",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "UKMTO Operations Centre  @UK_MTO\n\nUKMTO WARNING 268-26\n\nClick here to view the full warning⤵️\nhttps://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_268-26.pdf?rev=114e111d28004b86b2c7418dc00a7b02\n\n#MaritimeSecurity #MarSec\n\nترجمه خودکار فارسی\n\nهشدار UKMTO ۲۶۸-۲۶\n\nبرای مشاهده کامل هشدار اینجا کلیک کنید⤵️\nhttps://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_268-26.pdf?rev=114e111d28004b86b2c7418dc00a7b02\n\n#امنیت_دریایی #MarSec\n\n𝕏  ·  @shin_persian",
+   "url": "https://t.me/shin_persian/14780",
+   "time": "2026-12-24T09:05:43+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372868",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "شماری از مخاطبان ایران‌اینترنشنال با اشاره به تعطیلی مدارس و مراکز صنعتی در پی کمبود برق و گاز، به باز ماندن حوزه‌های علمیه و آماده‌سازی مساجد برای مراسم اعتکاف اعتراض کردند.\nجزییات بیشتر در گفت‌وگو با لیلا سعادتی، عضو تحریریه ایران‌اینترنشنال\n@iranintltv",
+   "url": "https://t.me/IranintlTV/372868",
+   "time": "2026-12-24T09:05:15+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481807",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🎥معاون وزارت اقتصاد: در دی‌ماه نفت به بورس انرژی خواهد رسید\n\n🔸قیمت نفت خام در بورس انرژی به‌صورت ریالی تعیین خواهد شد و همهٔ مردم می‌توانند خریدار نفت باشند.\n@Farsna",
+   "url": "https://t.me/farsna/481807",
+   "time": "2026-12-24T09:03:54+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481806",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "۸۰ درصد گاز کشور در خانه‌ها سوخت\n\n🔹جدیدترین آمار شرکت ملی گاز ایران نشان می‌دهد در شب و روز گذشته ۲ دی ماه به میزان ۸۰۰ میلیون متر مکعب گاز در کشور تولید و مصرف شد که به طور سرانه برای هر نفر حدود ۹ متر مکعب گاز تولید و مصرف شده است.\n\n🔹برای تولید ۸۰۰ میلیون متر مکعب گاز باید حداقل ۹۰۰ میلون متر مکعب برداشت شود تا بعد از جدا سازی میعانات و گازهای مضر آن ۸۰۰ میلیون متر مکعب گاز متان (شیرین) به دست آید.\n\n🔹مصرف خانگی گاز به ۶۳۷ میلیون متر مکعب رسید که ۸۰ درصد از کل تولید گاز را تشکیل می‌دهد؛ درحالی که ۲ شب و روز گذشته این رقم به ۷۸ درصد رسیده بود.\n\n🔸هر چقدر مردم همکاری کنند و در یک پویش همدلانه دم",
+   "url": "https://t.me/farsna/481806",
+   "time": "2026-12-24T09:01:05+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43827",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "البحرية البريطانية تعلن استهداف ناقلة نفط قبالة سواحل عُمان.",
+   "url": "https://t.me/Alibk3/43827",
+   "time": "2026-12-24T09:00:48+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Death toll from Nepal flood disaster rises to 4,568 — At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+   "time": "2026-12-24T08:57:40+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220219",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "High inflation, rising energy prices curb Christmas spending in Italy\n\nMax Civili reports from Rome\n\n@PressTV",
+   "url": "https://t.me/presstv/220219",
+   "time": "2026-12-24T08:57:20+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMi2wNBVV95cUxQbEZ1TmI0NDlOb2tJOU5DSHRuQXFhd3ZEU3Bua0pldE5QVW1jTmRtNEQ3elEyYUlDTnlPRDltTW56UkxsNWtnNXBIUFJDaGlMTXhETTM2R2IxUklWLWFPZGExM3BPZVJoNmV3cW1lOUVVLXBTdE9yQTFwS1E0UE9Qd3NSU0xyRk52MkpRa0hUVmVYNmhNYjV3eUVtQVNlekNCLXlfODFtOEx1bmpSZ1pEcjUwZklRTG5TU1dlLW5YOGZGZjlFdS1OLU1fOHprZFlEekxMcWpuNUNGcU9IRWVxeDNSTnNsMnpjbXRqOTJVTUFXYUxtbU5qbFlNUjBKYUF4T2FiSklta0dyTnY5OTRmX2NuOUhqcjFGNkViY2ljeGk5ZUdJRGhOY1F0eVBnMWdMcmI2TzRESWRjY1NwTUNkc3VDa09FNGZxUi1MOXZLbWdSbzNXOFdmTFNlVUxXYXN1dmhQakpka1BOYmdmMFYxUU9QdV96dlpvaExLa0E5S09INk56MjB6cGI1M2dWRm5VVWYtU0RKU3h5U1JCOW9veGoxNlVtU0tnTHpmbS03czQwSWFjWThFUjVmMjhTT2RjaEV2WkVsdWg2N0pOS1hpMkJmU3J2NXMwOHd3?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "معاريف: هجوم إيران المخطط استهدف إحباط تنصيب حكومة آيزنكوت - فلسطين الآن — معاريف: هجوم إيران المخطط استهدف إحباط تنصيب حكومة آيزنكوت  فلسطين الآن",
+   "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQbEZ1TmI0NDlOb2tJOU5DSHRuQXFhd3ZEU3Bua0pldE5QVW1jTmRtNEQ3elEyYUlDTnlPRDltTW56UkxsNWtnNXBIUFJDaGlMTXhETTM2R2IxUklWLWFPZGExM3BPZVJoNmV3cW1lOUVVLXBTdE9yQTFwS1E0UE9Qd3NSU0xyRk52MkpRa0hUVmVYNmhNYjV3eUVtQVNlekNCLXlfODFtOEx1bmpSZ1pEcjUwZklRTG5TU1dlLW5YOGZGZjlFdS1OLU1fOHprZFlEekxMcWpuNUNGcU9IRWVxeDNSTnNsMnpjbXRqOTJVTUFXYUxtbU5qbFlNUjBKYUF4T2FiSklta0dyTnY5OTRmX2NuOUhqcjFGNkViY2ljeGk5ZUdJRGhOY1F0eVBnMWdMcmI2TzRESWRjY1NwTUNkc3VDa09FNGZxUi1MOXZLbWdSbzNXOFdmTFNlVUxXYXN1dmhQakpka1BOYmdmMFYxUU9QdV96dlpvaExLa0E5S09INk56MjB6cGI1M2dWRm5VVWYtU0RKU3h5U1JCOW9veGoxNlVtU0tnTHpmbS03czQwSWFjWThFUjVmMjhTT2RjaEV2WkVsdWg2N0pOS1hpMkJmU3J2NXMwOHd3?oc=5",
+   "time": "2026-12-24T08:57:00+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372867",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "🔻جرمین دفو، مهاجم پیشین تیم ملی انگلیس، معتقد است رکورد گلزنی هری کین ممکن است هرگز شکسته نشود. او همچنین ویل لنکشیر را یکی از گزینه‌های جانشینی کین در خط حمله انگلیس دانست.\n\n🔹کین ۳۳ ساله تاکنون در ۱۲۷ بازی ملی ۹۳ گل به ثمر رسانده است و به رکورد ۱۰۰ گل ملی نزدیک می‌شود. او پس از ثبت ۷۳ گل برای بایرن مونیخ و تیم ملی انگلیس در فصل ۲۰۲۵-۲۶، توپ طلای ۲۰۲۶ را به دست آورد.\n\n🔹دفو در گفت‌وگو با وب‌سایت گل درباره رکورد کین گفت: «وقتی به این اعداد نگاه می‌کنید، از خودتان می‌پرسید چه کسی می‌تواند این رکورد را بشکند. هری در تمام مسابقات بازی می‌کند، همیشه به‌دنبال گلزنی است و از فرصت‌هایش استفاده می‌کند. ",
+   "url": "https://t.me/IranintlTV/372867",
+   "time": "2026-12-24T08:54:08+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220218",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Iran's Foreign Ministry spokesman Esmaeil Baghaei:\n\nThose who ordered, carried out the crime at Minab School must answer before courts \n\n@PressTV",
+   "url": "https://t.me/presstv/220218",
+   "time": "2026-12-24T08:50:38+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135819",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "מג'ד חרב, עו\"ד נוצרי לבנוני, ממתנגדי חזבאללה :\n\n \"לישראל יש תדמית חיובית בעיני חלק גדול מהלבנונים, בשל ההתנהלות הכושלת של חזבאללה והמציאות המגעילה שבה הוא מאלץ אותנו לחיות. \nלא ראינו אפילו הפגנה אחת ברחבי העולם לאות הזדהות עם תושבי דרום לבנון ואלבקאע - בניגוד להזדהות העולמית עם עזה\"\n\nתגובה אחת",
+   "url": "https://t.me/abualiexpress/135819",
+   "time": "2026-12-24T08:50:21+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481805",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🎥 اینجا دل‌ها به آسمان نزدیک‌تر است\n\n@Farsna",
+   "url": "https://t.me/farsna/481805",
+   "time": "2026-12-24T08:50:10+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372866",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "حسین آقایی، عضو تحریریه ایران‌اینترنشنال می‌گوید اظهارات ترامپ به معنای کنار گذاشتن اقدام نظامی نیست، بلکه از یک وقفه راهبردی و تغییر روش مقابله با جمهوری اسلامی حکایت دارد.\nحکومت نیز احتمالا با ادامه وضع موجود و خرید زمان، فشارها را تحمل خواهد کرد.\n@iranintltv",
+   "url": "https://t.me/IranintlTV/372866",
+   "time": "2026-12-24T08:49:22+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Suicide attack kills several at funeral in Pakistan — At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+   "time": "2026-12-24T08:46:50+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220217",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "The IRGC says three oil tankers violating maritime restrictions near the Strait of Hormuz caught fire.\n\n@PressTV",
+   "url": "https://t.me/presstv/220217",
+   "time": "2026-12-24T08:45:55+00:00",
+   "keywords": [
+    "tanker"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220216",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "An explosion ripped through funeral prayers in Khyber district, Pakistan.  Multiple fatalities reported.  Video: PamirWatch (X)  @PressTV",
+   "url": "https://t.me/presstv/220216",
+   "time": "2026-12-24T08:40:31+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481804",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "اعلام عدد حداقل حقوق بازنشستگان در سال بعد\n\n🔹حداقل حکم حقوق ماهانهٔ بازنشستگان و وظیفه‌بگیران در لایحهٔ بودجهٔ ۱۴۰۶ معادل ۲۹.۲ میلیون تومان تعیین شده است.\n\n🔹این رقم برای سال ۱۴۰۵ معادل ۱۶.۸ میلیون تومان تعیین شده بود.\n\n🔸میزان رشد حداقل حکم حقوقی بازنشستگان در بودجهٔ ۱۴۰۶ معادل ۷۳ درصد تعیین شده است.\n@Farsna - Link",
+   "url": "https://t.me/farsna/481804",
+   "time": "2026-12-24T08:39:18+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372864",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "🔻در حالی که میلیون‌ها نفر کریسمس را در کنار خانواده جشن می‌گیرند، فوتبالیست‌های شاغل در انگلیس یکی از شلوغ‌ترین مقاطع فصل را سپری می‌کنند؛ روزهایی که تمرین، سفر و اقامت در هتل جای جشن‌های خانوادگی را می‌گیرند.\n\n🔹مسابقات «باکسینگ دی» در ۲۶ دسامبر و تقویم فشرده تعطیلات سال نو، بخش جدایی‌ناپذیر سنت فوتبال انگلیس است. وب‌سایت گل در گفت‌وگو با تعدادی از بازیکنان پیشین لیگ برتر، چگونگی سپری شدن کریسمس در زندگی فوتبالیست‌ها را بررسی کرده است.\n\n🔹مایکل اوون، مهاجم پیشین لیورپول و منچستریونایتد، درباره خاطراتش از این روزها گفت: «در لیورپول، ژرار هولیه اجازه می‌داد صبح کریسمس را کنار خانواده باشیم، اما س",
+   "url": "https://t.me/IranintlTV/372864",
+   "time": "2026-12-24T08:33:33+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372865",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "🔻فدراسیون فوتبال استرالیا در گزارشی درباره عملکرد داوران این کشور در سال ۲۰۲۶، از علیرضا فغانی و دیگر نمایندگان داوری استرالیا در رقابت‌های بین‌المللی قدردانی کرد.\n\n🔹علیرضا فغانی، داور ایرانی‌تبار فوتبال استرالیا، در کنار شان اوانز، جورج لاکریندیس و اندرو لیندزی، چهار نماینده داوری این کشور در جام جهانی ۲۰۲۶ بودند.\n\n🔹فدراسیون فوتبال استرالیا همچنین به حضور داوران زن این کشور در جام‌های جهانی فوتبال زنان زیر ۱۷ و زیر ۲۰ سال و قضاوت آنها در مراحل نیمه‌نهایی و رده‌بندی این رقابت‌ها اشاره کرد.\n\n🔹برگزاری اردوی آموزشی با حضور ۴۵ داور زن برگزیده در کانبرا و تشکیل گروه استعدادیابی کمک‌داوران نیز از دی",
+   "url": "https://t.me/IranintlTV/372865",
+   "time": "2026-12-24T08:33:33+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481803",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "سخنگوی وزارت خارجه: جنایت میناب فراموش‌شدنی نیست و عاملان و آمران باید پاسخگو باشند\n\n🔹سخنگوی وزارت خارجه: شهدای میناب، لامرد، تهران و دیگر نقاط ایران امروز بخشی از هویت، قدرت و اقتدار کشور هستند و ملت ایران در برابر دشمنانی که به هیچ قاعده و قانونی پایبند نیستند، با تمام توان از کرامت و تمامیت سرزمینی خود دفاع می‌کنند.\n\n 🔹از زهرا، نوه دوساله رهبر شهید، تا کودکان دیگری که در نقاط مختلف ایران به شهادت رسیدند، همگی عزیزانی هستند که فقدانشان داغی سنگین بر دل خانواده‌ها و ملت ایران گذاشته است.\n\n🔹دربارهٔ جنایت میناب نیازی به تحقیقات بیشتر برای روشن شدن اصل موضوع از نگاه ما وجود ندارد؛ این جنایت جنگی",
+   "url": "https://t.me/farsna/481803",
+   "time": "2026-12-24T08:32:05+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135816",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "דרום לבנון: סדרת תקיפות של מטוסי קרב ישראלים בשעה זו בנבטיה אלפוקא ובכפרתבנית.\n\nכדי להגיב לכתבה לחצו כאן",
+   "url": "https://t.me/abualiexpress/135816",
+   "time": "2026-12-24T08:31:23+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220215",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Venezuela’s officials knew of US plan to abduct president: Maduro’s son\n\nVenezuelan lawmaker Nicolás Maduro Guerra has accused members of the country’s current leadership of having advance knowledge of the US attack that led to the abduction of his father, President Nicolás Maduro, on January 3.\n\n@PressTV",
+   "url": "https://t.me/presstv/220215",
+   "time": "2026-12-24T08:31:19+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135815",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "טסלה החלה רשמית במסירת רכבי Cybercab ללקוחות באוסטין, טקסס. זוהי הפעם הראשונה בעולם שבה נמסרים ללקוחות פרטיים כלי רכב אוטונומיים לחלוטין, ללא הגה או דוושות  • מחיר הרכב: 29,990 דולר. • מנוי חובה לשירות הנהיגה האוטונומית: 299 דולר בחודש.  הסייברקאב מסוגל לנסוע…",
+   "url": "https://t.me/abualiexpress/135815",
+   "time": "2026-12-24T08:27:33+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "What’s an FP-7, Ukraine’s first locally produced ballistic missile? — President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+   "time": "2026-12-24T08:25:13+00:00",
+   "keywords": [
+    "missile"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481802",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🔴 انفجار ۳ نفتکش متخلف در شرق و غرب تنگه هرمز\n\n🔹روابط عمومی نیروی دریایی سپاه: از بامداد امروز تاکنون، ۳ فروند نفتکش متخلف در محدودهٔ تنگه هرمز، بر اثر برخورد با مین‌های دریایی دچار انفجار و آتش‌سوزی شدید شدند.\n\n🔹یکی از این نفتکش‌ها در شرق تنگه هرمز و ۲ فروند دیگر در آب‌های غربی این گذرگاه گرفتار انفجار شدند.\n\n🔹این شناورها با وجود اسکورت جنگنده‌های ارتش آمریکا، در تلاش بودند به‌صورت پنهانی از تنگه هرمز عبور کنند؛ تلاشی که با انفجار هر ۳ نفتکش ناکام ماند.\n@Farsna",
+   "url": "https://t.me/farsna/481802",
+   "time": "2026-12-24T08:25:09+00:00",
+   "keywords": [
+    "انفجار"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Church vandalised ahead of Christmas in Syria — Church vandalised ahead of Christmas in Syria",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+   "time": "2026-12-24T08:22:59+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220214",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "An explosion ripped through funeral prayers in Khyber district, Pakistan.\n\nMultiple fatalities reported.\n\nVideo: PamirWatch (X)\n\n@PressTV",
+   "url": "https://t.me/presstv/220214",
+   "time": "2026-12-24T08:22:18+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372863",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "دونالد ترامپ، رییس‌جمهوری آمریکا، در مراسم امضای لایحه کشاورزی در فلوریدا هشدار داد در صورت ادامه رفتار کنونی جمهوری اسلامی، واشینگتن ممکن است اقدامات نظامی بیشتری علیه تهران انجام دهد.\nرییس‌جمهوری آمریکا تاکید کرد جمهوری اسلامی به آخر خط رسیده است.\n@iranintltv",
+   "url": "https://t.me/IranintlTV/372863",
+   "time": "2026-12-24T08:18:28+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481801",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "📷 دیدار وزرای خارجهٔ ایران و ازبکستان  @Farsna",
+   "url": "https://t.me/farsna/481801",
+   "time": "2026-12-24T08:18:26+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372862",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "ویدیویی به ایران اینترنشنال رسیده که نشان می‌دهد شهروندی در قم شعار «جاوید شاه» را دیوارنویسی کرده است.",
+   "url": "https://t.me/IranintlTV/372862",
+   "time": "2026-12-24T08:14:54+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220213",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "UKMTO: Oil tanker struck by unknown projectile off Oman’s coast\n\n@PressTV",
+   "url": "https://t.me/presstv/220213",
+   "time": "2026-12-24T08:13:14+00:00",
+   "keywords": [
+    "tanker"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481800",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🎥 شمشیرکشی سلبریتی‌ها برای تاریخ صفویه\n\n@Farsna - Link",
+   "url": "https://t.me/farsna/481800",
+   "time": "2026-12-24T08:12:51+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220212",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "South Korean students protest impeachment of Supreme Court’s chief justice\n\nFrank Smith reports from Seoul\n\n@PressTV",
+   "url": "https://t.me/presstv/220212",
+   "time": "2026-12-24T08:11:50+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43826",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "استهداف سفينة قبالة سواحل عُمان قبل قليل وتصاعد أعمدة الدخان منها.",
+   "url": "https://t.me/Alibk3/43826",
+   "time": "2026-12-24T08:08:30+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "South Korean students protest against chief justice’s impeachment — The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+   "time": "2026-12-24T08:07:24+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14779",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "UKMTO Operations Centre  @UK_MTO\n\nUKMTO WARNING 267-26\n\nClick here to view the full warning⤵️\nhttps://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_267-26.pdf?rev=507bd82314e340088e689b501636b179\n\n#MaritimeSecurity #MarSec\n\nترجمه خودکار فارسی\n\nهشدار UKMTO شماره ۲۶۷-۲۶\n\nبرای مشاهده کامل هشدار اینجا کلیک کنید⤵️\nhttps://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_267-26.pdf?rev=507bd82314e340088e689b501636b179\n\n#MaritimeSecurity #MarSec\n\n𝕏  ·  @shin_persian",
+   "url": "https://t.me/shin_persian/14779",
+   "time": "2026-12-24T08:07:02+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "The Arab world must tame the panther of identity — From Morocco to Iraq, the struggle for recognition exposes the need for a common civic identity.",
+   "url": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+   "time": "2026-12-24T08:04:35+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372861",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "ولی‌الله بیاتی، سخنگوی کمیسیون شوراهای مجلس، پنج‌شنبه سوم دی در گفت‌وگو با خبرگزاری خانه ملت، گفت: «امارات متحده عربی باید در پی مشارکت در جنگ علیه ایران، منتظر پاسخ سخت و عبرت‌آموز جمهوری اسلامی باشد.»\n\nاو افزود: «امارات متحده عربی از نظر وسعت حتی به اندازه یک استان ایران نیست و در نهایت باید منتظر عواقب اقدام خود باشد.»\n\nبیاتی همچنین گفت: «سران امارات متحده عربی لیاقت حکمرانی در این کشور عربی را ندارند و هر لحظه باید منتظر انتقام جمهوری اسلامی باشند.»\n\nسخنگوی کمیسیون شوراهای مجلس در پایان اظهارات خود گفت: «ایران نباید نحوه مقابله با دشمنان خود در طول تاریخ را فراموش کند و باید از چنین تجربه‌",
+   "url": "https://t.me/IranintlTV/372861",
+   "time": "2026-12-24T08:04:33+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220211",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Children in Gaza find joy amid adversity and slide down the rubble of their destroyed homes.\n\nVideo: Tamer_Alnoaizy (X) \n\n@PressTV",
+   "url": "https://t.me/presstv/220211",
+   "time": "2026-12-24T08:02:58+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372860",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، در خصوص گرانی‌های روزافزون در ایران می‌گوید: «یک کیلو پیاز و یک کیلو گوجه‌فرنگی شده ۷۲۷ هزار تومان. این‌ها را دیگر نباید در یخچال بگذاریم، باید در گاوصندوق گذاشت.»",
+   "url": "https://t.me/IranintlTV/372860",
+   "time": "2026-12-24T08:02:04+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298427",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "‌🔻️داشتن نام‌هایی مانند دونالد ترامپ، ولادیمیر پوتین و پاپ در دفترچه تلفن، حتی برای دیپلمات‌های باتجربه هم بیشتر به یک رویا شباهت دارد. اما برای سعیده میرضیایوا، دختر رئیس‌جمهور ازبکستان، دیدار با چنین چهره‌های سرشناسی مدت‌هاست به امری عادی تبدیل شده است.\n\nاین زن ۴۲ ساله که در چهارم دسامبر به رهبری حزب حاکم ازبکستان منصوب شد، یکی از چند دختر روسای جمهور کشورهای آسیای مرکزی است که در سال‌های اخیر به چهره‌هایی برجسته تبدیل شده‌اند و وعده داده‌اند برای گسترش حقوق زنان در منطقه‌ای تلاش کنند که مدت‌هاست سنت‌های محافظه‌کارانه بر آن حاکم بوده است.\n\nبرخی قدرت گرفتن این زنان را نشانه نوسازی سریعی می‌دا",
+   "url": "https://t.me/bbcpersian/298427",
+   "time": "2026-12-24T07:58:37+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135814",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "טסלה החלה רשמית במסירת רכבי Cybercab ללקוחות באוסטין, טקסס. זוהי הפעם הראשונה בעולם שבה נמסרים ללקוחות פרטיים כלי רכב אוטונומיים לחלוטין, ללא הגה או דוושות\n\n• מחיר הרכב: 29,990 דולר. • מנוי חובה לשירות הנהיגה האוטונומית: 299 דולר בחודש.\n\nהסייברקאב מסוגל לנסוע באופן עצמאי לתחנת טעינה מהירה של טסלה (Supercharger), שבה עובד התחנה יחבר עבורכם את הרכב לטעינה בתחנות נבחרות (או שתוכלו לעשות זאת בעצמכם).\n\nהרכב מסוגל גם לאתר מקום חניה באופן עצמאי לאחר שהוריד אתכם בחנות או ביעד אחר, וכן לנסוע ללא נוסעים למרכז השירות של טסלה לצורך תחזוקה ולשוב אליכם בתום הטיפול.\n\nהמנוי החודשי, בעלות של 299 דולר, כולל:\n\n•",
+   "url": "https://t.me/abualiexpress/135814",
+   "time": "2026-12-24T07:56:01+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220210",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Iran’s IRGC says it has shot down the 60th US MQ-9 drone in the sky over the Jask region.  @PressTV",
+   "url": "https://t.me/presstv/220210",
+   "time": "2026-12-24T07:53:49+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481799",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🎥 انفجار شدید در ساحل عمان\n\n🔹منابع اوسینت از وقوع یک انفجار شدید در سواحل عمان خبر دادند.\n\n🔸طبق اطلاعات منابع عربی، یک عضو خدمه کشتی کشته شده، درحالی که گفته می‌شود ۴ عضو دیگر خدمه در حادثه‌ای مربوط به تانکر \"ال طرف\" مجروح شده‌اند. \n\n@Farsna - Link",
+   "url": "https://t.me/farsna/481799",
+   "time": "2026-12-24T07:52:32+00:00",
+   "keywords": [
+    "انفجار"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.bbc.com/persian/articles/cmvg2gd8nywdo?at_medium=RSS&at_campaign=rss",
+   "kind": "rss",
+   "src": "feeds.bbci.co.uk",
+   "text": "ظهور دختران قدرتمند در آسیای مرکزی؛ پیشرفت زنان یا خویشاوندسالاری؟ — داشتن نام‌هایی مانند دونالد ترامپ، ولادیمیر پوتین و پاپ در دفترچه تلفن، حتی برای دیپلمات‌های باتجربه هم بیشتر به یک رویا شباهت دارد. اما برای سعیده میرضیایوا، دختر رئیس‌جمهور ازبکستان، دیدار با چنین چهره‌های سرشناسی مدت‌هاست به امری عادی تبدیل شده است.",
+   "url": "https://www.bbc.com/persian/articles/cmvg2gd8nywdo?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-24T07:49:25+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481798",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "بیانیهٔ حزب‌الله: دولت لبنان با دیکته‌های خارجی کشور را به سمت فروپاشی می‌برد\n\n🔹حزب‌الله لبنان: دولت با دیکته‌های خارجی تصمیمات ناعادلانه‌ای اتخاذ کرده، علیه منشور همزیستی مسالمت‌آمیز کودتا کرده و درحال رساندن لبنان به فروپاشی کامل است.\n@Farsna",
+   "url": "https://t.me/farsna/481798",
+   "time": "2026-12-24T07:49:10+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372859",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "ویدیوی رسیده به ایران اینترنشنال دیوارنویسی شعارهای «جاوید شاه» و «برخیز ایران» در دماوند را نشان می‌دهد.",
+   "url": "https://t.me/IranintlTV/372859",
+   "time": "2026-12-24T07:47:40+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Can India challenge China’s manufacturing dominance? — India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+   "time": "2026-12-24T07:46:27+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372858",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "گادی آیزنکوت، نخست‌وزیر اسرائیل، گفت تبدیل ترکیه به دشمن به نفع کشورش نیست و خواستار بازنگری در روابط با آنکارا شد.\nاو در عین حال درباره گسترش نفوذ ترکیه در سوریه ابراز نگرانی کرد.\nجزییات بیشتر در گفت‌وگو با نرگس هورخش، خبرنگار ایران‌اینترنشنال\n@iranintltv",
+   "url": "https://t.me/IranintlTV/372858",
+   "time": "2026-12-24T07:45:49+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUZ5MlM5UjlQTGRpbHI3cTNXSVFYZmM3RkZFNXdjRklSRjFyYjVjN3llcUhQMnlNeFRHY0FCMGlteGp5MnFDVThBSjBkd09wYzNvZUE3bVFiejVZU0RyN1pKVUVBZndBQUJGLWE2b0o0NmFJQWZ5aldBNjdPa000Z0ZzWEh0d3FMMjY5SWtCRnZvOFdJU2t5MGFvcnRhV04zQzhn?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Oil Prices: What Comes Next After Trump Holds Off on an Iran Strike - Around Prague — Oil Prices: What Comes Next After Trump Holds Off on an Iran Strike  Around Prague",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUZ5MlM5UjlQTGRpbHI3cTNXSVFYZmM3RkZFNXdjRklSRjFyYjVjN3llcUhQMnlNeFRHY0FCMGlteGp5MnFDVThBSjBkd09wYzNvZUE3bVFiejVZU0RyN1pKVUVBZndBQUJGLWE2b0o0NmFJQWZ5aldBNjdPa000Z0ZzWEh0d3FMMjY5SWtCRnZvOFdJU2t5MGFvcnRhV04zQzhn?oc=5",
+   "time": "2026-12-24T07:45:49+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135811",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "צה\"ל חיסל מפקד פלוגה בארגון הטרור חמאס שפשט למת״ק עזה במהלך טבח 7 באוקטובר ולקח חלק בחטיפתם של סמל רון שרמן ז״ל, רב\"ט ניק בייזר ז״ל וסמ\"ר תמיר נמרודי ז״ל\n\nצה\"ל תקף שלשום (ג'), במרחב העיר עזה וחיסל את המחבל מומן עבד אלפתאח עבדאללה אבו מהדי, מפקד פלוגה בכוח הימי של ארגון הטרור חמאס.\n\nאבו מהדי לקח חלק בחטיפתם של סמל רון שרמן ז״ל, רב\"ט ניק בייזר ז״ל וסמ\"ר תמיר נמרודי ז״ל ממת\"ק עזה לרצועת עזה במהלך טבח 7 באוקטובר\n\nכדי להגיב לכתבה לחצו כאן",
+   "url": "https://t.me/abualiexpress/135811",
+   "time": "2026-12-24T07:45:20+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:presstv/220209",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "A senior Iranian intelligence official tells Press TV that Tehran does not trust US president's latest claim that Washington has no plans for an immediate attack on the Islamic Republic.  @PressTV",
+   "url": "https://t.me/presstv/220209",
+   "time": "2026-12-24T07:45:13+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHM4eHBLeVhYbkdDbmtOeW1BYkxReVZjMHRLejdPVHNrLUNNZ3BRbHhpekxuUmY4cVFPMWZrOFlZMi1hbnQ4OGkxVmhhS3pyTzl1NlhpQjZJMHpRQnlFQnk4UHUxZFVXWHliMXczMzhnVnRVUTRrQ29adVBLb1FqVmI5VEY4aE1BMmlnR0dOV2FZYnYzS1pMQjdzNmZvTjNFcnVLS1RPTQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Brent Crude Slides 3.5% to $90.65 as Iran Strike Fears Ease - Garowe Online — Brent Crude Slides 3.5% to $90.65 as Iran Strike Fears Ease  Garowe Online",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHM4eHBLeVhYbkdDbmtOeW1BYkxReVZjMHRLejdPVHNrLUNNZ3BRbHhpekxuUmY4cVFPMWZrOFlZMi1hbnQ4OGkxVmhhS3pyTzl1NlhpQjZJMHpRQnlFQnk4UHUxZFVXWHliMXczMzhnVnRVUTRrQ29adVBLb1FqVmI5VEY4aE1BMmlnR0dOV2FZYnYzS1pMQjdzNmZvTjNFcnVLS1RPTQ?oc=5",
+   "time": "2026-12-24T07:43:50+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan — At least 52 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+   "time": "2026-12-24T07:41:07+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298426",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "‌🔻شرکت ملی گاز  ایران می‌گوید روز چهارشنبه ۲ دی، ۶۳۷ میلیون متر مکعب معادل۸۰ درصد گاز تولیدی کشور به «مصرف خانگی» اختصاص یافت که رکورد جدیدی محسوب می‌شود.\n\nبه گفته این شرکت، تولید روزانه گاز در ایران به ۸۰۰ میلیون مترمکعب رسیده اما روز گذشته ۸۰ درصد آن در بخش‌های خانگی، تجاری و صنایع جزء استفاده شده است.\n\nایران در هفته‌های گذشته با «ناترازی انرژی» روبرو بوده و با سرد شدن هوا، ناچار به تعطیلی بسیاری از اماکن عمومی از جمله مراکز تحصیلی و آموزشی شده است.\n\nمسعود پزشکیان، رئیس‌جمهور ایران نیز، پوشیدن لباس گرم در خانه و محل کار به جای استفاده از سیستم‌های گرمایشی را به عنوان راهی برای حل مشکل ناتراز",
+   "url": "https://t.me/bbcpersian/298426",
+   "time": "2026-12-24T07:39:02+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372857",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "ویدیوی رسیده به ایران اینترنشنال نشان می‌دهد در ادامه شعارنویسی در حمایت از شاهان و خاندان پهلوی در شهرها، شهروندی در سمنان شعار «جاوید شاه» را دیوارنویسی کرده است.",
+   "url": "https://t.me/IranintlTV/372857",
+   "time": "2026-12-24T07:36:19+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling — Refugees collected testimonies of Myanmar's atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+   "time": "2026-12-24T07:33:27+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:farsna/481795",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "وقتی پساب خودروسازها کانال کشاورزی را رنگارنگ می‌کند\n\n🔹اهالی محلی در محدودهٔ دانش شهرستان قدس و اتوبان فتح از تغییر رنگ آب کانال کشاورزی «سعیدآباد ـ فیروزبهرام» خبر می‌دهند.\n\n🔹موضوعی که به گفته آن‌ها، سال‌هاست درپی ورود پساب واحدهای صنعتی منطقه، به‌ویژه صنایع مرتبط با رنگ خودرو، تکرار می‌شود.\n\n🔹شدت و سابقه این آلودگی‌ها به حدی بوده که در سال ۱۳۷۹، شعبه ۱۵ دادگاه تجدیدنظر استان تهران نیز رأیی مبنی بر محکومیت و ممنوعیت ورود پساب به این کانال صادر کرده است.\n\n🔹بررسی‌های انجام‌شده نشان می‌دهد واحدهای صنعتی مرتبط با گروه‌های خودروسازی ایران‌خودرو، بهمن‌موتور و زامیاد در محدوده اطراف این کانال و در م",
+   "url": "https://t.me/farsna/481795",
+   "time": "2026-12-24T07:32:34+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/372856",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "🗣روایت شما از شرایط زندگی و بحران اقتصادی- پنج‌شنبه سوم دی:\n\n🔹از تبریز: مردم در این هوا نمی‌توانند نفس بکشند. شاخص آلودگی هوا بسیار بالاست. کجای دنیا حکومتی، اینطور فرمان مرگ مردم خودش رو امضا می‌کنه؟ مازوت‌سوزی عمدی، مختص امسال هم نیست، هر سال و همیشه این کار رو کرده‌اند.\n\n🔹از قرچک: از ساعت ۲ شب دنبال بنزین گشتم. تمام پمپ‌بنزین‌های قرچک و ورامین تعطیل بود. تا ساعت ۵ صبح نتونستم بنزین پیدا کنم. معلوم نیست چه خبره دوباره.\n\n🔹من چند ساله دندان‌درد می‌کشم. چهار پنج تا از دندان‌هام رو از دست دادم، از بس که تو ایران هزینه‌های دندان‌پزشکی گرونه. درآمدها هم ۲۵ میلیونه. ما مرده‌هایی هستیم که نفس می‌کشی",
+   "url": "https://t.me/IranintlTV/372856",
+   "time": "2026-12-24T07:32:30+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111610",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Abdul El-Sayed:\n\nWe talk like we have a private healthcare system in this country. We don't.\n\nMedicare, Medicaid, VA — across the three of them, the federal government funds the majority of healthcare in this country already.",
+   "url": "https://t.me/ClashReport/111610",
+   "time": "2026-12-24T07:30:58+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111609",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Abdul El-Sayed:\n\nMedicare for All wouldn't be the kind of thing that you can do overnight. \n\nIt would be the kind of thing that you'd have to build over four to eight years by extending the Medicare age, five or 10 years at a time, to include more people.",
+   "url": "https://t.me/ClashReport/111609",
+   "time": "2026-12-24T07:30:40+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMingFBVV95cUxNXzhpc2RncUpOaWNYaXFpWEpEamtjYzJ4aUxfdkxwOF81N2p4RHBBb19oc1lYeG1hcXVsdzI0R3RZc2lWR2dqNHQzQXQ2TWd4UVlTTS1xUFRTNHBBUWZQNW9ETFNvbUE3bnpqWUtpZjA5NUpjRWg2UVRrN1lfZ0dqT2QtaEFhYVJHY1pydEQ1NlpGZDFhSnJFbXF4SDRuUQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Trump, Eisenkot Discuss Iran, Gaza, US Aid to Israel, Syria in First Meeting - The Jewish Link — Trump, Eisenkot Discuss Iran, Gaza, US Aid to Israel, Syria in First Meeting  The Jewish Link",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNXzhpc2RncUpOaWNYaXFpWEpEamtjYzJ4aUxfdkxwOF81N2p4RHBBb19oc1lYeG1hcXVsdzI0R3RZc2lWR2dqNHQzQXQ2TWd4UVlTTS1xUFRTNHBBUWZQNW9ETFNvbUE3bnpqWUtpZjA5NUpjRWg2UVRrN1lfZ0dqT2QtaEFhYVJHY1pydEQ1NlpGZDFhSnJFbXF4SDRuUQ?oc=5",
+   "time": "2026-12-24T07:30:10+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111608",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Abdul El-Sayed:\n\nHealthcare is 19% of our GDP. Literally one in every $5 spent in our entire economy is spent on healthcare. \n\nAnd we still got shortages. That makes no sense.",
+   "url": "https://t.me/ClashReport/111608",
+   "time": "2026-12-24T07:28:49+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrazNKV1lHUGRPaDZQcUE1OEx0andGQndQWldSdHFqNnBDdzRmVFdXUC1SVFIzdXh4d0NVYlZlSE4tM3pKd3FCbGpuc3lhamFVeVE?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran uses war with US and Israel to crush dissent, UN investigators say - Iran International — Iran uses war with US and Israel to crush dissent, UN investigators say  Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrazNKV1lHUGRPaDZQcUE1OEx0andGQndQWldSdHFqNnBDdzRmVFdXUC1SVFIzdXh4d0NVYlZlSE4tM3pKd3FCbGpuc3lhamFVeVE?oc=5",
+   "time": "2026-12-24T07:21:58+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Malaysia king orders ministers who resigned to stay on amid political row — The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+   "time": "2026-12-24T07:13:41+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMihgFBVV95cUxOaGswbVJZUFMyaVk5QkJsSjZkb1E2dDA3Zm9NUXpZX3pmTG5XTzgwRHVPYjlzOVphYVMyQVZiRnBaUG9zNVJfQVBkU0pZY0lRcW5UcXRBY25aWjNFTE81cTlZRDcwU3J5WEl3OGhhS0lTdnFvZ2hLeDJtMGY4RnlyS0lsOWVNUQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Why Israel postponed its strike on Iran - Israel Hayom — Why Israel postponed its strike on Iran  Israel Hayom",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaGswbVJZUFMyaVk5QkJsSjZkb1E2dDA3Zm9NUXpZX3pmTG5XTzgwRHVPYjlzOVphYVMyQVZiRnBaUG9zNVJfQVBkU0pZY0lRcW5UcXRBY25aWjNFTE81cTlZRDcwU3J5WEl3OGhhS0lTdnFvZ2hLeDJtMGY4RnlyS0lsOWVNUQ?oc=5",
+   "time": "2026-12-24T07:11:03+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:idfofficial/19654",
+   "kind": "tg",
+   "src": "idfofficial",
+   "text": "IDF: The IDF eliminated a company commander in the Hamas terrorist organization who infiltrated the Gaza Coordination and Liaison Administration during the October 7th Massacre and took part in the kidnapping of Sgt. Ron Sherman, Cpl. Nik Beizer, and Staff Sgt. Tamir Nimrodi\n \nEarlier this week (Tuesday), the IDF struck in the Gaza City area and eliminated the terrorist Momen Abdel Fattah Abdullah Abu Mahdi, a company commander in Hamas' naval force.\n\nAbu Mahdi took part in the kidnapping of Sgt. Ron Sherman, Cpl. Nik Beizer, and Staff Sgt.Tamir Nimrodi, from the Gaza Coordination and Liaison ",
+   "url": "https://t.me/idfofficial/19654",
+   "time": "2026-12-24T07:04:35+00:00",
+   "keywords": [
+    "strike",
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:amitsegal/68994",
+   "kind": "tg",
+   "src": "amitsegal",
+   "text": "חוסל עוד מחבל מהטבח \n\nהשתתף בחטיפת סמל רון שרמן רב\"ט ניק בייזר וסמ\"ר תמיר נמרודי ז״ל",
+   "url": "https://t.me/amitsegal/68994",
+   "time": "2026-12-24T07:04:21+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43825",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "استهداف سفينة قبالة سواحل عُمان قبل قليل وتصاعد أعمدة الدخان منها.",
+   "url": "https://t.me/Alibk3/43825",
+   "time": "2026-12-24T07:01:10+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135810",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "מחפשים רכב עירוני מתקדם, חסכוני ומעוצב?\nאופל קורסה כבר כאן!\n\nהחל מ- 695 ₪ בריבית פריים 1%- !\n\n✅3 טיפולים מתנה\n✅עד 5 שנות אחריות\n✅טרייד אין\n✅חימום מושבים קדמיים והגה\n✅ גג זכוכית פנורמי ובקרת אקלים אוט'\n\nלפרטים נוספים ולבדיקת התאמתכם לחצו כאן >>\nhttps://lp-im.com/lubinski-corsa-quiz-sp/?eid=vXUzKQJCuFughGz_F4Z1MKVVDxjbGlU_TsvXUzKQJCuFughGztS",
+   "url": "https://t.me/abualiexpress/135810",
+   "time": "2026-12-24T07:00:00+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14778",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "Shin  @hey_itsmyturn\n\nIRGC:\nAn American MQ-9 was downed over Jask, Hormozgan Province, #Iran\n\nترجمه خودکار فارسی\n\nسپاه پاسداران انقلاب اسلامی:\nیک فروند پهپاد MQ-9 آمریکایی بر فراز جاسک، استان هرمزگان، #ایران سرنگون شد.\n\n𝕏  ·  @shin_persian",
+   "url": "https://t.me/shin_persian/14778",
+   "time": "2026-12-24T06:59:30+00:00",
+   "keywords": [
+    "پهپاد"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135809",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "°תוכן שיווקי",
+   "url": "https://t.me/abualiexpress/135809",
+   "time": "2026-12-24T06:59:02+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Chilean police clash with protestors over copper mine spill — Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+   "time": "2026-12-24T06:55:16+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135808",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "חברת SpaceX של אילון מאסק עושה היסטוריה לפני זמן קצר ומשלימה מהלך של Double catch - תפיסה כפולה. גם הבוסטר וגם החללית סטארשיפ \"נתפסו\" וכעת ניתן לעשות בהם שימוש חוזר.  כדי להגיב לכתבה לחצו כאן",
+   "url": "https://t.me/abualiexpress/135808",
+   "time": "2026-12-24T06:53:01+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135807",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "רוסיה: רחפן היירוט הרוסי \"יולקה\" (\"עץ חג המולד\") מיירט קינטית (בהתנגשות וללא חומר נפץ) רחפן תקיפה אוקראיני מסוג Hornet.\n\n3 תגובות",
+   "url": "https://t.me/abualiexpress/135807",
+   "time": "2026-12-24T06:48:39+00:00",
+   "keywords": [
+    "תקיפה"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Why I find little comfort in the Christmas truce in Ukraine — Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
+   "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+   "time": "2026-12-24T06:46:27+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14777",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "Shin  @hey_itsmyturn\n\nHeavy gunfire near Al-Musayyib, Babil Province, #Iraq 🇮🇶\n\nترجمه خودکار فارسی\n\nتیراندازی سنگین در نزدیکی المسیب، استان بابل، #عراق 🇮🇶\n\n𝕏  ·  @shin_persian",
+   "url": "https://t.me/shin_persian/14777",
+   "time": "2026-12-24T06:43:22+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43824",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "استهداف سفينة قبالة سواحل عُمان قبل قليل وتصاعد أعمدة الدخان منها.",
+   "url": "https://t.me/Alibk3/43824",
+   "time": "2026-12-24T06:43:14+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135806",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "פוקס ניוז: אפשרות גוברת לפעולה צבאית אמריקאית בשטח קובה במהלך תקופת החגים(הנוצרים) \n\nעל פי הדיווחים, הפנטגון מגביר את ההיערכות לפעולה צבאית או חשאית אפשרית, בשעה שממשל טראמפ מגביר את הלחץ על המשטר הקומוניסטי באמצעות הטלת סנקציות והגבלות על אספקת הדלק.\n\nהפנטגון מצדו ממשיך לטעון כי התרגילים הצבאיים המתקיימים באזור הם חלק מהפעילות השגרתית.\n\n2 תגובות",
+   "url": "https://t.me/abualiexpress/135806",
+   "time": "2026-12-24T06:35:01+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43823",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "الحرارة ترتفع بشكل هائل (أكثر من 500ميغاواط) في معمل غاز شدقم بعد الهجوم الذي استهدف المنطقة الشرقية السعودية قبل قليل",
+   "url": "https://t.me/Alibk3/43823",
+   "time": "2026-12-24T06:33:29+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "‘He wants to tell stories again’: How reading sessions help Gaza children — Gaza reading campaign gives children space to express themselves, reconnect with learning and find moments of joy.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+   "time": "2026-12-24T06:29:52+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135805",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "טראמפ מכריז כי יהפוך את ארה\"ב למעצמה לייצור שבבים כדי לבטל בין היתר את התלות האמריקאית במדינות אחרות :\n\n\"המדיניות שלנו בתחום השבבים פשוטה. נייצר אותם בארה\"ב ונשמור לעצמנו את השבבים המתקדמים ביותר, כמו שבבי בלקוול ואחרים, ובמקביל נייצא לכל רחבי העולם שבבים אחרים, טובים מאוד ובאיכות גבוהה.\n\nנייצא שבבים ברמה טכנולוגית מעט נמוכה יותר, נמכור אותם בכל רחבי העולם ונרוויח מכך כסף רב.\n\nאנו מקווים שהעולם יהיה תלוי בנו, ולא במדינות אחרות, בכל הנוגע לייצור שבבים.\n\nאם אנחנו מתכוונים להגן על מדינה מסוימת, היא חייבת לרכוש את המוצרים שלנו.\"",
+   "url": "https://t.me/abualiexpress/135805",
+   "time": "2026-12-24T06:27:01+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298417",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🖊رضا ثابتی،‌ روزنامه‌نگار\n\nصورت‌های مالی شرکت خودروسازی سایپا نشان می‌دهد که در نیمه نخست امسال، به ازای هر ۱۰۰ تومان درآمد حاصل از فروش محصولات و خدمات آن، حدود ۶۴ تومان زیان ناخالص ثبت شده است.\n\nبا وجود این، رقابت بر سر خرید سهام مدیریتی دومین خودروساز بزرگ ایران شدت گرفته است و به گفته وزیر صنعت ایران، دست‌کم ۱۲ متقاضی برای خرید این سهام اعلام آمادگی کرده‌اند.\n\nدر همین حال، زیان انباشته سایپا به حدود ۱۳۱ هزار میلیارد تومان رسیده و کمبود شدید نقدینگی و بدهی‌های سنگین به قطعه‌سازان، ادامه تولید را با مشکل روبه‌رو کرده است.\n\nواگذاری سایپا در هفته‌های اخیر خبرساز شده است، به ویژه پس از آنکه باب",
+   "url": "https://t.me/bbcpersian/298417",
+   "time": "2026-12-24T06:25:35+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/135804",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "הנשיא טראמפ: \n\nאיראן הגיעה לסוף הדרך. \nאני מקווה שהם יתנהגו יפה אחרת נגמור אותם.\n\nתגובה אחת",
+   "url": "https://t.me/abualiexpress/135804",
+   "time": "2026-12-24T06:20:08+00:00",
+   "keywords": [
+    "איראן"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43822",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "الحرس الثوري يعلن إسقاط طائرة  أميركية بدون طيار من طراز MQ-9 في جنوب جاسك.",
+   "url": "https://t.me/Alibk3/43822",
+   "time": "2026-12-24T06:18:02+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.bbc.com/persian/articles/cwx220xg1lz8o?at_medium=RSS&at_campaign=rss",
+   "kind": "rss",
+   "src": "feeds.bbci.co.uk",
+   "text": "معمای واگذاری سایپا؛ چرا غول زیان‌ده خودروسازی ایران این‌همه خریدار دارد؟ — با وجود زیان هنگفت سایپا، رقابت بر سر خرید سهام مدیریتی آن شدت گرفته است. به گفته کارشناسان، دارایی‌های گسترده، موقعیت این خودروساز در بازار و شبکه منافع اقتصادی پیرامون آن، توجه سرمایه‌گذاران را جلب کرده‌ است.",
+   "url": "https://www.bbc.com/persian/articles/cwx220xg1lz8o?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-24T06:15:32+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes — Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+   "time": "2026-12-24T05:45:04+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government — Student movement that won October's election names Soskic its prime minister designate.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+   "time": "2026-12-24T05:21:14+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Saudi forces down missile, drones as Houthis claim hits on energy sites — Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+   "time": "2026-12-24T04:36:40+00:00",
+   "keywords": [
+    "strike",
+    "attack",
+    "missile"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiakFVX3lxTE9GSWdIX3ZWcjBRMWRpVVFQZW9UWVR3Zld2cThuMTV1bUw1aEtyS3hrTVRlOVAwWUw0clNSUEFWZnRmN20zN2haZHBlWFVtSmF0c1kxWEpMMnl5OW5hcVVaVnJoUXpjVlBCMUE?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran claims all four killed in reported US strike in Iraq were Iranians targeted for nationality - The Jerusalem Post — Iran claims all four killed in reported US strike in Iraq were Iranians targeted for nationality  The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GSWdIX3ZWcjBRMWRpVVFQZW9UWVR3Zld2cThuMTV1bUw1aEtyS3hrTVRlOVAwWUw0clNSUEFWZnRmN20zN2haZHBlWFVtSmF0c1kxWEpMMnl5OW5hcVVaVnJoUXpjVlBCMUE?oc=5",
+   "time": "2026-12-24T04:24:57+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "tg:Alibk3/43821",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "بحرية الجيش الإيراني:\n\nأربع سفن نفطية أخرى متورطة في مخالفات اصطدمت بالألغام البحرية في شرق مضيق هرمز.",
+   "url": "https://t.me/Alibk3/43821",
+   "time": "2026-12-24T04:10:37+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Finland shoots down flying object, probes suspected airspace violation — Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+   "time": "2026-12-24T03:46:57+00:00",
+   "keywords": [
+    "missile",
+    "airspace"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Trump signs $1.4 trillion farm bill into law — US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+   "time": "2026-12-24T03:43:41+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GRjA5YnBwNVZUTlVwSFcyQ1lMMnI2UEpfSU1ISEtxZjdINGNYYlR1d19DVGRXX2I3TGZ4VElpR2lZaWhSbGVoM2FLYUZGX1dwZk1uZ29CTk9adw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran claims US singled out its citizens in deadly Iraq strike - Israel National News — Iran claims US singled out its citizens in deadly Iraq strike  Israel National News",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GRjA5YnBwNVZUTlVwSFcyQ1lMMnI2UEpfSU1ISEtxZjdINGNYYlR1d19DVGRXX2I3TGZ4VElpR2lZaWhSbGVoM2FLYUZGX1dwZk1uZ29CTk9adw?oc=5",
+   "time": "2026-12-24T03:40:12+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.bbc.com/persian/articles/c6pw4wrx82zeo?at_medium=RSS&at_campaign=rss",
+   "kind": "rss",
+   "src": "feeds.bbci.co.uk",
+   "text": "آیا دولت ایران گزینه‌ای برای جایگزینی درآمدهای نفتی از دست رفته دارد؟ — سازمان برنامه و بودجه ایران امروز سه‌شنبه(اول دی ماه)‌اعلام کرد که دولت ایران لایحه بودجه سال ۱۴۰۶ را به مجلس ارائه کرده است و قرار است بررسی آن از هفته آینده آغاز شود. ابهام درباره وضعیت گنجاندن درآمدهای نفتی و میزان آن در بودجه سال آینده با توجه به تحریم‌ها و محاصره دریایی ایران هنوز ادامه دارد.",
+   "url": "https://www.bbc.com/persian/articles/c6pw4wrx82zeo?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-24T03:35:05+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Bolivia floods destroy homes as El Nino brings heavy rains — Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
+   "time": "2026-12-24T03:25:47+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wYmIwR0M2T1NMTk9TX3l3cFViQ21KY0Y3MWtQb0NDbjc5V0lSdlVIYTJ0M01sc1I2MTB5bWhFeWwyLXdUQXRJdi1yMVhheG1yRG9JTXI3ZkZkUQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran rejects chemical weapons claims after scientist's death - Israel National News — Iran rejects chemical weapons claims after scientist's death  Israel National News",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wYmIwR0M2T1NMTk9TX3l3cFViQ21KY0Y3MWtQb0NDbjc5V0lSdlVIYTJ0M01sc1I2MTB5bWhFeWwyLXdUQXRJdi1yMVhheG1yRG9JTXI3ZkZkUQ?oc=5",
+   "time": "2026-12-24T02:53:24+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
   {
    "id": "tg:farsna/481767",
    "kind": "tg",
@@ -35,6 +1643,18 @@
    "emojis": [],
    "alert": false,
    "collected": "2026-12-24T02:49:39.820982+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Can West Africa stay economically united after the Sahel split? — Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+   "time": "2026-12-24T02:33:44+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
   },
   {
    "id": "tg:presstv/220181",
@@ -405,6 +2025,18 @@
    "emojis": [],
    "alert": true,
    "collected": "2026-12-24T02:49:39.820982+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMihgFBVV95cUxONXFiOG05ZEZlLXRXdnBoYld1dThKUC1fNzEwQ1ozenotRzJDejdNV0JqYk1xaGhDRERZUFFMcl9SRWRVZHlKZk1LYjZyWkpLaWJHOUZjcXJHa2VIS01qZG9va1hnaVZtX2M0aXhXZGdBSmRUdDd6TlhsRjdxTG12WENPQ0hXdw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran Update, December 23, 2026 - Institute for the Study of War — Iran Update, December 23, 2026  Institute for the Study of War",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONXFiOG05ZEZlLXRXdnBoYld1dThKUC1fNzEwQ1ozenotRzJDejdNV0JqYk1xaGhDRERZUFFMcl9SRWRVZHlKZk1LYjZyWkpLaWJHOUZjcXJHa2VIS01qZG9va1hnaVZtX2M0aXhXZGdBSmRUdDd6TlhsRjdxTG12WENPQ0hXdw?oc=5",
+   "time": "2026-12-24T00:58:03+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
   },
   {
    "id": "tg:IranintlTV/372838",
@@ -2681,6 +4313,18 @@
    "collected": "2026-12-23T22:19:18.965468+00:00"
   },
   {
+   "id": "rss:https://news.google.com/rss/articles/CBMiygFBVV95cUxPUF93NzRHRUIzM2JJc1NUMnRyb1cwNkZGTzFSaThMN1NaZWNpUllYbEZmcVhMc09hQXpUdy1kQ0pnMndlWm9BM1EzTm5iRFZoMTVBZlJlS3ZVLXB6VmhWWUxQRUVsUHlrV21jMXJpTmY4SWlVcXJkTU1kRVpBdmo1eDlpRTJJSjlGRXFrX0RJZnFmSmJnUE94N0JOWkJnakdGZUF1NmNOVy1DRWtEYy1RNVdpcGprLXNvTWg5cnhyeHBnUC1CZ2NiUGFR?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Report: Trump, Eisenkot agree on red lines for Iran that would trigger military action - The Times of Israel — Report: Trump, Eisenkot agree on red lines for Iran that would trigger military action  The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUF93NzRHRUIzM2JJc1NUMnRyb1cwNkZGTzFSaThMN1NaZWNpUllYbEZmcVhMc09hQXpUdy1kQ0pnMndlWm9BM1EzTm5iRFZoMTVBZlJlS3ZVLXB6VmhWWUxQRUVsUHlrV21jMXJpTmY4SWlVcXJkTU1kRVpBdmo1eDlpRTJJSjlGRXFrX0RJZnFmSmJnUE94N0JOWkJnakdGZUF1NmNOVy1DRWtEYy1RNVdpcGprLXNvTWg5cnhyeHBnUC1CZ2NiUGFR?oc=5",
+   "time": "2026-12-23T18:36:48+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
    "id": "rss:https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3hWTGRHcTVjOVZjLW5GWHFSb1otMlJLckxjXzRpR1R1YTVhZUx6ay1YWnBscmlabXpqSTdwazFJUEhKMVNmWVpWRVFKUzU5OWYtYWpiY3Z6TTZqenU3OHprb3dDRVJIcUpIQ0p2U1VYY2tMMUxFR1g2ajhIVXNZNjNWQU16LTFud2VSV3Nxang0Z3p0X3JhS0xSWlNTdlFBN2MtdjUtLXhFc1FqZWNLVjE4UkpFLWh5am9ZZG9lWngxY0UyWFZkUnZLNA?oc=5",
    "kind": "rss",
    "src": "news.google.com",
@@ -3011,6 +4655,18 @@
    "emojis": [],
    "alert": false,
    "collected": "2026-12-23T17:48:08.777099+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMi0ANBVV95cUxNUHZmUUZlLUhKSEt2d0N2WEF6Zk1jVnJSbktLemUyck1JNzBBYzFTd1lLYm5uUmVMZjJwNTZucmhYVTc5WmZsYVEzVHFlSEhCSGV6YkxvUGlpamxjM0FXdUg5Zmo1YzUwYVpheXFUcHc1TlBHUnNvTlBTOEdjY3JDZVZwWjNnRDVlUzFkTDBQa3pCTWpJNDFWeXNscFRGa2NQSWZDUmJNVWZjLUtTaHlQWkQ5WFc0ZjNqZEgxaENncFlVSEM2SWh3TU5HRHVFQVc2MXB4UVZTdk16c1FmRk9qYWxDOVNFZkdJZ1pfM1pibmxiUE1BUERxLW03d3dybzlqclIxUTdtN0tkb1JmR1QxT1g2SnVZYTBBU1IwTl9HeTR6bVZxM3RPdzVnU3RBZHBfWG53LVB0VEVpajlmUDlCNDI0ZEx3dlV5Nl9FWXhxYWZlUDJfd2M4MnU0aHN0R2JXdW9URk1HZUFvWThXY1g3akRFUDlSX05ReHNTaHh5LU16dW5PYnUzOWhkRWkxWXJ6am9Udm1uSEZKaUpiR0huZ2hXc0lXV2ZkeFN6X1VQWVlzOWw0OFZaRml5VGp1blo4VFEzZE5salpqNThlZ0hFWg?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "هيغسيث يطالب بشن هجمات على البنية التحتية للطاقة في إيران · أخبار الشرق الأدنى - Yakın Doğu Haber — هيغسيث يطالب بشن هجمات على البنية التحتية للطاقة في إيران · أخبار الشرق الأدنى  Yakın Doğu Haber",
+   "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNUHZmUUZlLUhKSEt2d0N2WEF6Zk1jVnJSbktLemUyck1JNzBBYzFTd1lLYm5uUmVMZjJwNTZucmhYVTc5WmZsYVEzVHFlSEhCSGV6YkxvUGlpamxjM0FXdUg5Zmo1YzUwYVpheXFUcHc1TlBHUnNvTlBTOEdjY3JDZVZwWjNnRDVlUzFkTDBQa3pCTWpJNDFWeXNscFRGa2NQSWZDUmJNVWZjLUtTaHlQWkQ5WFc0ZjNqZEgxaENncFlVSEM2SWh3TU5HRHVFQVc2MXB4UVZTdk16c1FmRk9qYWxDOVNFZkdJZ1pfM1pibmxiUE1BUERxLW03d3dybzlqclIxUTdtN0tkb1JmR1QxT1g2SnVZYTBBU1IwTl9HeTR6bVZxM3RPdzVnU3RBZHBfWG53LVB0VEVpajlmUDlCNDI0ZEx3dlV5Nl9FWXhxYWZlUDJfd2M4MnU0aHN0R2JXdW9URk1HZUFvWThXY1g3akRFUDlSX05ReHNTaHh5LU16dW5PYnUzOWhkRWkxWXJ6am9Udm1uSEZKaUpiR0huZ2hXc0lXV2ZkeFN6X1VQWVlzOWw0OFZaRml5VGp1blo4VFEzZE5salpqNThlZ0hFWg?oc=5",
+   "time": "2026-12-23T17:39:38+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
   },
   {
    "id": "tg:amitsegal/68991",
@@ -4727,6 +6383,18 @@
    "emojis": [],
    "alert": false,
    "collected": "2026-12-23T17:48:08.777099+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMirAFBVV95cUxPWjRIYjEzUVZKdHRyVnVmQTZZQ1lfbmROVEE4VmR6ZzlQWHRNMVpVanVJUFlBZW4tQk1YMG9ZQWxCUlBhSmdENHJMYmRmYnFMYXloeHdNMTFqR0x0NmdPc1J0eENQamFBam44MWNhU2FPWWkwejZLYmZ4SUlZTXpUYnVHYnNhWm1nMktXSTMydGlWWU5ONVBzd0JsUjlrSlNRWXl6eVcxSzdKam1V0gGyAUFVX3lxTE9rQWlwSEVseVdqdDVjeGtTbEllNzJtTmJ2bm5HeWdVNVYwRE0yS3VUb2NNQ2hxcWc1RTRhRmRrMlpycXh0U3dDZjFnUUN0b1NzNnR3VmF6cXBLQXFfeUdPYThBQ1RjY3JhSmFFNTdNa0cwRTJfOGlLU3lOdWVyUEtSZEJvQmlGdVdyQ1l0cWRtUWpPUTNMX3FWR1dPV1A0MUkyWW5DT2JKYUNRT2RMNlhBTlE?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting - Al Jazeera — US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting  Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWjRIYjEzUVZKdHRyVnVmQTZZQ1lfbmROVEE4VmR6ZzlQWHRNMVpVanVJUFlBZW4tQk1YMG9ZQWxCUlBhSmdENHJMYmRmYnFMYXloeHdNMTFqR0x0NmdPc1J0eENQamFBam44MWNhU2FPWWkwejZLYmZ4SUlZTXpUYnVHYnNhWm1nMktXSTMydGlWWU5ONVBzd0JsUjlrSlNRWXl6eVcxSzdKam1V0gGyAUFVX3lxTE9rQWlwSEVseVdqdDVjeGtTbEllNzJtTmJ2bm5HeWdVNVYwRE0yS3VUb2NNQ2hxcWc1RTRhRmRrMlpycXh0U3dDZjFnUUN0b1NzNnR3VmF6cXBLQXFfeUdPYThBQ1RjY3JhSmFFNTdNa0cwRTJfOGlLU3lOdWVyUEtSZEJvQmlGdVdyQ1l0cWRtUWpPUTNMX3FWR1dPV1A0MUkyWW5DT2JKYUNRT2RMNlhBTlE?oc=5",
+   "time": "2026-12-23T13:29:00+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
   },
   {
    "id": "rss:https://www.bbc.com/persian/articles/cm4gg5nqxq70o?at_medium=RSS&at_campaign=rss",
@@ -7356,6 +9024,18 @@
    "collected": "2026-12-23T10:55:29.673498+00:00"
   },
   {
+   "id": "rss:https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOExuTmlEdTloWjROc3JVeGlPWE1mczNZX01NdlFScVVpMk43ckZQZnNYNDlobERDLWpkb1dqWFk4MzhwZGNfMHl6TE5CMWVBOTVpN2Vpb0xIM1kzLUZBdG5NTDRSdXhtMnZV?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran - NPR — Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran  NPR",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOExuTmlEdTloWjROc3JVeGlPWE1mczNZX01NdlFScVVpMk43ckZQZnNYNDlobERDLWpkb1dqWFk4MzhwZGNfMHl6TE5CMWVBOTVpN2Vpb0xIM1kzLUZBdG5NTDRSdXhtMnZV?oc=5",
+   "time": "2026-12-23T06:11:14+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-24T09:39:15.046001+00:00"
+  },
+  {
    "id": "rss:https://news.google.com/rss/articles/CBMi5ARBVV95cUxQNUVhTGxCSGxoZ2stTUh4V0k5Wml1cW0xZ1dyYmNXTlFoTXZDM09GRGVqZjVkdmNZUzFkV3lVM25VbWtVNzZOS25UaU00YlhxTk4tTG9fSzNjcG1zNFFrdGxiTWpOYTlrTUVxZ2hRQzZwWWlZX3BmVHpUandtcnExQVRwWVJmWExLVUtVRDNvd3U3OFZSLTFUQzZkNDNhbG5hNVZsMjhpbTJVY1FEN1Q2LVp2Zi1zT2JzVk5WSlg0YVlZWGlPcTMxLTFWWV9PZXRvWUtSTmllQU1MVTJrV3NkLUM5Ynl2eGNEOFF5U20xUk5vQWlrY25ocDctOF8xUzB3MHI2RGw5ZGo1NXVuRXpDWDljZ095NXltaUkxU1ZfektLQUZ0WVZ1b2lRcFI4QndPVEFhZmRuWnpWVDR2WXE0VXNlYVVyMjhNV01Eem0tbUdWc3B1Q0NXRkJjMFEydFR2VVI1RDVCZ2g0eS0waTRUeVljdnhSS25OOTNIOG1tUHhlQmRZNDMxVWM0LXhDX3BZQkt2UGQ2dlo0ZlZsRXdrcmdMRkZYRHVwWmdKd3FuT3I0UzRteFBVbl9LYWpsVFA3dm9nbjFhR09icGMxZ2JBY0VkQzJpMUQ4azR6cVQyaXowQllkUWR0VHdoQ0tUUnpuRElTM1pwem5SSnFVRnJldXNpZWFSdHN2ZkQtR1I1Z1Jqbmlnc3Q1bzJ0Z00wUkpxYTlmOEpfT1ZxSzRkTk1xWDdrNHR5Z3FCZ3loZnpZUHVrRDZMVFJQU0xidzNwVjJtNUJXS0YyNzdiT002R3d6NHhCUWU?oc=5",
    "kind": "rss",
    "src": "news.google.com",
@@ -8439,1678 +10119,6 @@
    "emojis": [],
    "alert": true,
    "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaDdHMUxxdDBkRzh2WjBGaHNkZHlBZEZaQmpIclJmZnJvMS0wY0tBU1owUEJqTklqQk1RVWZPV0hKVExIQ3BpLUlyQXFHdkRPYWszYTNYY3IzUExpdm5UYk5ZS0JKdUNObzZnQ01qTzY3d1ZIa3NDZzdXNTZoSTJfYTZmOUlhOHVaSU8zSDJzVXM1dzlaTnFNd2lmalpvY2VIam1abkU1dkhHeDc2UDBQOEZOMWpsY2ZXd3BkTlRzWHRCbXUycHJLOFNfLU14Vl9tUFdTRFRYZVl3LS1QNV85aHU5bUdYUmNHcmxkT3pZZw?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Report: Liberman deemed Netanyahu's Iran attack order illegal, told IDF chief to disregard it; didn't inform Eisenkot - The Times of Israel — Report: Liberman deemed Netanyahu's Iran attack order illegal, told IDF chief to disregard it; didn't inform Eisenkot  The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaDdHMUxxdDBkRzh2WjBGaHNkZHlBZEZaQmpIclJmZnJvMS0wY0tBU1owUEJqTklqQk1RVWZPV0hKVExIQ3BpLUlyQXFHdkRPYWszYTNYY3IzUExpdm5UYk5ZS0JKdUNObzZnQ01qTzY3d1ZIa3NDZzdXNTZoSTJfYTZmOUlhOHVaSU8zSDJzVXM1dzlaTnFNd2lmalpvY2VIam1abkU1dkhHeDc2UDBQOEZOMWpsY2ZXd3BkTlRzWHRCbXUycHJLOFNfLU14Vl9tUFdTRFRYZVl3LS1QNV85aHU5bUdYUmNHcmxkT3pZZw?oc=5",
-   "time": "2026-12-23T01:21:15+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:farsna/481597",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 قالیباف به زیارت حرم امام‌رضا(ع) و مزار رهبر شهید انقلاب رفت\n\n@Farsna",
-   "url": "https://t.me/farsna/481597",
-   "time": "2026-12-23T01:20:47+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Eisenkot thanks ‘best friend of Israel’ Trump — Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-   "time": "2026-12-23T01:20:45+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:presstv/220049",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "The holy shrine of Imam Reza (AS) in Mashhad was illuminated with festive decorations as pilgrims and visitors gathered on Tuesday evening ahead of the birth anniversary of Imam Ali (AS).\n\n@PressTV",
-   "url": "https://t.me/presstv/220049",
-   "time": "2026-12-23T01:20:08+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372690",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "دونالد ترامپ، رییس‌جمهوری آمریکا، اعلام کرد: «اگر اسرائیل به دلیل خلع سلاح نشدن حماس علیه این گروه اقدام کند، از اسرائیل حمایت خواهیم کرد.»\n\nاو که در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، سخن می‌گفت، افزود: «تصمیم‌گیری درباره نحوه برخورد با حماس بر عهده آیزنکوت خواهد بود.»\nhttps://iranintl.com/202612230831",
-   "url": "https://t.me/IranintlTV/372690",
-   "time": "2026-12-23T01:19:05+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb0NVQ3JQYzlDNk9yQkhsdGZmZEVvWG56TFVIYTJVSHloU01BSVNOY3dPME1FOFJPazdvaWhuVmVGYmlobExYXzhXeTNJanNUNmhMaUtFMkFlX2toQ05GRmxJMmJLUnZxQ1l1NWg4QzNuNFpGTTRPX2FyODNlSjhaT1pGWWMxbUY4NEdEWm5QTTdNZE5RS2J2eUFhbzlBV2JiclUtZTkwcjRKMFF2TVBxaFlMbUpOeng1RTlqYmJ1VWptSTctOVl1TjFRZGMyXzZialVLckctSDk3XzZf0gHiAUFVX3lxTE1tTlNSdnh2c1dFelgyQzE5RF9XYlhlNGw0c3gwZVBTb2dqQlBjYmJoTnJjZUxndTdzMWJKT2d3cGxBSXRTLTJQQXdKNXVETGtpSlU0T1NnNU1wM2lnVXlUUG1BeTBMQXZTLU5saUhQUWo5MzVQOHM3bE9QT1N3YmJLVnZhTWkyLW00UUtDREtaUE13SXEwSnFxb2RfQmtBS0tkb2N5a2ZiRk43ckdkREtteF9Ubm1yaUNfQktNWUUyajNBVHNaZWNxMWpzbzZ0MTZyTVVKNDlPTXBscmM2N00tSUE?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump answers questions on Iran, Syria, US aid, and Netanyahu-led protests; Eisenkot silent after brief statement - The Times of Israel — Trump answers questions on Iran, Syria, US aid, and Netanyahu-led protests; Eisenkot silent after brief statement  The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb0NVQ3JQYzlDNk9yQkhsdGZmZEVvWG56TFVIYTJVSHloU01BSVNOY3dPME1FOFJPazdvaWhuVmVGYmlobExYXzhXeTNJanNUNmhMaUtFMkFlX2toQ05GRmxJMmJLUnZxQ1l1NWg4QzNuNFpGTTRPX2FyODNlSjhaT1pGWWMxbUY4NEdEWm5QTTdNZE5RS2J2eUFhbzlBV2JiclUtZTkwcjRKMFF2TVBxaFlMbUpOeng1RTlqYmJ1VWptSTctOVl1TjFRZGMyXzZialVLckctSDk3XzZf0gHiAUFVX3lxTE1tTlNSdnh2c1dFelgyQzE5RF9XYlhlNGw0c3gwZVBTb2dqQlBjYmJoTnJjZUxndTdzMWJKT2d3cGxBSXRTLTJQQXdKNXVETGtpSlU0T1NnNU1wM2lnVXlUUG1BeTBMQXZTLU5saUhQUWo5MzVQOHM3bE9QT1N3YmJLVnZhTWkyLW00UUtDREtaUE13SXEwSnFxb2RfQmtBS0tkb2N5a2ZiRk43ckdkREtteF9Ubm1yaUNfQktNWUUyajNBVHNaZWNxMWpzbzZ0MTZyTVVKNDlPTXBscmM2N00tSUE?oc=5",
-   "time": "2026-12-23T01:18:45+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:presstv/220048",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "Israeli drone strike kills three Palestinians, including woman, in Gaza City   At least three Palestinians, including a woman, have been killed in an Israeli drone strike targeting a vehicle in Gaza City, as the regime's attacks continue across the besieged…",
-   "url": "https://t.me/presstv/220048",
-   "time": "2026-12-23T01:11:01+00:00",
-   "keywords": [
-    "strike",
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:farsna/481596",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "برخورد یک نفتکش متخلف دیگر با مین دریایی در تنگهٔ هرمز  🔹نیروی دریایی ارتش: ساعت ۰۰:۵۰ دقیقهٔ بامداد امروز یک نفتکش متخلف دیگر در محدودهٔ ممنوعهٔ شرق تنگهٔ هرمز، بر اثر برخورد با مین دریایی دچار آتش‌سوزی شد.  @Farsna",
-   "url": "https://t.me/farsna/481596",
-   "time": "2026-12-23T01:10:10+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast — The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
-   "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-   "time": "2026-12-23T01:08:42+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUJuZzFlMzBRZ1NrVHFYMmVUMHVnNmlyWElFY1laelVUMkk0T0I3bjZVcVpnbnVabG1KNWROd3JlMXQxbzJBVzdYY29vOWcxaTlMa0VlbGVobWZOd1VyRU5DeXV3QkNQZlBuVVJGMmw1T2tUckhzZHlGNlFfbTV5TEJJWXBuQQ?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Iran Update, December 22, 2026 - Institute for the Study of War — Iran Update, December 22, 2026  Institute for the Study of War",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUJuZzFlMzBRZ1NrVHFYMmVUMHVnNmlyWElFY1laelVUMkk0T0I3bjZVcVpnbnVabG1KNWROd3JlMXQxbzJBVzdYY29vOWcxaTlMa0VlbGVobWZOd1VyRU5DeXV3QkNQZlBuVVJGMmw1T2tUckhzZHlGNlFfbTV5TEJJWXBuQQ?oc=5",
-   "time": "2026-12-23T01:07:48+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:presstv/220047",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "Fifth Palestinian infant dies of extreme cold in Gaza amid Israeli siege  Another Palestinian infant has died from severe cold in the besieged Gaza Strip, bringing to five the number of children who have lost their lives due to freezing temperatures since…",
-   "url": "https://t.me/presstv/220047",
-   "time": "2026-12-23T01:05:49+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot - Axios — Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot  Axios",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
-   "time": "2026-12-23T01:05:41+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T10:55:29.673498+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiyAFBVV95cUxQankyaXFtYnNNQlp0ck5yZ2FHVTFwdGpxSGJTQWw0dGNNdmxjNFZocW52clZ1NFdfcXR6aV91QnN2dDV1TmZmQzg2THBSWEJudHNPVFFPdnMtaDJPdFRxTVc3QV9MR3hsTFZSZ0IzQlVJdk5vRGlnd1JUczVBTzhBQzc2UjVPNlhaTUZDZHRkU1ZseVlKQlJFbFVsUko4Tm80aWRhSzA2TTlodG1WVmtTbDNmYmhIdzl6OEF4RHBmUFVUTUV0cWtDRg?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Watch Donald Trump meets Israel's Gadi Eisenkot, doubts Bibi would strike Iran alone - The Ingraham Angle - FOX One — Watch Donald Trump meets Israel's Gadi Eisenkot, doubts Bibi would strike Iran alone - The Ingraham Angle  FOX One",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQankyaXFtYnNNQlp0ck5yZ2FHVTFwdGpxSGJTQWw0dGNNdmxjNFZocW52clZ1NFdfcXR6aV91QnN2dDV1TmZmQzg2THBSWEJudHNPVFFPdnMtaDJPdFRxTVc3QV9MR3hsTFZSZ0IzQlVJdk5vRGlnd1JUczVBTzhBQzc2UjVPNlhaTUZDZHRkU1ZseVlKQlJFbFVsUko4Tm80aWRhSzA2TTlodG1WVmtTbDNmYmhIdzl6OEF4RHBmUFVUTUV0cWtDRg?oc=5",
-   "time": "2026-12-23T01:02:55+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:farsna/481595",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "برخورد یک نفتکش متخلف دیگر با مین دریایی در تنگهٔ هرمز\n\n🔹نیروی دریایی ارتش: ساعت ۰۰:۵۰ دقیقهٔ بامداد امروز یک نفتکش متخلف دیگر در محدودهٔ ممنوعهٔ شرق تنگهٔ هرمز، بر اثر برخورد با مین دریایی دچار آتش‌سوزی شد.\n\n@Farsna",
-   "url": "https://t.me/farsna/481595",
-   "time": "2026-12-23T01:01:44+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMi2AVBVV95cUxQSmlCTTlwVHZ3dEFBX19XR1pWYXJucl90LVlQV0VWejdmUTFCUURNQU0wZnduelFmUTNuWVhCWk1rVUNVNkZSN21TZGhXTkdUZkJvWXJHQ1oyNzltWUlwYWNaYUdVTUZneXN4SXk1Vm5mYThBSTZvQU44eUVNM0EwTkMwSDdGX1JIN2FCX0ZoVmJsZW1rbVpCY0hCWmZqLWRRMUxYeHhaVE11VEdyV2tMVzVCMGo0NTd2a2tnMUkwRGphdjZMY1VMZDlUa0JpcDMzYTFONHJyb2FSOXhobmlUVzdvOHd3UWtZMjluZWdZVVdfTHhjRGU0YWdtOUVhWG1ESU13NEp6bTJCQ3VWbXlkaFQ2SXpYbnVNbkw2VjZtX2xiOWczRFNvMlh2WjhGcTJlTTlrQlpYTGxXdUkxWW14a2xpOGVxaTF3UUtqNFV3Zi1BTUxyR1B0R3RHd19wcXhEaDBCZTBGcEdGNGc1dlpmVWRGOWw0OTAyUm00bmFCdVZfMWpxbXZBZFVMaHB6QmtXajdiWi1nQ0dZV2IyanRkRVphWlVxZW9pVHVoNHpZeklFUWZNVmFzTDY0TzdwNHItODh4a28xMG11aFA2dVNzV0ctWlJsMG1vV2pfRzhiWnJmMU9HUjd3cXNGTWY5aGtWNTA1VmcwZFFxamg4WmN4TDJRcFl4YzJDV1BHS1pNdlZRVmJoaHUxTkJrRjhOa3RFUGJHOUhYNmRqLW5ISEtzUkNFVUJPT2puZjZQMXNYbVpmbUNQNFN6ajViNmw4VjRnVFgwZi1xYjJZNW1VMjZOQTFtN0loV0hUWjJ6WWgxY3dhUHRnVmRwcmpHSWZzN3FsVi1Cd0M1a1VlUEw3c3NaR1haZWZudVRZOXR6eWZqbl9qcE1iZGx2QW5BcFFvXzQybmRmM3pfLWI4WlJobzZzMjVYdjVFdlN1QmNyVjJfWU5pZTBvWGswcg?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "ترامب بعد لقائه آيزنكوت: سندعم هجوماً إسرائيلياً على حماس إذا لم تنزع سلاحها.. ولا تحرك فورياً ضد إيران - شبكة مصدر الاخبارية — ترامب بعد لقائه آيزنكوت: سندعم هجوماً إسرائيلياً على حماس إذا لم تنزع سلاحها.. ولا تحرك فورياً ضد إيران  شبكة مصدر الاخبارية",
-   "url": "https://news.google.com/rss/articles/CBMi2AVBVV95cUxQSmlCTTlwVHZ3dEFBX19XR1pWYXJucl90LVlQV0VWejdmUTFCUURNQU0wZnduelFmUTNuWVhCWk1rVUNVNkZSN21TZGhXTkdUZkJvWXJHQ1oyNzltWUlwYWNaYUdVTUZneXN4SXk1Vm5mYThBSTZvQU44eUVNM0EwTkMwSDdGX1JIN2FCX0ZoVmJsZW1rbVpCY0hCWmZqLWRRMUxYeHhaVE11VEdyV2tMVzVCMGo0NTd2a2tnMUkwRGphdjZMY1VMZDlUa0JpcDMzYTFONHJyb2FSOXhobmlUVzdvOHd3UWtZMjluZWdZVVdfTHhjRGU0YWdtOUVhWG1ESU13NEp6bTJCQ3VWbXlkaFQ2SXpYbnVNbkw2VjZtX2xiOWczRFNvMlh2WjhGcTJlTTlrQlpYTGxXdUkxWW14a2xpOGVxaTF3UUtqNFV3Zi1BTUxyR1B0R3RHd19wcXhEaDBCZTBGcEdGNGc1dlpmVWRGOWw0OTAyUm00bmFCdVZfMWpxbXZBZFVMaHB6QmtXajdiWi1nQ0dZV2IyanRkRVphWlVxZW9pVHVoNHpZeklFUWZNVmFzTDY0TzdwNHItODh4a28xMG11aFA2dVNzV0ctWlJsMG1vV2pfRzhiWnJmMU9HUjd3cXNGTWY5aGtWNTA1VmcwZFFxamg4WmN4TDJRcFl4YzJDV1BHS1pNdlZRVmJoaHUxTkJrRjhOa3RFUGJHOUhYNmRqLW5ISEtzUkNFVUJPT2puZjZQMXNYbVpmbUNQNFN6ajViNmw4VjRnVFgwZi1xYjJZNW1VMjZOQTFtN0loV0hUWjJ6WWgxY3dhUHRnVmRwcmpHSWZzN3FsVi1Cd0M1a1VlUEw3c3NaR1haZWZudVRZOXR6eWZqbl9qcE1iZGx2QW5BcFFvXzQybmRmM3pfLWI4WlJobzZzMjVYdjVFdlN1QmNyVjJfWU5pZTBvWGswcg?oc=5",
-   "time": "2026-12-23T00:51:05+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "SpaceX completes historic double-catch of orbital rocket — SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-   "time": "2026-12-23T00:47:26+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiwgFBVV95cUxORjVPX2R1dGx4R2FHVExmQXR1bmpFa1Blal9EOHU1OGRpZXNySGY1Q29Cb2FqMVcyOGlFMjR0OUc3WDFTazhMQkI4RkFPNTk1Y1lUdHhQZm80N0xTSS1EeW1lenZTa21sandwMlNCNmpuaUZBQ2ppUFVNZEQyS3p5aVhzZzVlWnZLbFpoSEZQei03NUVnUTk3TktNM2ZPQ0dhTWtPbUZyR3lZZ0htQ05CYWxvZTNLQ2d5TUR3TmdZckgtZw?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump has 'no immediate plan' for Iran after meeting with Israel PM Eisenkot - USA Today — Trump has 'no immediate plan' for Iran after meeting with Israel PM Eisenkot  USA Today",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORjVPX2R1dGx4R2FHVExmQXR1bmpFa1Blal9EOHU1OGRpZXNySGY1Q29Cb2FqMVcyOGlFMjR0OUc3WDFTazhMQkI4RkFPNTk1Y1lUdHhQZm80N0xTSS1EeW1lenZTa21sandwMlNCNmpuaUZBQ2ppUFVNZEQyS3p5aVhzZzVlWnZLbFpoSEZQei03NUVnUTk3TktNM2ZPQ0dhTWtPbUZyR3lZZ0htQ05CYWxvZTNLQ2d5TUR3TmdZckgtZw?oc=5",
-   "time": "2026-12-23T00:46:00+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXdwazNCc0FWTFJlTlZBOHlhTHdhci1FZVZ2VEpJeWYyc05SQ1dTMVhtY1FlZGtWdFFqaks0dHZjaXExbDlvWkFfbVVTajFrM1l5cC1oRWFIQ1YtMW1Ja0hYVEtMNFJ6ZlJXMUVzQ083dzBud3M3VnRvdG1jalIzOWpDTlVMbWZaeGluXzYtSUVJanRqZEo2aGY2OHhXdjZIS1JHUk1KeHZHNUJ1blF4TEJhNUZHYzJqdDVuQU1HUHlhZw?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot - France 24 — Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot  France 24",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXdwazNCc0FWTFJlTlZBOHlhTHdhci1FZVZ2VEpJeWYyc05SQ1dTMVhtY1FlZGtWdFFqaks0dHZjaXExbDlvWkFfbVVTajFrM1l5cC1oRWFIQ1YtMW1Ja0hYVEtMNFJ6ZlJXMUVzQ083dzBud3M3VnRvdG1jalIzOWpDTlVMbWZaeGluXzYtSUVJanRqZEo2aGY2OHhXdjZIS1JHUk1KeHZHNUJ1blF4TEJhNUZHYzJqdDVuQU1HUHlhZw?oc=5",
-   "time": "2026-12-23T00:39:40+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T10:55:29.673498+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298275",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "🔻سازمان عملیات تجارت دریایی بریتانیا (UKMTO) روز سه‌شنبه ۲۲ دسامبر از وقوع چند حادثه امنیتی برای کشتی‌های تجاری در آب‌های خلیج فارس و دریای عمان خبر داد.\n\nبر اساس گزارش‌های این سازمان، یک نفتکش در فاصله ۳۲ مایل دریایی جنوب شرقی منطقه فاو عراق هدف اصابت دو پرتابه ناشناس قرار گرفته است. ناخدای کشتی اعلام کرده است که پرتابه‌ها به سمت راست بدنه اصابت کرده‌اند.\n\nدر دو حادثه دیگر، یک نفتکش حامل گاز طبیعی مایع (ال‌ان‌جی) در فاصله هفت مایل دریایی جنوب شرقی خورفکان امارات با پرتابه‌ای ناشناس هدف قرار گرفت و در پی آن آتش‌سوزی رخ داد که بعدا خاموش شد. پیامدهای زیست‌محیطی هنوز مشخص نیست.\n\nهمچنین بنابر گزا",
-   "url": "https://t.me/bbcpersian/298275",
-   "time": "2026-12-23T00:38:39+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYWFpRC00bTZFYlpEUWhWczdhX3RKanBMZnBHTkpzU2gzaUdCSHVyX0dEaUxkWHJDTTVBV0hHRk5oR2t4TUxOWUhrQ0Z2UzVJNkVTR2pfVDVzS3Y3d05SZVpERDVmbFlWWmpmR1R0QkN4eGdNempxYXd1dWE1VUJ1Q2FwR0JGbjlLOHJJcS16dmFRcTNIYmlENVUtVWpPM1VrbUlpUHU1dzkwNHpCeGlZN25Nb2VqdFNF?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump doubts Netanyahu’s claim to have planned attack on Iran without US - The Times of Israel — Trump doubts Netanyahu’s claim to have planned attack on Iran without US  The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYWFpRC00bTZFYlpEUWhWczdhX3RKanBMZnBHTkpzU2gzaUdCSHVyX0dEaUxkWHJDTTVBV0hHRk5oR2t4TUxOWUhrQ0Z2UzVJNkVTR2pfVDVzS3Y3d05SZVpERDVmbFlWWmpmR1R0QkN4eGdNempxYXd1dWE1VUJ1Q2FwR0JGbjlLOHJJcS16dmFRcTNIYmlENVUtVWpPM1VrbUlpUHU1dzkwNHpCeGlZN25Nb2VqdFNF?oc=5",
-   "time": "2026-12-23T00:37:18+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMidkFVX3lxTFBBTlBFcEFZV1B2NE9UVWN4dzBFNldQSndfZFRqbUNMaUlTYS1wUXZ1MmJobkNKeHdqUFNLMUlfcmVRRlJmaElHeVN3Z3VfWlRkaFQ1RGU5QWpZUEJ2QlpiY0NmdFE2NUpyZm5hakVqS2JqNUxqVVE?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister - CNN — Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister  CNN",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBTlBFcEFZV1B2NE9UVWN4dzBFNldQSndfZFRqbUNMaUlTYS1wUXZ1MmJobkNKeHdqUFNLMUlfcmVRRlJmaElHeVN3Z3VfWlRkaFQ1RGU5QWpZUEJ2QlpiY0NmdFE2NUpyZm5hakVqS2JqNUxqVVE?oc=5",
-   "time": "2026-12-23T00:35:00+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372688",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "دونالد ترامپ، رییس‌جمهوری آمریکا، اعلام کرد اگر ایران عملا تسلیم نشود، ایالات متحده و اسرائیل درباره آن تصمیم خواهند گرفت.\n\nترامپ با اشاره به وضعیت اقتصادی و نظامی ایران گفت: «آن‌ها قبلا قلدر خاورمیانه بودند. دیگر قلدر نیستند.»\n\nاو افزود جمهوری اسلامی همچنان از توان موشکی و پهپادی برخوردار است، اما ظرفیت تولید آن به‌شدت کاهش یافته است.\n\nترامپ همچنین گفت نیروی دریایی و هواپیماهای نظامی جمهوری اسلامی از بین رفته‌اند و ۱۵۰ شناور این کشور در کف دریا هستند.\nhttps://iranintl.com/202612237636",
-   "url": "https://t.me/IranintlTV/372688",
-   "time": "2026-12-23T00:34:06+00:00",
-   "keywords": [
-    "موشک",
-    "پهپاد"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "IMF approves $2bn loan for Senegal as Olympic workers await pay — More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-   "time": "2026-12-23T00:33:28+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMkxyWUNSZ0dyNXI4amtSX2tEM2xucEpVY1JWaDlQMDh5N0FTSmh0WnpITVJKOURpWVBhYm55enJvTlA1ODV4Z1EyUFJkU1kzYkxBY3pZb1JBczQtaEEzbEpsT3cwOXB0UE51ZVlpZFM1SGFNOGExUXRDcWhRV3RWeS04NzhGc2Z2cEIwbHRhRDgtdUdZUzduM1ZJVTFMWU5VWHBaRzg5SVlTSk9oZmozU1huZ2QxdDEza1N6N1FhZHhDSXJwdWhlMEhXTXVwN01qTUFoZTRtQ1U5ZEptQUVydWtuN1k4U2lpaU51ejRlMl9wUQ?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump, asked if he and PM discussed Iran attack plan: 'We're going to make a decision if they don't virtually surrender' - The Times of Israel — Trump, asked if he and PM discussed Iran attack plan: 'We're going to make a decision if they don't virtually surrender'  The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMkxyWUNSZ0dyNXI4amtSX2tEM2xucEpVY1JWaDlQMDh5N0FTSmh0WnpITVJKOURpWVBhYm55enJvTlA1ODV4Z1EyUFJkU1kzYkxBY3pZb1JBczQtaEEzbEpsT3cwOXB0UE51ZVlpZFM1SGFNOGExUXRDcWhRV3RWeS04NzhGc2Z2cEIwbHRhRDgtdUdZUzduM1ZJVTFMWU5VWHBaRzg5SVlTSk9oZmozU1huZ2QxdDEza1N6N1FhZHhDSXJwdWhlMEhXTXVwN01qTUFoZTRtQ1U5ZEptQUVydWtuN1k4U2lpaU51ejRlMl9wUQ?oc=5",
-   "time": "2026-12-23T00:27:46+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://www.bbc.com/persian/articles/cqgmmgn3nx00o?at_medium=RSS&at_campaign=rss",
-   "kind": "rss",
-   "src": "feeds.bbci.co.uk",
-   "text": "ترامپ توافق برای فروش ساختمان تاریخی صلیب سرخ به بنیاد کتابخانه خود را تأیید کرد — منتقدان می‌گویند قیمت ۲۵ میلیون دلاری کسری از ارزش دفتر مرکزی صلیب سرخ است، در حالی که دولت ترامپ می‌گوید از قانون پیروی کرده است.",
-   "url": "https://www.bbc.com/persian/articles/cqgmmgn3nx00o?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-23T00:27:15+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMisAFBVV95cUxNZC1xQVFGdkhEZnpubkt0RklTMGx6TE9RTUhCT2lFQ3Qtekx4V3ozcUZCN0ROdTdocmlPRkVmRk43djR0a2JIWkx1QkZRa0lJQ0RYNXF0NFJUUVFidmRqVVFvRWg3dlVnd1FWei1VVC03ZWNURU1pQ3gtMG1ESEdIM1AxTFZLXzI0UnB0cldtd0pNakZVeTlHSmNScm56SFczUG9YcXk4WnVxYVZwdG5NcA?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump Says He’ll Discuss Military Aid With Israel’s Eisenkot - Bloomberg.com — Trump Says He’ll Discuss Military Aid With Israel’s Eisenkot  Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZC1xQVFGdkhEZnpubkt0RklTMGx6TE9RTUhCT2lFQ3Qtekx4V3ozcUZCN0ROdTdocmlPRkVmRk43djR0a2JIWkx1QkZRa0lJQ0RYNXF0NFJUUVFidmRqVVFvRWg3dlVnd1FWei1VVC03ZWNURU1pQ3gtMG1ESEdIM1AxTFZLXzI0UnB0cldtd0pNakZVeTlHSmNScm56SFczUG9YcXk4WnVxYVZwdG5NcA?oc=5",
-   "time": "2026-12-23T00:27:00+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372686",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "🎧نسخه صوتی اخبار شبانگاهی | سه‌شنبه ۱ دی\n@iranintlTV",
-   "url": "https://t.me/IranintlTV/372686",
-   "time": "2026-12-23T00:25:21+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGFrVWZ1dDg2RzRKU25WNDRlYmdEQVF4WG1ScnhjOEJneXl2WmVua0lrelFJUVFvalMzUnlXTWhQOG85UHVtWXV4aThRU2UxcjVYZzlpSWVGQ1RQVUFicGJRdTJoRkJwczdJNGh3SExjcTUzcHpac09TS25lXzlQT0stMUwtS0U4a3UyVk5ITmJ4eWNiUEN4dlJKZnV2SDVaWHRmcFotOG4?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump says ‘no immediate plan’ to strike Iran after meeting new Israeli leader - The Independent — Trump says ‘no immediate plan’ to strike Iran after meeting new Israeli leader  The Independent",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGFrVWZ1dDg2RzRKU25WNDRlYmdEQVF4WG1ScnhjOEJneXl2WmVua0lrelFJUVFvalMzUnlXTWhQOG85UHVtWXV4aThRU2UxcjVYZzlpSWVGQ1RQVUFicGJRdTJoRkJwczdJNGh3SExjcTUzcHpac09TS25lXzlQT0stMUwtS0U4a3UyVk5ITmJ4eWNiUEN4dlJKZnV2SDVaWHRmcFotOG4?oc=5",
-   "time": "2026-12-23T00:24:00+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372685",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "🔻️علیرضا بیرانوند، دروازه‌بان تراکتور، در گفتگویی با صداوسیما جمهوری اسلامی گفت که دوران سربازی‌اش به پایان رسیده و به‌زودی به تراکتور بازمی‌گردد: «اگر می‌خواهند درباره رکورد سریع‌ترین سربازی صحبت کنند، باید تیتر بزنند یک سرباز، مرد سال فوتبال آسیا شد.»\n\n🔹️دروازه‌بان تراکتور گفت: «اکنون در تهران هستم، کارهایم را هماهنگ کرده‌ام و مراحل آموزشی را می‌گذرانم. به‌دلیل حضور در مراسم برترین‌های آسیا موهایم را کوتاه نکردم.»\n\n🔹️او گفت: «از اول آبان سرباز شدم و با توجه به کسری‌هایی که دارم، خدمتم به پایان رسیده است. پس از دریافت گواهی دوره آموزشی، همه‌چیز تمام می‌شود و به تراکتور برمی‌گردم.»\n\n@iranintlt",
-   "url": "https://t.me/IranintlTV/372685",
-   "time": "2026-12-23T00:20:55+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:farsna/481594",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 حملهٔ هوایی عربستان به بازار پوشاک در صنعا\n\n🔹خبرگزاری سبأ یمن از حملهٔ هوایی ارتش سعودی به بازار پوشاک «نور العاصمه» واقع در شهرستان بنی‌الحارث صنعا خبر داد.\n@Farsna",
-   "url": "https://t.me/farsna/481594",
-   "time": "2026-12-23T00:20:07+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire — Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
-   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "time": "2026-12-23T00:18:25+00:00",
-   "keywords": [
-    "strike",
-    "attack",
-    "missile"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372684",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "دونالد ترامپ اعلام کرد که با گادی آیزنکوت درباره توقف کمک‌های آمریکا به اسرائیل گفت‌وگو کرده است. \n\nاو توضیح داد: «پیش‌تر درباره این موضوع با نتانیاهو هم صحبت کرده بودم؛ هر دو موافق هستند که کمک‌ها را متوقف کنیم، اسرائیل به این کمک‌ها نیاز ندارد.»\nhttps://iranintl.com/202612238649",
-   "url": "https://t.me/IranintlTV/372684",
-   "time": "2026-12-23T00:10:12+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMirwFBVV95cUxNLXNoc1hPWnlvdUpfdS1vZXNHdHlvSGRMWU5qMGtjRm1zU3I3YzFvbUFXYXNJWTZNM1FjRmNsS2Q0Nk5udF83Y29MeHpGZzRudVAzbDRpMmJ2ajluRkEyYVRGVDIzeDFfdjhSN29YZTlvdkY2dmpWZTVQQ3lVX2d5Tk84T1QxTjBsWFBJZXRodktxTUtTZ3JDZEY3eUl0ZHlIVkpPb2R0cE53WE5Jc0NV0gHDAUFVX3lxTE5qMG92YnQ2WWpfQkJCOTUxcTUxVGhzWWhqVkJOWDB3V3NjS1lfaWFKU0lIM2xIWWRiU2RZYWN3SHo0c3dnd29vMXFDTlc0UU1iNTZsYXJhZ1NsSHl0OTY2WlVfOU94bENzdmdscnhFSHdIaXY1QWIzdnBuU01VazhLY2xTN2NEeFVka3NzYlk1MWtYSDUxcE5RZjVxcWFXUnlKNFVrSDJsWE9Za0E4LVFCZ2xTaS10ZGc3TUxkQXREN2owcw?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump and Israel’s Eisenkot discuss Iran, Gaza and Syria in their first face-to-face talks - KLTV.com — Trump and Israel’s Eisenkot discuss Iran, Gaza and Syria in their first face-to-face talks  KLTV.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLXNoc1hPWnlvdUpfdS1vZXNHdHlvSGRMWU5qMGtjRm1zU3I3YzFvbUFXYXNJWTZNM1FjRmNsS2Q0Nk5udF83Y29MeHpGZzRudVAzbDRpMmJ2ajluRkEyYVRGVDIzeDFfdjhSN29YZTlvdkY2dmpWZTVQQ3lVX2d5Tk84T1QxTjBsWFBJZXRodktxTUtTZ3JDZEY3eUl0ZHlIVkpPb2R0cE53WE5Jc0NV0gHDAUFVX3lxTE5qMG92YnQ2WWpfQkJCOTUxcTUxVGhzWWhqVkJOWDB3V3NjS1lfaWFKU0lIM2xIWWRiU2RZYWN3SHo0c3dnd29vMXFDTlc0UU1iNTZsYXJhZ1NsSHl0OTY2WlVfOU94bENzdmdscnhFSHdIaXY1QWIzdnBuU01VazhLY2xTN2NEeFVka3NzYlk1MWtYSDUxcE5RZjVxcWFXUnlKNFVrSDJsWE9Za0E4LVFCZ2xTaS10ZGc3TUxkQXREN2owcw?oc=5",
-   "time": "2026-12-23T00:10:00+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372683",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "دیدار دونالد ترامپ و گادی آیزنکوت، نخست‌وزیر اسرائیل، هم‌اکنون در جریان است. برنامه هسته‌ای و موشکی جمهوری اسلامی و گزینه‌های احتمالی مقابله با تهران، محور اصلی این دیدار است. تحولات غزه، لبنان و سوریه نیز بررسی می‌شود.\n\nجزییات بیشتر با امیر گیتی، عضو تحریریه ایران‌اینترنشنال\n@iranintltv",
-   "url": "https://t.me/IranintlTV/372683",
-   "time": "2026-12-23T00:08:29+00:00",
-   "keywords": [
-    "موشک"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:farsna/481593",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 ترامپ: رئیس‌جمهور جدید سوریه یکی از بزرگ‌ترین موفقیت‌های خاورمیانه است. من نقش زیادی در به قدرت رسیدن الشرع داشتم  🔹اردوغان نیز در این زمینه نقش داشت. سوریه درحال‌حاضر وضعیت بسیار خوبی دارد. ما به او افتخار می‌کنیم. @Farsna",
-   "url": "https://t.me/farsna/481593",
-   "time": "2026-12-23T00:07:10+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111535",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump on Türkiye:\n\nErdogan is a very powerful man in the Middle East with a massive military. \n\nPeople don't realize how big.",
-   "url": "https://t.me/ClashReport/111535",
-   "time": "2026-12-23T00:02:30+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:farsna/481592",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 ترامپ: فکر نمی‌کنم نتانیاهو بدون ما به ایران حمله می‌کرد، با وجود اینکه گفته بود شاید چنین کاری انجام دهد.   @Farsna",
-   "url": "https://t.me/farsna/481592",
-   "time": "2026-12-23T00:00:45+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response — Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-   "time": "2026-12-23T00:00:00+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111534",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump ruled out immediate military action against Cuba but warned that could change if Havana is found to be producing weapons.\n\n“It’s a failing nation, but we have to find out whether or not they have weapons,” Trump told POLITICO.\n\n“If they have weapons of any kind, we’d probably do something.”\n\nTrump said diplomatic efforts continue and suggested some Cuban leaders could relocate to another country, possibly Türkiye.",
-   "url": "https://t.me/ClashReport/111534",
-   "time": "2026-12-22T23:56:57+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298274",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "🔻فرماندهی مرکزی ارتش آمریکا (سنتکام) سه‌شنبه شب اعلام کرد نیروهای این کشور روز ۲۲ دسامبر یک کشتی باری تجاری را در دریای عمان از کار انداختند. به گفته سنتکام، خدمه کشتی با وجود دریافت هشدارهای مکرر، از اجرای دستورها خودداری کرده و تلاش داشتند محاصره دریایی ایران را نقض کنند.\n\nبر اساس این بیانیه، یک هواپیمای نظامی آمریکا با استفاده از مهمات دقیق به بخش عقب کشتی «کن جی» با پرچم پاناما حمله کرد و سامانه پیشران آن را به‌طور کامل از کار انداخت. سنتکام می‌گوید در این حمله به خدمه کشتی آسیبی نرسیده است.\n\nبه گفته ارتش آمریکا، این کشتی پیش‌تر نیز هنگام تلاش برای نقض محاصره شناسایی شده و نیروهای سنتکام آ",
-   "url": "https://t.me/bbcpersian/298274",
-   "time": "2026-12-22T23:55:16+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111533",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump on Syria:\n\nAl-Sharaa really has been one of the great success stories of the Middle East. And we're very proud of him in a lot of ways.\n\nI was very responsible for him getting that job. And so was President Erdogan of Türkiye.\n\nI'd say the two of us, as you know, we took away sanctions, we dropped the sanctions, and that gave them a chance to breathe. \n\nSyria's doing very well right now.",
-   "url": "https://t.me/ClashReport/111533",
-   "time": "2026-12-22T23:55:14+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:farsna/481591",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 ترامپ: بی‌بی احترام زیادی برای گادی آیزنکوت قائل است.  @Farsna",
-   "url": "https://t.me/farsna/481591",
-   "time": "2026-12-22T23:53:21+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111532",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump on Eisenkot:\n\nThis isn't somebody that came in on the basis, \"Oh, we're going to leave immediately.\"\n\nThis is a fighter. He's a warrior and a general, a very respected general, as you know.",
-   "url": "https://t.me/ClashReport/111532",
-   "time": "2026-12-22T23:52:52+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiygFBVV95cUxQRnF6VWlVWEVPbVRkZzhVVWotQVRabHVncklRRXJJZmVBYkkxRHlwTWdkbnc4V09iRFhYQkFrcEt2UzhUODczZ09saExqd0xkbWFPVjRuTllkUzBJYVMyQzA0TzZlVklXTHU3Zlo1WDBFekZxbVNfb0lCbVRQWkUzdVZDNE9RSElNWWRaU09mcEluS2t3NmxvRnNtRnBVME02am94MUxacjRoeHRReGc5bUJSd3VhczRZeUJzME9YbFc4Z2hkTzk2TVBR?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump: No immediate plan to attack Iran; unexpected topics came up in Eisenkot meeting - The Times of Israel — Trump: No immediate plan to attack Iran; unexpected topics came up in Eisenkot meeting  The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRnF6VWlVWEVPbVRkZzhVVWotQVRabHVncklRRXJJZmVBYkkxRHlwTWdkbnc4V09iRFhYQkFrcEt2UzhUODczZ09saExqd0xkbWFPVjRuTllkUzBJYVMyQzA0TzZlVklXTHU3Zlo1WDBFekZxbVNfb0lCbVRQWkUzdVZDNE9RSElNWWRaU09mcEluS2t3NmxvRnNtRnBVME02am94MUxacjRoeHRReGc5bUJSd3VhczRZeUJzME9YbFc4Z2hkTzk2TVBR?oc=5",
-   "time": "2026-12-22T23:51:43+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111531",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump on Israel:\n\nNetanyahu and Eisenkot are both respected men.\n\nI imagine the protests in Israel will settle down.",
-   "url": "https://t.me/ClashReport/111531",
-   "time": "2026-12-22T23:51:34+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111530",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump on Iran:\n\nIran better behave themselves.",
-   "url": "https://t.me/ClashReport/111530",
-   "time": "2026-12-22T23:49:46+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:warmonitors/47117",
-   "kind": "tg",
-   "src": "warmonitors",
-   "text": "⚡US Central Command: We targeted the ship with a warplane, disabling its propulsion system without harming its crew.\n\n💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18",
-   "url": "https://t.me/warmonitors/47117",
-   "time": "2026-12-22T23:49:27+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:warmonitors/47118",
-   "kind": "tg",
-   "src": "warmonitors",
-   "text": "⚡️ Trump holds hands with Israel's new Prime Minister Eisenkot at Mar-a-Lago: \"Looks like a nice man to me.\"\n\n💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18",
-   "url": "https://t.me/warmonitors/47118",
-   "time": "2026-12-22T23:49:27+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:warmonitors/47119",
-   "kind": "tg",
-   "src": "warmonitors",
-   "text": "⚡British agency: Tanker hit by unidentified projectile near Basra oil terminal in Iraq\n\n💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18",
-   "url": "https://t.me/warmonitors/47119",
-   "time": "2026-12-22T23:49:27+00:00",
-   "keywords": [
-    "tanker"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111529",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump on Türkiye:\n\nTürkiye is a very powerful country.\n\nPeople don't realize that it was really Türkiye that overthrew Syria after a thousand years with different names.\n\nAnd it was Erdogan, and he doesn't talk about it.",
-   "url": "https://t.me/ClashReport/111529",
-   "time": "2026-12-22T23:48:39+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:farsna/481590",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 ترامپ در دیدار با آیزنکوت: هیچ اقدام فوری علیه ایران نداریم   🔹آن‌ها پولی ندارند. تنها یک هفتهٔ دیگر نفت برایشان باقی مانده است؛ پس از آن، دیگر نفتی نخواهند داشت. @Farsna",
-   "url": "https://t.me/farsna/481590",
-   "time": "2026-12-22T23:48:34+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111528",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump on Türkiye and Israel:\n\nIsrael and Türkiye is an interesting situation. Israel is not that close to Türkiye, but I am.\n\nAnd I have great respect for President Erdogan. He's a friend of mine.\n\nI believe Türkiye will be great as far as Israel is concerned.",
-   "url": "https://t.me/ClashReport/111528",
-   "time": "2026-12-22T23:47:24+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111527",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump on Iran:\n\nI don't think Netanyahu would have attacked Iran without us.\n\nI know he said that he might have attacked. I don't think he would have attacked without us.",
-   "url": "https://t.me/ClashReport/111527",
-   "time": "2026-12-22T23:46:06+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111526",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump on Israel:\n\nWe pay Israel for many years, a lot of money. I discussed it with Netanyahu, and we discussed it with Eisenkot. \n\nAnd they don't expect to get that money anymore. \n\nAnd they don't need it anymore.",
-   "url": "https://t.me/ClashReport/111526",
-   "time": "2026-12-22T23:44:47+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:farsna/481589",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 ترامپ: معتقدم که ما با آیزنکوت به نتایج بسیار خوبی دست خواهیم یافت.  @Farsna",
-   "url": "https://t.me/farsna/481589",
-   "time": "2026-12-22T23:43:57+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMigAJBVV95cUxNNVZtUjJjY0lkRktWNmRqakRCUEhiMUpudG92a3FoUmhSM1lMUXRyTlItWDREMWNIejR3ZjIybmxMc0d6dFB3amhQSEdjUnRPZ2F6UGw3TUFyUTljOTJNUEs1a3Q3cmdRendpUXFWODhXbG1GUTJZSUxBZXl4a0tOSWNYcU96VlJqelJxOG9sTGZCQi1aN21kMzUyXzFKaTh6MDRjdi10eC1NZmdQbFZpd3RrV1l1VnRaUk9DekNIS0VPbEZxRWdHZ2xDelk0S0VTTkE0TUpMNVgyQlNrQXhRdElWdW4wbWNiSjcxajJDNTdFbGtTV3JfYkgtUEN2eHdN?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump says 'no immediate plans' for Iran attack, no military aid to Israel - Haaretz — Trump says 'no immediate plans' for Iran attack, no military aid to Israel  Haaretz",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNVZtUjJjY0lkRktWNmRqakRCUEhiMUpudG92a3FoUmhSM1lMUXRyTlItWDREMWNIejR3ZjIybmxMc0d6dFB3amhQSEdjUnRPZ2F6UGw3TUFyUTljOTJNUEs1a3Q3cmdRendpUXFWODhXbG1GUTJZSUxBZXl4a0tOSWNYcU96VlJqelJxOG9sTGZCQi1aN21kMzUyXzFKaTh6MDRjdi10eC1NZmdQbFZpd3RrV1l1VnRaUk9DekNIS0VPbEZxRWdHZ2xDelk0S0VTTkE0TUpMNVgyQlNrQXhRdElWdW4wbWNiSjcxajJDNTdFbGtTV3JfYkgtUEN2eHdN?oc=5",
-   "time": "2026-12-22T23:43:00+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111525",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump on Gaza:\n\nI would support the Israelis taking care of Hamas if Hamas doesn't disarm.",
-   "url": "https://t.me/ClashReport/111525",
-   "time": "2026-12-22T23:42:44+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111524",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Q: Do you expect Israel to withdraw from Syria?\n\nTrump: We think that Israel's going to get along well with Syria. I'm quite sure of it.\n\nThe territory that Syria is, I believe that Israel will be granting that back.",
-   "url": "https://t.me/ClashReport/111524",
-   "time": "2026-12-22T23:41:33+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DbmdNWm5SeGJBbzVDUUVpbHVmQjNQZ3ROMXJHYnRJa3RicDRDVDk4Y2ZhSUdUNDRCbFRreC1xLU1qUUVaaUVnTnJwbko4QlJ0YjBCSF9KUXQ?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Israel's Eisenkot meets Trump for first talks with Iran high on agenda - TRT World — Israel's Eisenkot meets Trump for first talks with Iran high on agenda  TRT World",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DbmdNWm5SeGJBbzVDUUVpbHVmQjNQZ3ROMXJHYnRJa3RicDRDVDk4Y2ZhSUdUNDRCbFRreC1xLU1qUUVaaUVnTnJwbko4QlJ0YjBCSF9KUXQ?oc=5",
-   "time": "2026-12-22T23:40:42+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111523",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump:\n\nI think that Saudi Arabia is very close to the Abraham Accords.\n\nMany other countries are also close.",
-   "url": "https://t.me/ClashReport/111523",
-   "time": "2026-12-22T23:40:05+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111522",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Gadi Eisenkot to Trump:\n\nI look forward to working together for the good of both countries, of the region, and for our children and grandchildren, and to create a better place for all of us.",
-   "url": "https://t.me/ClashReport/111522",
-   "time": "2026-12-22T23:39:07+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111521",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump:\n\nNetanyahu has great respect for Gadi Eisenkot.",
-   "url": "https://t.me/ClashReport/111521",
-   "time": "2026-12-22T23:37:51+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:farsna/481588",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 بخش‌هایی از کی‌یف، پایتخت اوکراین، پس از حمله به یکی از تأسیسات انرژی و قطع برق، در تاریکی فرو رفتند.\n\n@Farsna",
-   "url": "https://t.me/farsna/481588",
-   "time": "2026-12-22T23:24:13+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:presstv/220038",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "Heavy gunfire reported in Iraq’s southern Maysan province; the cause remains unknown.\n\nVideo: @naya_foriraq\n\n@PressTV",
-   "url": "https://t.me/presstv/220038",
-   "time": "2026-12-22T23:24:01+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiygFBVV95cUxNMWRPNDhBX3B1YTVSMll3R2V5aXVsODZ1WWJZdkFTUUlsay1iaElxYUQ1QU9uTUtHT21mT1dGUkVtQmpyTzliMUlrdVhLR0ItV2k5ZFl5ZTlpNlVxWjcxenpKUEJuVUlKOXNWMmg3VVlfQXR4ZER0cHAweTQ4S0FYaGtYMHZJeGNQTWhLMVZpR3VBaUhhZi1VTVNrVW1TN1lZSEVZQnRuaUhCTUltLUNDaW5QUFAydUMtMFJNUmYzVUtJaHFiT3Vhd2RB?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Iran’s Revolutionary Guard vows ‘decisive’ response to US over deadly attack in Iraq - Anadolu Ajansı — Iran’s Revolutionary Guard vows ‘decisive’ response to US over deadly attack in Iraq  Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMWRPNDhBX3B1YTVSMll3R2V5aXVsODZ1WWJZdkFTUUlsay1iaElxYUQ1QU9uTUtHT21mT1dGUkVtQmpyTzliMUlrdVhLR0ItV2k5ZFl5ZTlpNlVxWjcxenpKUEJuVUlKOXNWMmg3VVlfQXR4ZER0cHAweTQ4S0FYaGtYMHZJeGNQTWhLMVZpR3VBaUhhZi1VTVNrVW1TN1lZSEVZQnRuaUhCTUltLUNDaW5QUFAydUMtMFJNUmYzVUtJaHFiT3Vhd2RB?oc=5",
-   "time": "2026-12-22T23:22:41+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXlJR0VHRTRhYWZHWjFVbm5HSEdmY2x1dFZfdDFDdUFvSXJDdVJYNWt5YnhicFpONkxQYmI3WVBZMVFYaTduLWRCdkMxOUd5ems5WG9QZGpXcXRsczNxWlgxNUNNc1dnRXhoVm9Nc3hqd2VCWHBCT3RScmZrb2tSYVVfN2hOQTMzQmQ4V2JuUkVBTkdNdWs1M2tXRHZpQ3lVV3A1S21VaV9kWF9vclV2Z2NteWM3cW9pWTlEOW1TMU5qMjlB?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "New Iran attacks, Hormuz clashes intensify as UN announces progress - Euronews — New Iran attacks, Hormuz clashes intensify as UN announces progress  Euronews",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXlJR0VHRTRhYWZHWjFVbm5HSEdmY2x1dFZfdDFDdUFvSXJDdVJYNWt5YnhicFpONkxQYmI3WVBZMVFYaTduLWRCdkMxOUd5ems5WG9QZGpXcXRsczNxWlgxNUNNc1dnRXhoVm9Nc3hqd2VCWHBCT3RScmZrb2tSYVVfN2hOQTMzQmQ4V2JuUkVBTkdNdWs1M2tXRHZpQ3lVV3A1S21VaV9kWF9vclV2Z2NteWM3cW9pWTlEOW1TMU5qMjlB?oc=5",
-   "time": "2026-12-22T23:21:40+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372676",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "روزنامه نیویورک‌تایمز به نقل از مقام‌های دفاعی آمریکا گزارش داد نهادهای اطلاعاتی این کشور در پهپادهای ساخت ایران که برای حمله به نیروهای آمریکایی در خاورمیانه استفاده شده‌اند، تراشه‌های شرکت آمریکایی انویدیا پیدا کرده‌اند.\n\nبه گفته این مقام‌ها، جمهوری اسلامی با وجود ممنوعیت فروش تراشه‌های آمریکایی به ایران از سال ۱۹۹۵، از طریق شبکه‌ای از واسطه‌ها در جنوب شرق آسیا و چین به تراشه‌های «جتسون اورین» و «جتسون تور» دست یافته است.\n\nیکی از مقام‌های دفاعی آمریکا گفت این پهپادها طی ۶ ماه گذشته در حملات به نیروهای آمریکایی به کار گرفته شدند. شماری از آن‌ها منفجر نشدند و بررسی بقایای آن‌ها در ماه اوت به ک",
-   "url": "https://t.me/IranintlTV/372676",
-   "time": "2026-12-22T23:19:14+00:00",
-   "keywords": [
-    "حمله",
-    "پهپاد"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298273",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "🔻فرانسه می‌گوید در یک حمله سایبری، اطلاعات شخصی ۳۵ هزار خبرنگار به سرقت رفت\n\n🔻نهادی که در فرانسه کارت‌های خبرنگاری را صادر می‌کند، می‌گوید که اطلاعات شخصی ۳۵ هزار روزنامه‌نگار ثبت‌شده در این کشور طی یک حمله سایبری به سرقت رفته است.\n\nکمیسیون کارت شناسایی روزنامه‌نگاران حرفه‌ای (CCIJP) با ارسال ایمیلی برای روزنامه‌نگاران عضو این نهاد، نوشت که اطلاعات هک شده شامل نام‌، عکس‌، تاریخ و محل تولد، ملیت، آدرس محل سکونت، آدرس ایمیل و شماره تلفن افراد بوده است. این نهاد با بیان اینکه روز دوشنبه از وقوع این هک مطلع شده، افزود که اطلاعات کارت‌های بانکی خبرنگاران به سرقت نرفته است.\n\nاین کمیسیون به روزنامه‌ن",
-   "url": "https://t.me/bbcpersian/298273",
-   "time": "2026-12-22T23:18:41+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:presstv/220036",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "Hamas rejects French foreign minister’s claim Gaza siege has ended  The Palestinian resistance movement Hamas has rejected a claim by French Foreign Minister Jean-Noël Barrot that his brief visit to Gaza signifies a change to the crippling siege imposed by…",
-   "url": "https://t.me/presstv/220036",
-   "time": "2026-12-22T23:10:01+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372675",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "انفجاری در صفادشت ملارد در ۲۹ آذر و حمله‌ای پهپادی در ذی‌قار عراق در روز بعد، دو رویداد مرگبار در کمتر از دو روز رقم زدند و این پرسش را پیش کشیدند که آیا مرحله تازه‌ای از جنگ پنهان آغاز شده است.\n\n\n\nدر انفجار صفادشت، رضا شهرابی فراهانی، مدیرعامل یک شرکت صنایع شیمیایی، و راننده‌اش کشته شدند. بررسی‌های ایران‌اینترنشنال نشان می‌دهد شرکت او خود را تولیدکننده تیونیل کلرید معرفی می‌کرد؛ ماده‌ای که در ساخت سلاح شیمیایی هم کاربرد دارد. آکسیوس نیز به نقل از سه منبع آگاه نوشت شهرابی هدایت پروژه تسلیحات شیمیایی جمهوری اسلامی را بر عهده داشت. اسرائیل درباره این حمله اظهارنظر نکرده و کسی مسئولیت آن را نپذیر",
-   "url": "https://t.me/IranintlTV/372675",
-   "time": "2026-12-22T23:09:11+00:00",
-   "keywords": [
-    "حمله",
-    "پهپاد",
-    "انفجار"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:farsna/481587",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥خداحافظی با بوق و ترافیک، روبوتاکسی‌ها وارد شدند!\n\n@Farsna - Link",
-   "url": "https://t.me/farsna/481587",
-   "time": "2026-12-22T23:09:01+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUI0QTRLV1Q3ODlDWmFNaDAtdzRtRzBXNGpUOG1ybEdJTTl6ZnZaZGJQd29iSVdad0VUWTFoaUFnT1ZVMHlBcnpEeUpNT0ZjYUs2ajNrcXRoY1hxeHRMQTlFYmp4R2xaVXYtWWZZaVpndW9iRXpvZU1iVkFCZXFhOThjM1ZYZG1J?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Iran looms over Eisenkot-Trump meeting - Semafor — Iran looms over Eisenkot-Trump meeting  Semafor",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUI0QTRLV1Q3ODlDWmFNaDAtdzRtRzBXNGpUOG1ybEdJTTl6ZnZaZGJQd29iSVdad0VUWTFoaUFnT1ZVMHlBcnpEeUpNT0ZjYUs2ajNrcXRoY1hxeHRMQTlFYmp4R2xaVXYtWWZZaVpndW9iRXpvZU1iVkFCZXFhOThjM1ZYZG1J?oc=5",
-   "time": "2026-12-22T23:08:00+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:presstv/220035",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "In Pictures: Strait of Hormuz dawn breaks amid oil tanker blasts  Images capture the atmosphere along the coasts of Bandar Abbas and the Strait of Hormuz at dawn on Tuesday, December 22, 2026, following a night of blasts that hit tankers which violated Iran’s…",
-   "url": "https://t.me/presstv/220035",
-   "time": "2026-12-22T23:05:03+00:00",
-   "keywords": [
-    "tanker"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMioAFBVV95cUxNUUtQTkctOVdsWXdxTzlJTkNQNE90U3ZTcEVsOVNpQ2l4bnc3Y001ZEZ0Zl9lN2NkMTQ1NjRxcTJVd0ZfUkRHZ0MtNlg0QlM4azY1cWVKM1V0TTJaTUdwTUhPTE44X2xOdHd5ZFhPSkkyVE9lbXFWN1RtV2tJdFUtY014MmZvZHZva0pPT0RVam4xMDFXUzIteFBIYXZKYTNp?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "New Israel PM warns Iran after Trump says no war plans - Arab News — New Israel PM warns Iran after Trump says no war plans  Arab News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUUtQTkctOVdsWXdxTzlJTkNQNE90U3ZTcEVsOVNpQ2l4bnc3Y001ZEZ0Zl9lN2NkMTQ1NjRxcTJVd0ZfUkRHZ0MtNlg0QlM4azY1cWVKM1V0TTJaTUdwTUhPTE44X2xOdHd5ZFhPSkkyVE9lbXFWN1RtV2tJdFUtY014MmZvZHZva0pPT0RVam4xMDFXUzIteFBIYXZKYTNp?oc=5",
-   "time": "2026-12-22T23:03:14+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T17:48:08.777099+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372674",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "انفجاری در صفادشت ملارد در ۲۹ آذر و حمله‌ای پهپادی در ذی‌قار عراق در روز بعد، دو رویداد مرگبار در کمتر از دو روز رقم زدند و این پرسش را پیش کشیدند که آیا مرحله تازه‌ای از جنگ پنهان آغاز شده است.\n\n\n\nدر انفجار صفادشت، رضا شهرابی فراهانی، مدیرعامل یک شرکت صنایع شیمیایی، و راننده‌اش کشته شدند. بررسی‌های ایران‌اینترنشنال نشان می‌دهد شرکت او خود را تولیدکننده تیونیل کلرید معرفی می‌کرد؛ ماده‌ای که در ساخت سلاح شیمیایی هم کاربرد دارد. آکسیوس نیز به نقل از سه منبع آگاه نوشت شهرابی هدایت پروژه تسلیحات شیمیایی جمهوری اسلامی را بر عهده داشت. اسرائیل درباره این حمله اظهارنظر نکرده و کسی مسئولیت آن را نپذیر",
-   "url": "https://t.me/IranintlTV/372674",
-   "time": "2026-12-22T23:00:24+00:00",
-   "keywords": [
-    "حمله",
-    "پهپاد",
-    "انفجار"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:farsna/481586",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "حملهٔ توپخانه‌ای پاکستان به جنوب شرق افغانستان\n\n🔹المیادین به نقل از منابع محلی گزارش داد که ارتش پاکستان ولایت پکتیکا در جنوب شرق افغانستان را هدف حملهٔ توپخانه‌ای قرار داده است.\n\n🔹براساس این گزارش، این حمله با خسارات جانی همراه بوده است.\n@Farsna",
-   "url": "https://t.me/farsna/481586",
-   "time": "2026-12-22T22:57:53+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMijwJBVV95cUxOTFFjRkhoTFo4OGRvWm5HT01hYjNqcWROblhTSXo3ajVOcks4MjNDZkRIUEJ1bHVxbEFSYk5ZeUIzb1k1SWpQUDNZZDJoTE4tMzlCaGV2ZmVhSENKTGs2NUV4eDZabGF6d01SRmNNbk1OS0pqVjBWYkF6MFlzQ0Z4YnowNGtzeXlHYTY4aWh6YW84RzVteUNoZXU2cGZvSXFLekk5ZFRhaDR0aTZ2VGZkdEZaOVdxTi14QkdOdUc5ZHBYQXdzeHd6Yi1WajVsRUNlTmtWUTVlY3R0c3lucTl4TVNRcGJQMlJvSkc1WTYyMXJVRVJNc2FuRS03Wlh2VDNDVFg0cUlLbWtvOFJPUnhF?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - Ottumwa Courier — Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks  Ottumwa Courier",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTFFjRkhoTFo4OGRvWm5HT01hYjNqcWROblhTSXo3ajVOcks4MjNDZkRIUEJ1bHVxbEFSYk5ZeUIzb1k1SWpQUDNZZDJoTE4tMzlCaGV2ZmVhSENKTGs2NUV4eDZabGF6d01SRmNNbk1OS0pqVjBWYkF6MFlzQ0Z4YnowNGtzeXlHYTY4aWh6YW84RzVteUNoZXU2cGZvSXFLekk5ZFRhaDR0aTZ2VGZkdEZaOVdxTi14QkdOdUc5ZHBYQXdzeHd6Yi1WajVsRUNlTmtWUTVlY3R0c3lucTl4TVNRcGJQMlJvSkc1WTYyMXJVRVJNc2FuRS03Wlh2VDNDVFg0cUlLbWtvOFJPUnhF?oc=5",
-   "time": "2026-12-22T22:56:17+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372673",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "میعاد ملکی، مقام پیشین وزارت خزانه‌داری آمریکا، گفت پیام‌های اسکات بسنت، وزیر خزانه‌داری آمریکا، مردم ایران را هدف قرار نداده، بلکه مسئولیت فشارهای اقتصادی بر مردم متوجه جمهوری اسلامی و ناکارآمدی این حکومت است.\n@iranintltv",
-   "url": "https://t.me/IranintlTV/372673",
-   "time": "2026-12-22T22:55:55+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372672",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "میعاد ملکی، مقام پیشین وزارت خزانه‌داری آمریکا، گفت پیام‌های اسکات بسنت، وزیر خزانه‌داری آمریکا، مردم ایران را هدف قرار نداده، بلکه مسئولیت فشارهای اقتصادی بر مردم متوجه جمهوری اسلامی و ناکارآمدی این حکومت است.\n@iranintltv",
-   "url": "https://t.me/IranintlTV/372672",
-   "time": "2026-12-22T22:55:53+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump — Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-   "time": "2026-12-22T22:55:17+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMipgFBVV95cUxOVjUyeGZrQllVV0MwRUZpQWlmVDNCTDJza0JEUnhBWEhpQ1dzZHBJekFvNGIya1NhcUFiNjNUZ1hGU2NMVkFEbHlrcXlONFJ0enliTUtnUnppSmM5NllfN0FzbjdLbExmRG9EMHNPbUJvRGUyWXVacWt0RV92YnhHM2oyUmg2WGEyZTNUV0VQREd5dGFXN2pKUGFFRUhYZkVUVmxNSkxR?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Iran promises retaliation after deadly strike in Iraq - NBC News — Iran promises retaliation after deadly strike in Iraq  NBC News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVjUyeGZrQllVV0MwRUZpQWlmVDNCTDJza0JEUnhBWEhpQ1dzZHBJekFvNGIya1NhcUFiNjNUZ1hGU2NMVkFEbHlrcXlONFJ0enliTUtnUnppSmM5NllfN0FzbjdLbExmRG9EMHNPbUJvRGUyWXVacWt0RV92YnhHM2oyUmg2WGEyZTNUV0VQREd5dGFXN2pKUGFFRUhYZkVUVmxNSkxR?oc=5",
-   "time": "2026-12-22T22:51:07+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372671",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "سازمان عملیات تجارت دریایی بریتانیا اعلام کرد سه‌شنبه اول دی گزارشی با تاخیر از برخورد یک پرتابه ناشناس به سمت راست بدنه یک نفتکش در نزدیکی پایانه نفتی بصره عراق دریافت کرده است.\n\nبه گفته این سازمان، تاکنون گزارشی از تلفات جانی یا آسیب‌های زیست‌محیطی در پی این حادثه دریافت نشده است.\nhttps://iranintl.com/202612227984",
-   "url": "https://t.me/IranintlTV/372671",
-   "time": "2026-12-22T22:48:38+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:presstv/220034",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "▶️ Hamas warned that the Israeli regime’s new cabinet sharply escalated attacks against Palestinians in the occupied West Bank and Gaza.  @PressTV",
-   "url": "https://t.me/presstv/220034",
-   "time": "2026-12-22T22:45:03+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYnYzSDNkTXBHYmV6b3NEeWIydEZsR1cxU0NFNl9zdU9PdVBoYldCclRXRW1SX1d6eEFmNl9udUlSMjlRTk9OUHNnSzVlbVFNeVNiQXhCbWRZZ3ZzbVVlX3QyYVRpZGM2clZOdmtwWjh6cFJubVVhSFZCb1pZeFFaTUVIQjZac2lBdWZMOTdCeUh4VlVic0tLZXplTWo1M3N6MzlmbDZHeGJ0YlA5MTRoYzhadk85dmpvOVJNUy03MVQ3NjI4QXpweUNmOHhBWHpMLV82T3B2WGZRSUtBcTJ0MjNNdGN0MnFIcl9XbnlhV2c4cmltNGRGWkgtYnBTZw?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - The Herald Journal — Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks  The Herald Journal",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYnYzSDNkTXBHYmV6b3NEeWIydEZsR1cxU0NFNl9zdU9PdVBoYldCclRXRW1SX1d6eEFmNl9udUlSMjlRTk9OUHNnSzVlbVFNeVNiQXhCbWRZZ3ZzbVVlX3QyYVRpZGM2clZOdmtwWjh6cFJubVVhSFZCb1pZeFFaTUVIQjZac2lBdWZMOTdCeUh4VlVic0tLZXplTWo1M3N6MzlmbDZHeGJ0YlA5MTRoYzhadk85dmpvOVJNUy03MVQ3NjI4QXpweUNmOHhBWHpMLV82T3B2WGZRSUtBcTJ0MjNNdGN0MnFIcl9XbnlhV2c4cmltNGRGWkgtYnBTZw?oc=5",
-   "time": "2026-12-22T22:41:55+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMihAJBVV95cUxQU29QUkowdjRtaGl4UF9mWjlzQVZ5XzlwSFZ2aEVRT0ZYdk5CRFg5R2swaWEtZjk0MXV1Y1piajFLaVJFR2t6OWdjSjhmU1FscUIxOC1zM3BDTXZlQzF2V1JWbkoyeU84X3F6NnVTdmt2QkktM0pENkxxWlZ2UEdiMDdBT2dNRG1nejJrdzR2WDhMWjZ2WkpyM21qUXlpVk8wVWFUSzhDcG9Ja04tNy1lU1kwczdlRTROa3VlRHI4RzQtZHNBdEF6SEgwVXl1NkV4RGw3UVlYSTVxTTVrazJJdl9mdnZsbEx4OGluLWFYWU1STFlMQ2VVYzJ5SFgtQjBvTG0yYw?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - Charleston Gazette-Mail — Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks  Charleston Gazette-Mail",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQU29QUkowdjRtaGl4UF9mWjlzQVZ5XzlwSFZ2aEVRT0ZYdk5CRFg5R2swaWEtZjk0MXV1Y1piajFLaVJFR2t6OWdjSjhmU1FscUIxOC1zM3BDTXZlQzF2V1JWbkoyeU84X3F6NnVTdmt2QkktM0pENkxxWlZ2UEdiMDdBT2dNRG1nejJrdzR2WDhMWjZ2WkpyM21qUXlpVk8wVWFUSzhDcG9Ja04tNy1lU1kwczdlRTROa3VlRHI4RzQtZHNBdEF6SEgwVXl1NkV4RGw3UVlYSTVxTTVrazJJdl9mdnZsbEx4OGluLWFYWU1STFlMQ2VVYzJ5SFgtQjBvTG0yYw?oc=5",
-   "time": "2026-12-22T22:41:00+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVdzaXVYRUx0bkVoSF8zSG41eHhKTTdSRWhXTDVTdDFDbmp3MmpIUFZmeVhlTk9vMHc3emxJV3VfdDgtNWo0RDFtWXA1TnJQOVhwdjMzM3pqUlQ2VUpid2FMelNEbkgzMF9ZUXp2OW9iZ1JhVHltQVB5bURXeDBibC1oOFpCUXdpb09HOEpFRzU4X2JjQk8xbUZoZlUzTWxBQnFwZmc5Ym5zWXRiTThB?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump hosts Gadi Eisenkot as Israel scales back Iran demands - The Times — Trump hosts Gadi Eisenkot as Israel scales back Iran demands  The Times",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVdzaXVYRUx0bkVoSF8zSG41eHhKTTdSRWhXTDVTdDFDbmp3MmpIUFZmeVhlTk9vMHc3emxJV3VfdDgtNWo0RDFtWXA1TnJQOVhwdjMzM3pqUlQ2VUpid2FMelNEbkgzMF9ZUXp2OW9iZ1JhVHltQVB5bURXeDBibC1oOFpCUXdpb09HOEpFRzU4X2JjQk8xbUZoZlUzTWxBQnFwZmc5Ym5zWXRiTThB?oc=5",
-   "time": "2026-12-22T22:40:00+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMi-AFBVV95cUxOLURLd2ZIekM4YzZpM19mOFRFM1djdmxtRlJWZHVJTDkzRHhsVjZnREhmWmJDR1dVWTJib2ZfbFJpSUJ1M1EyUkVyblpxSmFUdjhYYXNwanZ0cFhkQmlVcVFFc19BWlQ4ZzdaTy1NYzRyQ0VROFQ3bUQya3ZpRlVzb3hpcjkydnFUM0pyN0RpSk1WSXpsT3I0OEpaN3N4MGRLY2VjNEc3N0E1cV9wOTVLYzJBanFfTlo3MGUtV1FCNlgyZGJVLU9LX2NRMTlxM3Z3QlBPNWFlSjA2UDRSTGlDWVBlWWw5MnR1NWhsU2kzSFRlanFyMG81Mg?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Opinion | Netanyahu and Iran: A threat turned into a test of loyalty - Haaretz — Opinion | Netanyahu and Iran: A threat turned into a test of loyalty  Haaretz",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOLURLd2ZIekM4YzZpM19mOFRFM1djdmxtRlJWZHVJTDkzRHhsVjZnREhmWmJDR1dVWTJib2ZfbFJpSUJ1M1EyUkVyblpxSmFUdjhYYXNwanZ0cFhkQmlVcVFFc19BWlQ4ZzdaTy1NYzRyQ0VROFQ3bUQya3ZpRlVzb3hpcjkydnFUM0pyN0RpSk1WSXpsT3I0OEpaN3N4MGRLY2VjNEc3N0E1cV9wOTVLYzJBanFfTlo3MGUtV1FCNlgyZGJVLU9LX2NRMTlxM3Z3QlBPNWFlSjA2UDRSTGlDWVBlWWw5MnR1NWhsU2kzSFRlanFyMG81Mg?oc=5",
-   "time": "2026-12-22T22:38:00+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:farsna/481585",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "۳۵ کشتی در لنگرگاه‌های قاچاق نفت هدف قرار گرفتند\n\n🔹داده‌های جدید رهیابی دریایی نشان می‌دهد طی ۲۲ روز گذشته، ۳۵ کشتی در خلیج فارس، تنگهٔ هرمز و دریای عمان هدف قرار گرفته‌اند که بیشتر آن‌ها در فعالیت‌های انتقال نفت به شیوهٔ کشتی‌به‌کشتی (STS) نقش داشته‌اند.\n\n🔹براساس این داده‌ها، ۶ فروند در نزدیکی بندر بصره و فاو، ۱۶ فروند در محدودهٔ تنگه هرمز سواحل عمان، یک فروند در بندر دیبا، ۴ فروند در لنگرگاه خورفکان، ۶ فروند در فجیره، یک فروند در صحار و یک فروند نیز در میانهٔ خلیج فارس هدف قرار گرفته‌اند.\n\n🔹همچنین آمارها نشان می‌دهد ۱۳ تا ۱۶ دسامبر یعنی در چهار روز، ۱۴ کشتی هدف گرفته شده‌اند که بالاترین میزا",
-   "url": "https://t.me/farsna/481585",
-   "time": "2026-12-22T22:37:51+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2MyRUt3bWljZDZYWExJWGt2UVRkQWJfYVl2ZlZmV042ZjZEejNYUTMwcVZOTDNXVUJiNE9yOFUtZS1pb3NuRzIxVWNmeHlSTTFKbGtqTHhSU2F0cm5RQXAtR0JWa2pPRzlJYmRvMUhhWVJqTlhZNERfMm81UnFJZHlTZXhDUGdlTThwY2drLTRYOGVsRXFrbmVXSkFfVWpvZVE?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Israeli leader to pivot away from Iran regime change strategy in first meeting with Trump, official says - CBS News — Israeli leader to pivot away from Iran regime change strategy in first meeting with Trump, official says  CBS News",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2MyRUt3bWljZDZYWExJWGt2UVRkQWJfYVl2ZlZmV042ZjZEejNYUTMwcVZOTDNXVUJiNE9yOFUtZS1pb3NuRzIxVWNmeHlSTTFKbGtqTHhSU2F0cm5RQXAtR0JWa2pPRzlJYmRvMUhhWVJqTlhZNERfMm81UnFJZHlTZXhDUGdlTThwY2drLTRYOGVsRXFrbmVXSkFfVWpvZVE?oc=5",
-   "time": "2026-12-22T22:37:18+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372670",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "گادی آیزنکوت در نخستین دیدار حضوری با دونالد ترامپ در مارالاگو، درباره نحوه برخورد با جمهوری اسلامی و احتمال ازسرگیری حملات گفت‌وگو می‌کند. همزمان، نتانیاهو خواستار تصمیم‌گیری سریع برای اقدام نظامی علیه تهران شده است.\n\nگفت‌وگو با امیر حمیدی، متخصص امنیت ملی و منشه امیر، کارشناس امور خاورمیانه\n@iranintltv",
-   "url": "https://t.me/IranintlTV/372670",
-   "time": "2026-12-22T22:37:12+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "US approves $12bn ballistic warning system for Saudi Arabia: What we know — The State Department said the proposed sale would advance US foreign policy and national security goals.",
-   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-   "time": "2026-12-22T22:36:31+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHZxSnQxZlliRGJSUU5FUUl0U3VFdnY3d0JaUlV4R3lpNUNiVzV4dWRFZmphc0tyNW1kdEEtM2JkMk9yczRFdG1JTi16UDE4Zjl4VG56ZzROVVlyU2szd0pWLU03RVIwaVJab2hCVFBPNXhCQWh2NmFzVkNhNUxNTW9oeXdJYzhIX2dfaU5WZXVLT0RhT1dTOWZzaFZoTnpGU0VCdDRR0gGrAUFVX3lxTE5rME9yYnduNXZoOFdWclBaR3pUOGl6OWpPTE1kMW5UOFYtX2JPeDNPT2huMnVkSVJqOGNmX1FqNkVxbXlkQmg4ZFFHbUlDRF95a1pjWjlZSW10MDRXZXg5Smg5d0NCbkQ0QXQxLXREa1NMSHA2c0d0bXU1WWxxbVBKVnJpMmJGeFdITWptWUVMMmJoMjNsblJsS1BHaE5xZWt0b01lcm1TN3VHTQ?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump signals strong start ahead of Eisenkot meeting: ‘I think we’re going to do very well’ - Fox News — Trump signals strong start ahead of Eisenkot meeting: ‘I think we’re going to do very well’  Fox News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHZxSnQxZlliRGJSUU5FUUl0U3VFdnY3d0JaUlV4R3lpNUNiVzV4dWRFZmphc0tyNW1kdEEtM2JkMk9yczRFdG1JTi16UDE4Zjl4VG56ZzROVVlyU2szd0pWLU03RVIwaVJab2hCVFBPNXhCQWh2NmFzVkNhNUxNTW9oeXdJYzhIX2dfaU5WZXVLT0RhT1dTOWZzaFZoTnpGU0VCdDRR0gGrAUFVX3lxTE5rME9yYnduNXZoOFdWclBaR3pUOGl6OWpPTE1kMW5UOFYtX2JPeDNPT2huMnVkSVJqOGNmX1FqNkVxbXlkQmg4ZFFHbUlDRF95a1pjWjlZSW10MDRXZXg5Smg5d0NCbkQ0QXQxLXREa1NMSHA2c0d0bXU1WWxxbVBKVnJpMmJGeFdITWptWUVMMmJoMjNsblJsS1BHaE5xZWt0b01lcm1TN3VHTQ?oc=5",
-   "time": "2026-12-22T22:33:21+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T03:36:56.883037+00:00"
-  },
-  {
-   "id": "tg:Alibk3/43758",
-   "kind": "tg",
-   "src": "alibk3",
-   "text": "صور الأقمار الصناعية تُرصد الآن ناقلة نفط عملاقة (VLCC) وهي تعود أدراجها في مضيق هرمز.",
-   "url": "https://t.me/Alibk3/43758",
-   "time": "2026-12-22T22:32:22+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTzFOZkJFNVNfcnMtcXRoaHhRU21oZUgzTEgtOTB0OENhM3BoeG4tRHRTbWljQ1Y1MFBwQ3V2ZTFPREhHZUdMdWFiaXNlZU5JWVVNb3lBTjJweURjSVhIZFgxcW1NVFhVNl8yQUIwNTZLdmpZTGJ3d2dhbE51cGtrblFQdzk5b2tsREI2RGxQMkNYdHYxREVBZU1zQS1rWEZjQWVqa2VrZzVlWVpVOVhTZ2xxa3JvSXdDOHlmYmpZOEp5X091VFlneDRkOUNfS1BOTDBB?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - Los Angeles Times — Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks  Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTzFOZkJFNVNfcnMtcXRoaHhRU21oZUgzTEgtOTB0OENhM3BoeG4tRHRTbWljQ1Y1MFBwQ3V2ZTFPREhHZUdMdWFiaXNlZU5JWVVNb3lBTjJweURjSVhIZFgxcW1NVFhVNl8yQUIwNTZLdmpZTGJ3d2dhbE51cGtrblFQdzk5b2tsREI2RGxQMkNYdHYxREVBZU1zQS1rWEZjQWVqa2VrZzVlWVpVOVhTZ2xxa3JvSXdDOHlmYmpZOEp5X091VFlneDRkOUNfS1BOTDBB?oc=5",
-   "time": "2026-12-22T22:32:00+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiqAVBVV95cUxNUmU4a1NfSTRLVTFoTDB1WFdUblJlT2tfMHFWXzU0alpWT0hrOXY2aG9FZkFCeE9HVTdTdnR5elI1VmJTYjNjRl9TMW9lWnBxdHFJdHhvNm82TC1DaGc4ZnBIV3RMZ25lTmZYc3czQWY4Vk9RWk5ZMTJWMXh0T3BRdXJzYTU5dWkzMkZUeERNOUh1MTNybFI2bFFZSm9BU2JSdnNfR3MwVVJVM0VEYVRYZlNlc1oySi1aclB1WmV5QnB4ajBuNjd1NG90UEtuaU9BeGZicWVVUGlGeUZxR3AyNlkzRG9iUkRzOVVPZS15VmtBeEhnZkU1M0V4OUNoemdRT3pUSS1VQ3hYanpRck5TdUpsSnVjRFZPakJnU2JNUDItZVdjREFqVVFEdm5vYkNmeFQ1bm1pQzdQbUt1eUdTeW1YTENaSlMwNmdxREJzdFl0dGs1eDByZkJyQXJLZjJTc2VUY21tQ3g3ZXUwVmJDZ1VLQzkzeUxqb2VlWGx1YWxxNFJiRnFkQTZHclJGWGJxdk9UdzhsdzZXUEk2a0pfVm9JMzBQRTdiM19XS0ZPandHU3VGZFgtaWNIekhQYTRJMk96Y3MxTE9vX3c4aUZXRktEb1BrYTFDWERfaUZ6ZXJBQ1YzdWh0Slo5RU5ycjI1aUFqVFJLQnh5LVpaSVpCSjlaOXBCOTI3VmdvTTJpelhJMTZ2RnZxUGU1NmtTM2txY2V5R0s0X1laZ0hpV2ZoS3Y1NTgtci03czRLOU5QeDhzOFBMQ0hOT3NSYU5pWGJxQ3g4WkE4RkhLQ3Q0WXA0QTctUlpvWVpqdjR3THozVmxTNFNFbVVQMEJ0Vm9CZHRseHlpc0RELTZzQ1prZERnSGM4RF9qS1g4SkVWd1pUVERfa0xTVzVCSg?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "السعودية تدين هجمات إيران على الأردن والبحرين والكويت والناقلة «سدر» - الشرق الأوسط — السعودية تدين هجمات إيران على الأردن والبحرين والكويت والناقلة «سدر»  الشرق الأوسط",
-   "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxNUmU4a1NfSTRLVTFoTDB1WFdUblJlT2tfMHFWXzU0alpWT0hrOXY2aG9FZkFCeE9HVTdTdnR5elI1VmJTYjNjRl9TMW9lWnBxdHFJdHhvNm82TC1DaGc4ZnBIV3RMZ25lTmZYc3czQWY4Vk9RWk5ZMTJWMXh0T3BRdXJzYTU5dWkzMkZUeERNOUh1MTNybFI2bFFZSm9BU2JSdnNfR3MwVVJVM0VEYVRYZlNlc1oySi1aclB1WmV5QnB4ajBuNjd1NG90UEtuaU9BeGZicWVVUGlGeUZxR3AyNlkzRG9iUkRzOVVPZS15VmtBeEhnZkU1M0V4OUNoemdRT3pUSS1VQ3hYanpRck5TdUpsSnVjRFZPakJnU2JNUDItZVdjREFqVVFEdm5vYkNmeFQ1bm1pQzdQbUt1eUdTeW1YTENaSlMwNmdxREJzdFl0dGs1eDByZkJyQXJLZjJTc2VUY21tQ3g3ZXUwVmJDZ1VLQzkzeUxqb2VlWGx1YWxxNFJiRnFkQTZHclJGWGJxdk9UdzhsdzZXUEk2a0pfVm9JMzBQRTdiM19XS0ZPandHU3VGZFgtaWNIekhQYTRJMk96Y3MxTE9vX3c4aUZXRktEb1BrYTFDWERfaUZ6ZXJBQ1YzdWh0Slo5RU5ycjI1aUFqVFJLQnh5LVpaSVpCSjlaOXBCOTI3VmdvTTJpelhJMTZ2RnZxUGU1NmtTM2txY2V5R0s0X1laZ0hpV2ZoS3Y1NTgtci03czRLOU5QeDhzOFBMQ0hOT3NSYU5pWGJxQ3g4WkE4RkhLQ3Q0WXA0QTctUlpvWVpqdjR3THozVmxTNFNFbVVQMEJ0Vm9CZHRseHlpc0RELTZzQ1prZERnSGM4RF9qS1g4SkVWd1pUVERfa0xTVzVCSg?oc=5",
-   "time": "2026-12-22T22:28:51+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T17:48:08.777099+00:00"
-  },
-  {
-   "id": "tg:presstv/220033",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🔴 UKMTO reported that an LNG tanker was hit by an unknown projectile off the coast of Khor Fakkan in the UAE, causing a fire that was subsequently brought under control. All crew members are safe, while the extent of the damage and environmental impact remains…",
-   "url": "https://t.me/presstv/220033",
-   "time": "2026-12-22T22:28:01+00:00",
-   "keywords": [
-    "tanker"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMingFBVV95cUxPeWxKXzZtWUw1QkhfSXBsSTFrVW9GRUpGRXJ2MEFISld4Q0tGYmpnSE4yNzhVcEpyMG9PZUtYRW9wSEFJM21EMWZoMTVGT0Q3WThYY2REQWRyRUE4ZWQ5SzhFRU1qUnBVbXByb3R5NG14ZlFqUmtGUEkzUGI4TjdkbllDZml6QTUtVk9TWlE0aUVaM3ZsMWp6N0U4dUhyQdIBowFBVV95cUxNcVBRRTJqOExScmlHOThXZWJyUkRreXBfSTJqOERHRzJuTGtMUTZ5MFFCSzhvclJ5am1ucWdTVlpCX1dZcFVTd1UwSzM2V1AwRThkckJHQjV6Zm1QWU85M2hnOF9kRHVXcF9TYWM0cndaN3IwaHZHUFZCdTBzb2pZMGIyN3dVNGpUTEg5Uy1kbHNSaXlXVVVKd01LYzA4RzZoVXRV?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC - Fox News — Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC  Fox News",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeWxKXzZtWUw1QkhfSXBsSTFrVW9GRUpGRXJ2MEFISld4Q0tGYmpnSE4yNzhVcEpyMG9PZUtYRW9wSEFJM21EMWZoMTVGT0Q3WThYY2REQWRyRUE4ZWQ5SzhFRU1qUnBVbXByb3R5NG14ZlFqUmtGUEkzUGI4TjdkbllDZml6QTUtVk9TWlE0aUVaM3ZsMWp6N0U4dUhyQdIBowFBVV95cUxNcVBRRTJqOExScmlHOThXZWJyUkRreXBfSTJqOERHRzJuTGtMUTZ5MFFCSzhvclJ5am1ucWdTVlpCX1dZcFVTd1UwSzM2V1AwRThkckJHQjV6Zm1QWU85M2hnOF9kRHVXcF9TYWM0cndaN3IwaHZHUFZCdTBzb2pZMGIyN3dVNGpUTEg5Uy1kbHNSaXlXVVVKd01LYzA4RzZoVXRV?oc=5",
-   "time": "2026-12-22T22:27:51+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111517",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "General Dan Caine, Chairman of the Joint Chiefs of Staff:\n\nIt is really hard to do business with the U.S. government. It's getting better, but we have to find a way, my brothers and sisters, to share risk with the private sector.\n\nAnd we're still doing some thinking and work on how we can find that concept of shared risk with the private sector.",
-   "url": "https://t.me/ClashReport/111517",
-   "time": "2026-12-22T22:26:04+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111516",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "General Dan Caine, Chairman of the Joint Chiefs of Staff:\n\nOne of the things that the United States military has always done not so great is buying behind the technology development curve.\n\nWe're really good at buying about five years behind the technology development curve, and we need to get five to 10 years in front of the technology development curve.",
-   "url": "https://t.me/ClashReport/111516",
-   "time": "2026-12-22T22:24:58+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111515",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "General Dan Caine, Chairman of the Joint Chiefs of Staff:\n\nThe enemy is adapting really, really fast, and it's going to be an ever more complex battlefield out there.\n\nWe have to learn the right lessons from Europe and Ukraine.",
-   "url": "https://t.me/ClashReport/111515",
-   "time": "2026-12-22T22:23:13+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FNDVPZ0R1ZU5JamFLdXpKaUgzMnNQWmR6cy04VUJyS1E5TmtjM2hlZWdnajVQNWlyRDVoZlJJYmVXdXV6Q0pyb3pSdw?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "غريب آبادي: إيران سترد بقوة على الهجوم الأميركي في العراق وتطالب بغداد بالتحرك دوليا - قناة نبأ الفضائية — غريب آبادي: إيران سترد بقوة على الهجوم الأميركي في العراق وتطالب بغداد بالتحرك دوليا  قناة نبأ الفضائية",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FNDVPZ0R1ZU5JamFLdXpKaUgzMnNQWmR6cy04VUJyS1E5TmtjM2hlZWdnajVQNWlyRDVoZlJJYmVXdXV6Q0pyb3pSdw?oc=5",
-   "time": "2026-12-22T22:22:11+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-23T10:55:29.673498+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111514",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "General Dan Caine, Chairman of the Joint Chiefs of Staff:\n\nThe character of war is changing really, really fast, and mass is back.\n\nWe can never forget that quantity has a quality all of its own.\n\nAnd when we show up in our F-35s or our B-21s or F-47s, enabled by dominant space power, we're going to see a set of exchanges at numbers that we have not seen before.",
-   "url": "https://t.me/ClashReport/111514",
-   "time": "2026-12-22T22:22:06+00:00",
-   "keywords": [
-    "b-2"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111513",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "General Dan Caine, Chairman of the Joint Chiefs of Staff:\n\nWhen I and the Joint Chiefs look out on the horizon [...] there's some dark and uncertain weather out there in front of us.\n\nAnd what we need to be doing is leaning in very, very hard to make sure that the force is prepared to fight and win if called upon.\n\nWhen you think about the global set of challenges that we're facing right now, many years into a hot war in Europe, we're engaged decisively in the Central Command area of operations, an interest by the National Command Authority in securing our own hemisphere, a DPRK that has nucle",
-   "url": "https://t.me/ClashReport/111513",
-   "time": "2026-12-22T22:20:55+00:00",
-   "keywords": [
-    "strike",
-    "carrier"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111512",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "California Gov. Gavin Newsom:\n\nCalifornia is an interesting place. It's America's coming attraction. Future happens here first.\n\nNot just fusion and quantum and AI, but housing affordability. Everywhere you go in the country, everyone's talking about housing affordability.",
-   "url": "https://t.me/ClashReport/111512",
-   "time": "2026-12-22T22:20:31+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111511",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "California Gov. Gavin Newsom:\n\nIt's a barbaric act to take the life of another human being in the name of sending a message that killing is wrong.\n\nThis doesn't exist in the overwhelming majority of nations in the world. State-sanctioned murder.",
-   "url": "https://t.me/ClashReport/111511",
-   "time": "2026-12-22T22:18:59+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNWFscDFsbWJtSG9IZDNJX2haeVBfSHMxdDlqdGpZN2hnSGNqN0o0U3djcnZaaVl5QlVOdVFtMS02X01NZTd6cHB1YThKano0WlRIeG9Na2c1M1ZUdXpHeWs0akZkTUtBQ29TMENIbGRHeVJ3UnJFSjRlNmsyRWhWRFZUTV9oWG5GdHFiYjlJbGliTHhSWE03aDFvc0R4Y0t3NXBTMDRwZzhUVmdORl9UdThZTmNORlVvMk9GZTZGRndKbDV0M1RlQUNvcm5Mby0tUUNNM2ozYW9aWTFkNGlhRXR2NWZiQzNLVUZNV3JTZUpzaEVoODN3SGdVWlFzUnpqaXBBQmt0MFlkaDg?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - Idaho State Journal — Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks  Idaho State Journal",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNWFscDFsbWJtSG9IZDNJX2haeVBfSHMxdDlqdGpZN2hnSGNqN0o0U3djcnZaaVl5QlVOdVFtMS02X01NZTd6cHB1YThKano0WlRIeG9Na2c1M1ZUdXpHeWs0akZkTUtBQ29TMENIbGRHeVJ3UnJFSjRlNmsyRWhWRFZUTV9oWG5GdHFiYjlJbGliTHhSWE03aDFvc0R4Y0t3NXBTMDRwZzhUVmdORl9UdThZTmNORlVvMk9GZTZGRndKbDV0M1RlQUNvcm5Mby0tUUNNM2ozYW9aWTFkNGlhRXR2NWZiQzNLVUZNV3JTZUpzaEVoODN3SGdVWlFzUnpqaXBBQmt0MFlkaDg?oc=5",
-   "time": "2026-12-22T22:18:28+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372669",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "دونالد ترامپ، رییس‌جمهوری آمریکا، و گادی آیزنکوت سه‌شنبه اول دی دیدار خود را در اقامتگاه مارالاگو در ایالت فلوریدا آغاز کردند.\n\nبه گزارش رویترز، ترامپ در ورودی اقامتگاه خود از آیزنکوت استقبال کرد و به خبرنگاران گفت: «به نظرم مرد خوبی می‌آید. شنیده‌ام که بسیار سرسخت هم هست.»\n\nایران، غزه و سوریه از محورهای اصلی گفت‌وگوهای دو طرف هستند.\n\nآیزنکوت پیش‌تر گفته بود ایران در صدر دستور کار دیدارش با ترامپ قرار دارد.\n\nرویترز به نقل از ۳ منبع آگاه گزارش داد آیزنکوت در گفت‌وگوی تلفنی ۹ آذر با ترامپ، مخالفت خود را با اقدام نظامی یک‌جانبه اسرائیل علیه جمهوری اسلامی اعلام کرده و تغییر حکومت در ایران را هدفی ",
-   "url": "https://t.me/IranintlTV/372669",
-   "time": "2026-12-22T22:18:17+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Crane falls onto six-storey apartment building in Istanbul — A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-   "time": "2026-12-22T22:17:06+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZDl2N2F6RXRrMUkyT2JXYmRLUU5paVdqWWhJYU42YVZubVZva01uTVFhaXl6OFRrWkIyblcyNnZuQXBLd29oN0pkLUo0dVE5UmxDUDc3NFdUOUk?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda - BBC — New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda  BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZDl2N2F6RXRrMUkyT2JXYmRLUU5paVdqWWhJYU42YVZubVZva01uTVFhaXl6OFRrWkIyblcyNnZuQXBLd29oN0pkLUo0dVE5UmxDUDc3NFdUOUk?oc=5",
-   "time": "2026-12-22T22:17:03+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-23T22:19:18.965468+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298272",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "🔻کاظم غریب‌آبادی، معاون وزیر خارجه ایران، در واکنش به مصاحبه اخیر فرمانده پیشین نیروهای هوایی امارات متحده عربی درباره مشارکت این کشور در حملات نظامی علیه ایران، گفته است تهران با استناد به این ادعاها، موضوع را در شورای امنیت پیگیری خواهد کرد.\n\nآقای غریب‌آبادی روز سه‌شنبه ۲۲دسامبر/اول دی گفت: «وزارت امور خارجه اعتراف صریح فرمانده پیشین نیروی هوایی و مشاور کنونی دفتر رئیس امارات به مشارکت این کشور در تجاوز نظامی آمریکا و رژیم صهیونیستی علیه جمهوری اسلامی ایران را به‌عنوان سندی از نقض حقوق بین‌الملل و مسئولیت بین‌المللی آن کشور، در شورای امنیت ثبت و پیگیری خواهد کرد.\n\nاین دیپلمات ارشد ایران گفته",
-   "url": "https://t.me/bbcpersian/298272",
-   "time": "2026-12-22T22:17:02+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:presstv/220032",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "The Iraqi PM Ali al-Zaidi vowed that his government will not tolerate violations of his country’s sovereignty, territorial integrity or attacks on its citizens.  @PressTV",
-   "url": "https://t.me/presstv/220032",
-   "time": "2026-12-22T22:15:05+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:farsna/481584",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 آیزنکوت، نخست‌وزیر رژیم صهیونیستی به دیدار ترامپ رفت  @Farsna",
-   "url": "https://t.me/farsna/481584",
-   "time": "2026-12-22T22:13:40+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Mexico’s president condemns death of another Mexican in US ICE custody — ‘It is outrageous’\nMexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-   "time": "2026-12-22T22:13:39+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGtjMk1KLXBOdHNXVWdwSUpvT0l1OEV3RmY0LTlPQ2RWYU5aWWZ4VXFYOXJ5SF9xMl9jdXlIaHVqeERIcHdZal92ZGpxdExIUWd0WS1oOGRNWkNjZFhRbFRPZy1QZm9YREd1eFdxN21nYlVNNC1CdEVFenFUTVRhTUhQTmZhcU1HZlE0WUNqR0dmYndZaUVJNElTVdIBoAFBVV95cUxOVVRLZXpDOVhRQXRZTUsyZ25FVEVIYTlWZlhjOUdlckV2OWhZdm5ZdDlwTWg5aThQdFZyaEJlc2J6OU12cXBOemg2TERiSDVrNXpfTl9WMVEwSWJqMWdfZjcwcXB0TzRpN0E3MGVNTEdpZjhIbXlBckxQQ1BFSFl0WHExbEpkM2xvaHJiZVI3M1FzWW5yNV9DZkJ1R2ltODVM?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Trump has first face-to-face meeting with new Israeli PM Eisenkot since his coalition ousted Netanyahu - ABC News - Breaking News, Latest News and Videos — Trump has first face-to-face meeting with new Israeli PM Eisenkot since his coalition ousted Netanyahu  ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGtjMk1KLXBOdHNXVWdwSUpvT0l1OEV3RmY0LTlPQ2RWYU5aWWZ4VXFYOXJ5SF9xMl9jdXlIaHVqeERIcHdZal92ZGpxdExIUWd0WS1oOGRNWkNjZFhRbFRPZy1QZm9YREd1eFdxN21nYlVNNC1CdEVFenFUTVRhTUhQTmZhcU1HZlE0WUNqR0dmYndZaUVJNElTVdIBoAFBVV95cUxOVVRLZXpDOVhRQXRZTUsyZ25FVEVIYTlWZlhjOUdlckV2OWhZdm5ZdDlwTWg5aThQdFZyaEJlc2J6OU12cXBOemg2TERiSDVrNXpfTl9WMVEwSWJqMWdfZjcwcXB0TzRpN0E3MGVNTEdpZjhIbXlBckxQQ1BFSFl0WHExbEpkM2xvaHJiZVI3M1FzWW5yNV9DZkJ1R2ltODVM?oc=5",
-   "time": "2026-12-22T22:12:43+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:presstv/220031",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "Lebanese security forces fire tear gas to disperse Hezbollah supporters in زapital.\n\n@PressTV",
-   "url": "https://t.me/presstv/220031",
-   "time": "2026-12-22T22:11:01+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:farsna/481583",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 ٖآیزنکوت راهی واشنگتن شد  🔹گادی آیزنکوت، نخست‌وزیر رژیم صهیونیستی بامداد سه‌شنبه برای دیدار با ترامپ رئیس جمهور آمریکا، به این کشور سفر کرد.  🔹آیزنکوت ضمن توصیف ترامپ به عنوان «دوست وفادار اسرائیل»، گفت که هدف از این دیدار «پیشبرد منافع مشترک و تقویت امنیت…",
-   "url": "https://t.me/farsna/481583",
-   "time": "2026-12-22T22:09:16+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111510",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump:\n\nI think we're going to do very well with Eisenkot.",
-   "url": "https://t.me/ClashReport/111510",
-   "time": "2026-12-22T22:07:45+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:amitsegal/68971",
-   "kind": "tg",
-   "src": "amitsegal",
-   "text": "טראמפ: “אסתדר עם איזנקוט מעולה, הוא בחור קשוח”",
-   "url": "https://t.me/amitsegal/68971",
-   "time": "2026-12-22T22:06:38+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "More than 70 quarantined in Swiss border city after measles outbreak — More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
-   "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-   "time": "2026-12-22T22:06:12+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111509",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Q: Netanyahu calls for protests against Eisenkot's government.\n\nTrump: I know nothing about it.",
-   "url": "https://t.me/ClashReport/111509",
-   "time": "2026-12-22T22:05:47+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zZlpRRzdoQ0ItNjJVeDV4NThZaUFxNzBKajI0Nk55ejE5dW5kX0JWS0NXOHVVT2FVN3hBbDA2RkZtZ1dwUEUzNndB?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "هل ستردّ إيران على الهجوم الأميركي الذي استهدف مواطنيها في العراق؟ - شفقنا العربي — هل ستردّ إيران على الهجوم الأميركي الذي استهدف مواطنيها في العراق؟  شفقنا العربي",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zZlpRRzdoQ0ItNjJVeDV4NThZaUFxNzBKajI0Nk55ejE5dW5kX0JWS0NXOHVVT2FVN3hBbDA2RkZtZ1dwUEUzNndB?oc=5",
-   "time": "2026-12-22T22:05:45+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:amitsegal/68970",
-   "kind": "tg",
-   "src": "amitsegal",
-   "text": "טראמפ ואיזנקוט",
-   "url": "https://t.me/amitsegal/68970",
-   "time": "2026-12-22T22:05:37+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:Alibk3/43757",
-   "kind": "tg",
-   "src": "alibk3",
-   "text": "وصول رئيس الوزراء الصهيوني آيزنكوت إلى ولاية فلوريدا للقاء ترامب.",
-   "url": "https://t.me/Alibk3/43757",
-   "time": "2026-12-22T22:05:30+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111508",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump on Gadi Eisenkot:\n\nLooks like a nice man to me. I hear he's tough, too.",
-   "url": "https://t.me/ClashReport/111508",
-   "time": "2026-12-22T22:04:38+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111507",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump meets with Israeli Prime Minister Gadi Eisenkot.",
-   "url": "https://t.me/ClashReport/111507",
-   "time": "2026-12-22T22:03:56+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxUFFTN1Y1dm5EeDlndEhSamdqNnVTVlVsdEpna1Jzb3RMeENYcFd1dk9MNTVldF9zSGRyd01zM0MxMWdqbUg3Y3NTU01aVUE?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "إيران تحمّل الولايات المتحدة مسؤولية مقتل ثلاثة من مواطنيها في العراق - Afghanistan International — إيران تحمّل الولايات المتحدة مسؤولية مقتل ثلاثة من مواطنيها في العراق  Afghanistan International",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxUFFTN1Y1dm5EeDlndEhSamdqNnVTVlVsdEpna1Jzb3RMeENYcFd1dk9MNTVldF9zSGRyd01zM0MxMWdqbUg3Y3NTU01aVUE?oc=5",
-   "time": "2026-12-22T22:00:00+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:ClashReport/111506",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Iranian drones used to attack U.S. forces in the Middle East this year contained Nvidia chips, according to U.S. defense officials. \n\nIran acquired the technology through smuggling networks despite a U.S. ban on chip sales to Tehran since 1995, raising concerns over semiconductor export controls.\n\nSource: NYT",
-   "url": "https://t.me/ClashReport/111506",
-   "time": "2026-12-22T21:58:43+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:farsna/481582",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "اصابت پرتابهٔ ناشناس به یک نفتکش در آب‌های عراق\n\n🔹سازمان عملیات تجارت دریایی انگلیس از دریافت گزارشی با تأخیر دربارهٔ هدف‌قرار‌گرفتن یک نفتکش در نزدیکی پایانهٔ نفتی بصره خبر داد.\n\n🔹براساس این گزارش، یک پرتابهٔ ناشناس به سمت راست بدنهٔ نفتکش اصابت کرده است.\n\n@Farsna",
-   "url": "https://t.me/farsna/481582",
-   "time": "2026-12-22T21:51:50+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:presstv/220030",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🔺 There is no doubt that the US will receive a decisive and forceful response in accordance with the right to self-defence. Furthermore, this inhumane US crime against Iranian pilgrims places a serious responsibility on the Iraqi government to pursue legal…",
-   "url": "https://t.me/presstv/220030",
-   "time": "2026-12-22T21:50:06+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372668",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "🔻غلامحسین پیروانی، سرمربی پیشین تیم‌های فوتبال برق و فجرسپاسی، در گفتگویی با فوتبال ۳۶۰ درباره وضعیت سلامتی خود گفت: «مشکلی برای کبدم پیش آمد. از زحمات دکتر تواضع، تشکر می‌کنم. الان در حال شیمی‌درمانی‌ام و مطمئنم خوب می‌شوم و این لکه پاک می‌شود. در هر صورت، توکلم به خداست.»\n\n🔹️او گفت همچنان فوتبال را پیگیری می‌کند: «مثلا از ساعت ۱۱:۳۰ بازی رئال و بارسلونا را تا ساعت یک نگاه می‌کنم. فوتبال ایران را هم تماشا می‌کنم.»\n\n🔹️پیروانی گفت: «خودتان می‌دانید، زمان مربیگری عاشق بودم، نه کاسب. حدود ۱۳ سال سرمربی فجر بودم و در این ۱۳ سال ۴۵۰ میلیون تومان گرفتم؛ ۴۵۰ میلیون.»\n\n🔹️او با گلایه از برخوردی که با پ",
-   "url": "https://t.me/IranintlTV/372668",
-   "time": "2026-12-22T21:50:05+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:shin_persian/14763",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "UKMTO Operations Centre  @UK_MTO\n\nUKMTO WARNING 264-26 \n\nClick here to view the full product.⤵️\nhttps://www.ukmto.org/-/media/ukmto/products/20261222-ukmto_warning_264-26.pdf?rev=edb870c8ebe343e3b8c5d3d32fa6876b\n\n#MaritimeSecurity #MarSec\n\nترجمه خودکار فارسی\n\nهشدار ۲۶۴-۲۶ مرکز عملیات تجارت دریایی بریتانیا\n\nبرای مشاهده گزارش کامل اینجا کلیک کنید.⤵️\nhttps://www.ukmto.org/-/media/ukmto/products/20261222-ukmto_warning_264-26.pdf?rev=edb870c8ebe343e3b8c5d3d32fa6876b\n\n#MaritimeSecurity #MarSec\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/14763",
-   "time": "2026-12-22T21:47:17+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/372667",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "سرخط خبرهای چهارشنبه ۲ دی\n@iranintltv",
-   "url": "https://t.me/IranintlTV/372667",
-   "time": "2026-12-22T21:47:16+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-22T23:30:31.998817+00:00"
   }
  ],
  "counts": {
