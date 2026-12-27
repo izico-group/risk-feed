@@ -1,6 +1,387 @@
 {
- "updated": "2026-12-27T20:09:19.168319+00:00",
+ "updated": "2026-12-27T23:57:02.374402+00:00",
  "alerts": [
+  {
+   "id": "tg:presstv/220761",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Footage captures the aftermath of the Israeli attacks on the Lebanese capital, Beirut.  Video: RT  @PressTV",
+   "url": "https://t.me/presstv/220761",
+   "time": "2026-12-27T23:50:16+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:presstv/220760",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Israel has conducted strikes on Beirut, Lebanon.  Video: osinthexagone (X)  @PressTV",
+   "url": "https://t.me/presstv/220760",
+   "time": "2026-12-27T23:44:46+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:presstv/220758",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Video shows large fire in Beirut, Lebanon amid reports of Israeli airstrikes.  @PressTV",
+   "url": "https://t.me/presstv/220758",
+   "time": "2026-12-27T23:40:04+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:farsna/482488",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "منابع عربی از حملهٔ هوایی به ضاحیهٔ بیروت خبر می‌دهند.  @Farsna",
+   "url": "https://t.me/farsna/482488",
+   "time": "2026-12-27T23:38:53+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:presstv/220757",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Video shows large fire in Beirut, Lebanon amid reports of Israeli airstrikes.\n\n@PressTV",
+   "url": "https://t.me/presstv/220757",
+   "time": "2026-12-27T23:36:12+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:farsna/482487",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "منابع عربی از حملهٔ هوایی به ضاحیهٔ بیروت خبر می‌دهند.\n\n@Farsna",
+   "url": "https://t.me/farsna/482487",
+   "time": "2026-12-27T23:32:06+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373355",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «اسرائیل از خط قرمز اعلام‌شده جمهوری اسلامی عبور کرد؛ فرمانده شاخه نظامی حزب‌الله کشته شد. قالیباف گفته بود حمله به بیروت و ضاحیه با پاسخ جمهوری اسلامی مواجه خواهد شد.حالا اسرائیل حمله کرده؛ چرا جمهوری اسلامی به تهدیدش عمل نمی‌کند؟چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟»\n@iranintlTV",
+   "url": "https://t.me/IranintlTV/373355",
+   "time": "2026-12-27T22:56:52+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:farsna/482484",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "ترامپ: فرصتی برای آزادسازی کوبا می‌بینم. کوبا درحال ساخت موشک و پهپاد است و من از این موضوع خوشحال نیستم.  @Farsna",
+   "url": "https://t.me/farsna/482484",
+   "time": "2026-12-27T22:40:41+00:00",
+   "keywords": [
+    "موشک",
+    "پهپاد"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298753",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻پس از ونزوئلا آیا حالا نوبت کوباست؟ \n\nدونالد ترامپ می‌گوید ظرف دو هفته آینده مشخص می‌شود که آیا اقدام نظامی علیه کوبا ضروری است یا نه. ایران و چین هر دو به تهدیدهای آمریکا واکنش نشان داده‌اند. \n\nپکن خواستار توقف فوری تهدیدهای نظامی و محاصره اقتصادی کوبا شده و تهران هم تهدید هاوانا به حمله نظامی را مغایر حقوق بین‌الملل دانسته است. اما آمریکا در کوبا به دنبال چیست؟ ایران چه نقشی در کوبا ایفا می‌کند؟ پرهام قبادی در گزارشش به دنبال پاسخ این پرسش‌ها رفته.\n\n@BBCPersian",
+   "url": "https://t.me/bbcpersian/298753",
+   "time": "2026-12-27T22:31:57+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298752",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟\n\n\n🖋️غنچه حبیبی آزاد\nبی‌بی‌سی\n\nجنگ آمریکا و اسرائیل با ایران نه‌ تنها پروازها، هتل‌ها و کسب‌وکارهای دوبی را تحت‌تاثیر قرار داد، بلکه تصویری را که این شهر طی سال‌ها از خود به‌عنوان مقصدی امن، باثبات و دور از تنش‌های سیاسی ساخته بود، با چالشی جدی روبه‌رو کرد. حالا با بازگشت تدریجی پروازها و گردشگران، این پرسش مطرح است که آیا دوبی واقعا به روزهای پیش از جنگ بازگشته است.\n\nبرای ایمان ناصری، ساکن دوبی و کارشناس نفت و گاز، شب اول جنگ ۴۰ روزه آمریکا و اسرائیل با ایران با یک باربیکیو دوستانه در حیاط خانه آغاز شد، شبی که قرار بود مثل بسیاری از روز",
+   "url": "https://t.me/bbcpersian/298752",
+   "time": "2026-12-27T22:29:33+00:00",
+   "keywords": [
+    "موشک"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:presstv/220754",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "A Yemeni military source dismissed reports of advances by Saudi-backed militants in Ta’iz as false, claiming they are intended to boost the morale of Saudi-affiliated forces following Saudi airstrikes on the area.\n\n@PressTV",
+   "url": "https://t.me/presstv/220754",
+   "time": "2026-12-27T22:25:48+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111988",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "WATCH: The billionaires promising an AI utopia are quietly preparing for doomsday.\n\nBlast doors in Napa. A 5,000-sq-ft shelter in Hawaii. Mansions in Argentina.\n\nWhat do they think is coming?",
+   "url": "https://t.me/ClashReport/111988",
+   "time": "2026-12-27T22:14:56+00:00",
+   "keywords": [
+    "shelter"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298751",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻ترامپ: از عملیات اسرائیل برای کشتن ابوعیسی خبر داشتم\n\n🔻دونالد ترامپ، رئیس‌جمهور آمریکا، به شبکه فاکس گفته واشنگتن پیش از کشته شدن فرمانده ارشد حزب‌الله در حمله اسرائیل به لبنان، در جریان این عملیات قرار گرفته بود و از آن استقبال کرده است.\n\nیک مقام نظامی اسرائیل نیز گفته است که آمریکا پیش از حمله به محمد علی شرف، معروف به حاج ابوعیسی، رئیس ستاد نظامی حزب‌الله، مطلع شده و این عملیات با هماهنگی طرف آمریکایی انجام شده است.\n\nحزب‌الله روز یکشنبه کشته شدن او را تایید کرد و هوداران این گروه مراسم تشییع این فرمانده ارشد را همراه با اعتراضات ضددولتی در بیروت برگزار کردند.\n\nhttps://bbc.in/4maJMVn\n@BBCPe",
+   "url": "https://t.me/bbcpersian/298751",
+   "time": "2026-12-27T22:07:53+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:warmonitors/47180",
+   "kind": "tg",
+   "src": "warmonitors",
+   "text": "⚡️ Trump on Cuba:\n\nCuba has drones and missiles, and they are building more drones and missiles. \n\nI'm not happy about it.\n\n💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18",
+   "url": "https://t.me/warmonitors/47180",
+   "time": "2026-12-27T21:49:11+00:00",
+   "keywords": [
+    "missile"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:presstv/220750",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "UKMTO: Tanker hit by unidentified projectile while passing through the Strait of Hormuz inbound\n\n@PressTV",
+   "url": "https://t.me/presstv/220750",
+   "time": "2026-12-27T21:34:02+00:00",
+   "keywords": [
+    "tanker"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:farsna/482480",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "حمله به یک نفتکش متخلف در تنگهٔ هرمز\n\n🔹سازمان عملیات تجارت دریایی انگلیس اعلام کرد یک نفتکش در فاصلهٔ ۱۸ مایل دریایی شمال‌شرقی خصب عمان، هنگام عبور از تنگهٔ هرمز هدف اصابت یک پرتابهٔ ناشناس قرار گرفته است.\n@Farsna",
+   "url": "https://t.me/farsna/482480",
+   "time": "2026-12-27T21:30:42+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:presstv/220748",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Gaza’s health system on brink of collapse as hospital generators fail amid Israeli siege\n\nGaza’s healthcare system is facing an imminent collapse as repeated generator failures at major hospitals threaten the lives of thousands of patients amid Israel’s continued siege and restrictions on the entry of essential supplies.\n\n@PressTV",
+   "url": "https://t.me/presstv/220748",
+   "time": "2026-12-27T21:14:34+00:00",
+   "keywords": [
+    "imminent"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298749",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻از سرگیری اعتراضات حامیان حزب‌الله در لبنان پس از پایان مراسم تشییع ابوعیسی\n\n🔻هواداران حزب‌الله پس از وقفه‌ای به خاطر برگزاری مراسم تشییع فرمانده نظامی این گروه که روز شنبه در حمله اسرائیل کشته شد، تظاهرات ضددولتی خود را از سر گرفتند.\n\nمعترضان تلاش کردند چندین جاده در بیروت را مسدود کنند، اما بزرگراه منتهی به فرودگاه شامل این اقدام نشد.\n\nدر مراسم تشییع جنازه بلال ابوعیسی، شیخ علی دعموش، از مقام‌های ارشد حزب‌الله، هشدار داد که تشدید تنش‌ها از سوی اسرائیل پیامدهای سنگینی به دنبال خواهد داشت.\n\nنواف سلام، نخست‌وزیر لبنان، اظهار داشت که حملات اسرائیل نشان می‌دهد دولت لبنان باید کنترل انحصاری بر تس",
+   "url": "https://t.me/bbcpersian/298749",
+   "time": "2026-12-27T21:05:06+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:farsna/482473",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "نیویورک‌تایمز: ایران در روزهای نخست جنگ ۴۰ روزه تلفن امن نظامیان آمریکا را از کار انداخته بود\n\n🔹در روزهای نخست جنگ، ایران سامانه‌های ایمیل و تلفن امن مورد استفاده پرسنل نظامی آمریکا را از کار انداخته بود.\n\n​🔹افسران سنتکام مجبور شدند در طول قطعی‌های ارتباطی که تا ۲۴ ساعت طول می‌کشید، برای مخابره اطلاعات هدف‌گیری به اپلیکیشن «سیگنال» و «چت‌سرفر» تکیه کنند.\n\n🔹این ​شکست ارتباطی همچنین برای نیروی هوایی در تبادل اطلاعات با متحدان عرب و هماهنگی حریم هوایی مشکل ایجاد کرد.\n\n🔹این اختلال ارتباطی از عوامل دخیل در حادثهٔ سرنگونی ۳ جنگنده F-15E آمریکا به‌دست نیروهای کویتی، در روزهای نخست جنگ بود.\n@Farsna",
+   "url": "https://t.me/farsna/482473",
+   "time": "2026-12-27T21:03:01+00:00",
+   "keywords": [
+    "حریم هوایی"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373344",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "دونالد ترامپ، رییس‌جمهوری آمریکا، یک‌شنبه ششم دی در گفت‌وگو با فاکس‌نیوز گفت پیش از حمله به بلال ابوعیسی، رییس ستاد نظامی حزب‌الله، در جریان آن قرار گرفته و آن را تایید کرده بود.\n\nترامپ درباره این حمله گفت: «از آن حمله راضی بودم.» او همچنین به توانایی اسرائیل برای ادامه فعالیت‌های نظامی علیه جمهوری اسلامی اشاره کرد.\n\nرییس‌جمهوری آمریکا در بخش دیگری از این گفت‌وگو، گادی آیزنکوت و بنیامین نتانیاهو را در موضوع‌هایی از جمله ایران همسو دانست و اعتراضات علیه دولت آیزنکوت را مسئله‌ای داخلی برای مردم اسرائیل خواند.\n\nترامپ همچنین گفت از آیزنکوت خواسته است روابط اسرائیل با سوریه را در چارچوب چشم‌اندازی ",
+   "url": "https://t.me/IranintlTV/373344",
+   "time": "2026-12-27T21:02:00+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:farsna/482472",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "‌ رئیس‌جمهور آمریکا: از هدف‌قراردادن رئیس ستاد ارتش حزب‌الله توسط اسرائیل استقبال کردم و پیش از وقوع این حمله، در جریان آن قرار داشتم. @Farsna",
+   "url": "https://t.me/farsna/482472",
+   "time": "2026-12-27T20:52:56+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:abualiexpress/136008",
+   "kind": "tg",
+   "src": "abualiexpress",
+   "text": "הנשיא טראמפ לפוקס ניוז: \n\n1. על איראן: \"כדאי לאיראנים להיזהר. הם מותחים את החבל יותר מדי.\nהבחנתי בעלייה בפעילות הצבאית של האיראנים. בשלב זה אי אפשר לסמוך על האיראנים\".\n\n2. על סוריה: \"ביקשתי מגדי איזנקוט לנרמל את היחסים עם סוריה\".\n\n3. על לבנון: \"אהבתי את העובדה שישראל תקפה את רמטכ\"ל חזבאללה. עודכנתי על כך מראש\".\n\n4. על ישראל: \"גדי איזנקוט ונתניהו הם כמו תאומים בכל הנוגע למגוון נושאים, ובהם איראן\".\n\n5. על קובה: \"יש הזדמנות לשחרר את קובה.\"\n\n4 תגובות",
+   "url": "https://t.me/abualiexpress/136008",
+   "time": "2026-12-27T20:50:25+00:00",
+   "keywords": [
+    "איראן"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:amitsegal/69110",
+   "kind": "tg",
+   "src": "amitsegal",
+   "text": "טראמפ: עודכנתי מראש על התקיפה של רמטכ״ל חיזבאללה ואהבתי אותה\n\nביקשתי מאיזנקוט לנרמל את היחסים עם סוריה",
+   "url": "https://t.me/amitsegal/69110",
+   "time": "2026-12-27T20:48:47+00:00",
+   "keywords": [
+    "תקיפה"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:farsna/482471",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "ترامپ: فرصتی برای آزادسازی کوبا می‌بینم. کوبا درحال ساخت موشک و پهپاد است و من از این موضوع خوشحال نیستم.  @Farsna",
+   "url": "https://t.me/farsna/482471",
+   "time": "2026-12-27T20:47:56+00:00",
+   "keywords": [
+    "موشک",
+    "پهپاد"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:farsna/482470",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "ترامپ: فرصتی برای آزادسازی کوبا می‌بینم. کوبا درحال ساخت موشک و پهپاد است و من از این موضوع خوشحال نیستم.\n\n@Farsna",
+   "url": "https://t.me/farsna/482470",
+   "time": "2026-12-27T20:45:15+00:00",
+   "keywords": [
+    "موشک",
+    "پهپاد"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "tg:ClashReport/111977",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Trump on Cuba:\n\nCuba has drones and missiles, and they are building more drones and missiles. \n\nI'm not happy about it.\n\nREAD MORE",
+   "url": "https://t.me/ClashReport/111977",
+   "time": "2026-12-27T20:40:04+00:00",
+   "keywords": [
+    "missile"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz — Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+   "time": "2026-12-27T20:37:26+00:00",
+   "keywords": [
+    "missile"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
   {
    "id": "tg:bbcpersian/298746",
    "kind": "tg",
@@ -43,6 +424,20 @@
    "emojis": [],
    "alert": true,
    "collected": "2026-12-27T20:09:19.168319+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMi2gRBVV95cUxQbFVnMC1OeXVSQi12dV9XaWJKMUJwelJMUlIwWEkxcFZxeWFwYXJTWDMweDVPZ01mNlVhSFA0R2N5ZlduY3RSZUxyVUFxSGw5dE9IR3dDcjkya0RXZWNiODhBZ3VKUDJxdENNRTRXaDhQU3hDN1NyQTk3OWtybHBzeVBvekdIYlpBSEMtMXpxeF9UbTBIS200V0xKWDJ5WlRQb00zSGxlMDNjVnFBZm9TY2l5aUQwZDZtdjBtVU5OUVJtYzkwSjYtbEFObWc5bnZHQlZkd3pTQkRxcmNZQUsydFh5ODhHejFpUE1DU1dvSldiTlVaY0gzVVBxVzBUU3FZQ0thUGNjakszWTZUSzMxWW1WZzNDOF9YT0tHcDBkVTdteTRpTENISFo5eDRSOHlhYVhUUnRDUzVUZXhoZHZCMlpZY2IzLXhOemtOcmhUdExTUnpzemhkOUNBQldha2xMXzVDZjBjNWtOSHA2X3Q3R3lnNjAtU2FnRGZDSnB5bS1pTktlVS1OZ0VXeFh6MENTaVJHOGF0V2U4OUVpVUNtalotZFd6enl3YkFJakpwSUN5OWFkdDRHTy1IZ3Z1Z1BRLXB2X1g5OUUtalNJUF9KX3plblJFeUhoVjlldExkY3Atdmdxeml4VU1tYnp1eVY0MlhIVU51Q0FQVmRJcWN4ck16M0EyOVNwQ1pLQ1Z6UFJ5OTJ3WjAteUEtM2k5cnlBek9DLTItQmRmM1liMThPY1BSQ0tSQnp6ZjVNaU1oRXJacWlOUTFJYjVPNTkxeWtsbk9tWVdhZ3V0Zw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "إيران تعلن إسقاط مسيرة أمريكية عبر \"الحرب الإلكترونية\".. وهجوم على ناقلة في هرمز - عربي21 — إيران تعلن إسقاط مسيرة أمريكية عبر \"الحرب الإلكترونية\".. وهجوم على ناقلة في هرمز  عربي21",
+   "url": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxQbFVnMC1OeXVSQi12dV9XaWJKMUJwelJMUlIwWEkxcFZxeWFwYXJTWDMweDVPZ01mNlVhSFA0R2N5ZlduY3RSZUxyVUFxSGw5dE9IR3dDcjkya0RXZWNiODhBZ3VKUDJxdENNRTRXaDhQU3hDN1NyQTk3OWtybHBzeVBvekdIYlpBSEMtMXpxeF9UbTBIS200V0xKWDJ5WlRQb00zSGxlMDNjVnFBZm9TY2l5aUQwZDZtdjBtVU5OUVJtYzkwSjYtbEFObWc5bnZHQlZkd3pTQkRxcmNZQUsydFh5ODhHejFpUE1DU1dvSldiTlVaY0gzVVBxVzBUU3FZQ0thUGNjakszWTZUSzMxWW1WZzNDOF9YT0tHcDBkVTdteTRpTENISFo5eDRSOHlhYVhUUnRDUzVUZXhoZHZCMlpZY2IzLXhOemtOcmhUdExTUnpzemhkOUNBQldha2xMXzVDZjBjNWtOSHA2X3Q3R3lnNjAtU2FnRGZDSnB5bS1pTktlVS1OZ0VXeFh6MENTaVJHOGF0V2U4OUVpVUNtalotZFd6enl3YkFJakpwSUN5OWFkdDRHTy1IZ3Z1Z1BRLXB2X1g5OUUtalNJUF9KX3plblJFeUhoVjlldExkY3Atdmdxeml4VU1tYnp1eVY0MlhIVU51Q0FQVmRJcWN4ck16M0EyOVNwQ1pLQ1Z6UFJ5OTJ3WjAteUEtM2k5cnlBek9DLTItQmRmM1liMThPY1BSQ0tSQnp6ZjVNaU1oRXJacWlOUTFJYjVPNTkxeWtsbk9tWVdhZ3V0Zw?oc=5",
+   "time": "2026-12-27T19:28:00+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
   },
   {
    "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
@@ -326,6 +721,20 @@
    "collected": "2026-12-27T20:09:19.168319+00:00"
   },
   {
+   "id": "rss:https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GRldadGVlb3hxRHpmR1VmWWdheHlEbjZGMURvUlN5WmNPTWtfaTZnRXhYLU5YRzZkUHFWb2lvYmlRZWFkY1lEUFFkSXdQTG13QnhnYw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "הבלוג של יוני בן מנחם - איראן חוששת מתיאום חשאי בין אייזנקוט לטראמפ לקראת מתקפה באיראן - המזרח התיכון לאן? | הבלוג של יוני בן מנחם — הבלוג של יוני בן מנחם - איראן חוששת מתיאום חשאי בין אייזנקוט לטראמפ לקראת מתקפה באיראן  המזרח התיכון לאן? | הבלוג של יוני בן מנחם",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GRldadGVlb3hxRHpmR1VmWWdheHlEbjZGMURvUlN5WmNPTWtfaTZnRXhYLU5YRzZkUHFWb2lvYmlRZWFkY1lEUFFkSXdQTG13QnhnYw?oc=5",
+   "time": "2026-12-27T15:22:41+00:00",
+   "keywords": [
+    "איראן"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
    "id": "tg:Alibk3/44094",
    "kind": "tg",
    "src": "alibk3",
@@ -394,6 +803,20 @@
    "emojis": [],
    "alert": true,
    "collected": "2026-12-27T15:42:27.411945+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMinARBVV95cUxON3Y3THNQU0JkeWdMY0hVNXMtVktRSkdEZ3hkdVlxc05VdUV6ZUI2Qjc0SG5hUGttbk5lOXNGRjR5TGluQjlBUGhmNjBheDl6dVZseW9fai1VMWVfb0laaGtpMktxRXdIQllqVzBYblZlZF85TWhESi12LWFhWF9kd3pOUWRWVURuTGI3am8xUTctaGJmcmlSc1U1ZW00amlCaGRPQVpPZHpFUWdHM0ZjdVBsUU1FM05lX1VaTEZDVVNLNzRCOWVnZG1pTVl5aV9lM183eU9rZlpwSTFmUU4wMHUwQUE2dWF6TzlTOHFaR0dRdVlDXzlYQ2x0QzZfZDJud2dHRDFhTkxuby0tQy1sd181YjhpdXNWczlqb2VVdkRBLWlRRFRMZGh2a1U3WmtVdF9ZNThOZ3h6VFdVOWZaQ0syQ21ZNlpJWE11S3FnT1Q0WnlvZHVqMzBQQ2JocHNhMWc2NDE4WktyeExZOGRXeWVDdkpJRTJrOWpFMTF0ZWQ1V2ZQdE13MERFTEpwX0Q3V3FOcTY4M29TWXlRT2ZlVFBoOUhGX3hLbDY0ZF9pbU80cHl1dXNlTUs3aE84cW84SWlUTGw4NHF1Q1dXM2E1bHV0LUFJeDBidzF3dFhxMXJCTkNyNWxyY2RzQmNmU3BUbXVQZzdHUUFTODBDT1pFbFh3d2tGRDNhZjE5aHYzMzdvSDQtb1dVTXRvdHM?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "تحذير أمني لنتنياهو بعد تصريحاته عن خطط الهجوم على إيران - قناة الغد — تحذير أمني لنتنياهو بعد تصريحاته عن خطط الهجوم على إيران  قناة الغد",
+   "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxON3Y3THNQU0JkeWdMY0hVNXMtVktRSkdEZ3hkdVlxc05VdUV6ZUI2Qjc0SG5hUGttbk5lOXNGRjR5TGluQjlBUGhmNjBheDl6dVZseW9fai1VMWVfb0laaGtpMktxRXdIQllqVzBYblZlZF85TWhESi12LWFhWF9kd3pOUWRWVURuTGI3am8xUTctaGJmcmlSc1U1ZW00amlCaGRPQVpPZHpFUWdHM0ZjdVBsUU1FM05lX1VaTEZDVVNLNzRCOWVnZG1pTVl5aV9lM183eU9rZlpwSTFmUU4wMHUwQUE2dWF6TzlTOHFaR0dRdVlDXzlYQ2x0QzZfZDJud2dHRDFhTkxuby0tQy1sd181YjhpdXNWczlqb2VVdkRBLWlRRFRMZGh2a1U3WmtVdF9ZNThOZ3h6VFdVOWZaQ0syQ21ZNlpJWE11S3FnT1Q0WnlvZHVqMzBQQ2JocHNhMWc2NDE4WktyeExZOGRXeWVDdkpJRTJrOWpFMTF0ZWQ1V2ZQdE13MERFTEpwX0Q3V3FOcTY4M29TWXlRT2ZlVFBoOUhGX3hLbDY0ZF9pbU80cHl1dXNlTUs3aE84cW84SWlUTGw4NHF1Q1dXM2E1bHV0LUFJeDBidzF3dFhxMXJCTkNyNWxyY2RzQmNmU3BUbXVQZzdHUUFTODBDT1pFbFh3d2tGRDNhZjE5aHYzMzdvSDQtb1dVTXRvdHM?oc=5",
+   "time": "2026-12-27T14:36:19+00:00",
+   "keywords": [
+    "هجوم"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
   },
   {
    "id": "tg:IranintlTV/373296",
@@ -2133,6 +2556,21 @@
    "collected": "2026-12-26T22:45:07.861687+00:00"
   },
   {
+   "id": "rss:https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmUndRRzcxLWFLTXdwQXRCTFRGVWpPaTdaTVl5TEFWb0dXR00wMF9LMjNfUmMwbGtZazhuLWtNb1JKeFhUTWt6bzhjdw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "איראן תגיב? יעד התקיפה בלבנון - רמטכ\"ל חיזבאללה - בחדרי חרדים — איראן תגיב? יעד התקיפה בלבנון - רמטכ\"ל חיזבאללה  בחדרי חרדים",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmUndRRzcxLWFLTXdwQXRCTFRGVWpPaTdaTVl5TEFWb0dXR00wMF9LMjNfUmMwbGtZazhuLWtNb1JKeFhUTWt6bzhjdw?oc=5",
+   "time": "2026-12-26T20:00:00+00:00",
+   "keywords": [
+    "תקיפה",
+    "איראן"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-27T23:57:02.374402+00:00"
+  },
+  {
    "id": "tg:amitsegal/69063",
    "kind": "tg",
    "src": "amitsegal",
@@ -2358,305 +2796,6 @@
    "emojis": [],
    "alert": true,
    "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298646",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "‌در پی تشدید تنش میان دولت عراق و کتائب حزب‌الله، سرویس ضدتروریسم این کشور بالاترین سطح آماده‌باش امنیتی را در سراسر عراق اعلام کرد. نیروهای امنیتی و خودروهای نظامی نیز در خیابان‌های بغداد مستقر شده‌اند.\n\nاین اقدام پس از آن صورت گرفت که کتائب حزب‌الله، گروه مسلح مورد حمایت ایران، در واکنش به بازداشت شماری از فرماندهانش، در بیانیه‌ای شدیداللحن نخست‌وزیر عراق را تهدید کرد و از شهروندان خواست از سفارت آمریکا در بغداد فاصله بگیرند.\n\nسرویس ضدتروریسم عراق هشدار داده است که با تهدیدکنندگان امنیت با «مشت آهنین» برخورد خواهد کرد.\n\nدر همین حال، هیئتی بلندپایه از عراق به تهران رفته اما ادامه حضورش در ایر",
-   "url": "https://t.me/bbcpersian/298646",
-   "time": "2026-12-26T17:59:54+00:00",
-   "keywords": [
-    "آماده‌باش"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298645",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "🔻حوثی‌ها از حمله به اهدافی در عربستان خبر دادند\n\nحوثی‌های یمن گفتند که در سه عملیات نظامی دو نیروگاه برق در ریاض، پایتخت عربستان سعودی، و یک رادار در شهر خمیس مشیط در جنوب غربی آن کشور انجام داده‌اند.\n\nسازمان دفاع مدنی عربستان سعودی روز شنبه اعلام کرد که دو زن کشته و ۲۴ نفر دیگر زخمی شدند.\n\nاین حادثه پس از آن رخ داد که ترکش‌های ناشی از رهگیری یک موشک کروز حوثی‌ها در منطقه ریاض عربستان سقوط کرد.\n\nحوثی‌ها در همان بیانیه وعده دادند حملات خود به عربستان سعودی را تشدید کنند.\n\nجنگ در ماه‌های گذشته با شکسته شدن آتش‌بس سال ۲۰۲۲ تشدید شده است. از آن زمان، دو طرف هرچه بیشتر زیرساخت‌ها از جمله بنادر و تا",
-   "url": "https://t.me/bbcpersian/298645",
-   "time": "2026-12-26T17:59:28+00:00",
-   "keywords": [
-    "حمله",
-    "موشک"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/373194",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "یک ساختمان مسکونی سه‌طبقه در استان «اسیوط» مصر به‌طور ناگهانی فروریخت. این حادثه افرادی را که در خیابان حضور داشتند در معرض خطر قرار داد. پس از ریزش ساختمان، مقام‌های محلی دستور دادند عملیات امداد و نجات با سرعت بیشتری ادامه پیدا کند، ساختمان‌های اطراف از نظر ایمنی بررسی شوند و ساکنان آن‌ها برای جلوگیری از خطر احتمالی به‌طور موقت تخلیه شوند.\n@iranintltv",
-   "url": "https://t.me/IranintlTV/373194",
-   "time": "2026-12-26T17:54:58+00:00",
-   "keywords": [
-    "تخلیه"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Missile debris kills two women in Riyadh as Yemen fighting intensifies — First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-   "time": "2026-12-26T17:54:47+00:00",
-   "keywords": [
-    "missile"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:abualiexpress/135929",
-   "kind": "tg",
-   "src": "abualiexpress",
-   "text": "מקורות עזתיים: שכיב אלעויוי (אבו שעבאן), אחראי מטה הגדה ברצועת עזה חוסל בתקיפה ישראלית לפני שעה קלה באזור ברג' ט'אפר 9 בשכונת רמאל בעיר עזה.  מצורפת ההוכחה...  תגובה אחת",
-   "url": "https://t.me/abualiexpress/135929",
-   "time": "2026-12-26T17:49:28+00:00",
-   "keywords": [
-    "תקיפה"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:abualiexpress/135928",
-   "kind": "tg",
-   "src": "abualiexpress",
-   "text": "מקורות עזתיים: שכיב אלעויוי (אבו שעבאן), אחראי מטה הגדה ברצועת עזה חוסל בתקיפה ישראלית לפני שעה קלה באזור ברג' ט'אפר 9 בשכונת רמאל בעיר עזה.  מצורפת ההוכחה...  תגובה אחת",
-   "url": "https://t.me/abualiexpress/135928",
-   "time": "2026-12-26T17:45:29+00:00",
-   "keywords": [
-    "תקיפה"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:abualiexpress/135927",
-   "kind": "tg",
-   "src": "abualiexpress",
-   "text": "מקורות עזתיים: שכיב אלעויוי (אבו שעבאן), אחראי מטה הגדה ברצועת עזה חוסל בתקיפה ישראלית לפני שעה קלה באזור ברג' ט'אפר 9 בשכונת רמאל בעיר עזה.\n\nמצורפת ההוכחה...\n\nתגובה אחת",
-   "url": "https://t.me/abualiexpress/135927",
-   "time": "2026-12-26T17:44:37+00:00",
-   "keywords": [
-    "תקיפה"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:presstv/220558",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🔴 Iranian Foreign Minister Araghchi:\n\n🔺 Iran’s nuclear policy has not changed.\n\n🔺 We remain committed to the Non-Proliferation Treaty (NPT), but two factors have sparked domestic debate.\n\n🔺 First, the attack on our nuclear facilities during the recent war and the West’s silence in condemning it have raised questions about the legitimacy of remaining in the NPT.\n\n🔺 Second, the martyrdom of our Leader, who had issued a fatwa prohibiting nuclear weapons.\n\n🔺 Nevertheless, our policy remains focused on the peaceful use of nuclear energy.\n\n🔺 US is the only country to have used nuclear weapons, yet i",
-   "url": "https://t.me/presstv/220558",
-   "time": "2026-12-26T17:35:14+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:presstv/220557",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🔴 Yemen’s Armed Forces spokesperson Yahya Saree:\n\n🔺 Saudi forces carried out 197 airstrikes and missile attacks over the past 24 hours, leaving dozens dead and injured, including women and children.\n\n🔺 Saudi forces targeted civilian sites in the capital and the provinces of Taiz, Lahij, Al-Bayda, Ibb, Amran, Hajjah, Saada, Al-Hudaydah, Al-Mahwit, Al-Dhale, and Al-Jawf.\n\n🔺 The attacks were carried out using F-15 and Typhoon aircraft that took off from Khamis Mushait and Taif airbases, as well as missiles launched from Najran.\n\n🔺 A total of 9,494 Saudi-US airstrikes and missile attacks have been",
-   "url": "https://t.me/presstv/220557",
-   "time": "2026-12-26T17:23:10+00:00",
-   "keywords": [
-    "strike",
-    "attack",
-    "missile"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:presstv/220556",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🔴 10 Palestinians, including a child, have been killed and more than 27 injured in Israeli attacks across the Gaza Strip since dawn today.\n\n@PressTV",
-   "url": "https://t.me/presstv/220556",
-   "time": "2026-12-26T17:15:02+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:farsna/482248",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "جشنواره روز پدر کفش ملی تمدید شد 🔥\n\n🎁تا 50 درصد تخفیف\n\n\n🛍خرید حضوری از 220 شعبه فعال سراسر کشور 📍\n\n⌛️مدت محدود! \n✅4 قسطه اسنپ پی\n\nخرید اینترنتی از طریق سایت: www.mellishoes.ir\n\n#روز_پدر\n#کفش_ملی\nhttp://mellishoes.ir/",
-   "url": "https://t.me/farsna/482248",
-   "time": "2026-12-26T17:13:01+00:00",
-   "keywords": [],
-   "emojis": [
-    "⌛",
-    "🔥"
-   ],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Iran says oil tanker ablaze after sea mine collision in Hormuz — An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "time": "2026-12-26T16:55:29+00:00",
-   "keywords": [
-    "tanker"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:abualiexpress/135924",
-   "kind": "tg",
-   "src": "abualiexpress",
-   "text": "הנשיא טראמפ במסיבת עיתונאים עם ראש הממשלה גדי אייזנקוט אחרי פגישתם במאר א-לאגו הלילה:   🔹 על תקיפה באיראן: אין תוכנית מיידית לפעולה בנוגע לאיראן (מצורף סרטון).    🔹 על נתניהו ותקיפה באיראן: אני לא חושב שנתניהו היה תוקף את איראן בלעדינו. אני יודע שהוא אמר שייתכן…",
-   "url": "https://t.me/abualiexpress/135924",
-   "time": "2026-12-26T16:40:52+00:00",
-   "keywords": [
-    "תקיפה",
-    "איראן"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiqgVBVV95cUxPMHpCcmRFWmJsLXBsVUhPaHNYOEZZLVpkVWJtRTktbVM3LWNiU1cwbnpQT0VJbVpNVU11VjJoMElsNUJ1MHZtLXR6U3lCeWF2cUNOV2hhZFNReEZSdHNBTTVIZzdOTTVWUDg3Nk5pc3NLcjd4eXpiT0RZLWNqdlBpeU0wTTNMU0FlUU5DbWxaX3ljc25UQXM0NHJ0WnFkY1JxTHBFSjMyMzZpVVd4WldmWHpHa1BoTlBLUnR2aUdrSWZQQk8tdkd5SnJpV0FqcmpPVWlWUWtkdmxuc1o0NnRPbzlrNWFIOEdPVHhlZmJFR01PWWdHaFRHajRjS0w2ZGNpXy1ZeWlTRTNHNmVXUWJEVTJQQS1nc3M1el9aOU9mSVNUaXNrRDhYeXdxdHRZVlRFOTRBbzMtTzNuYVh4dXFxbGRVSXJYYksyekVuVFNyd1p1ems5LWY1RkJ4NW55Mm1EanA1VS1YOWd6VUVWNUxxaDlKUDJKeGdId0taMDhjMzYxRk5NTjROOWs2eExiYkgwZUtpbVdXQnl3RTRIbXVuVTU2bXhvWUFRZ0pqc2h2MXRvVHVTU2ZlenNuY2tZOGpRSVg0a281MDc2YjVmb3NCaHBUM3FvbGVvUE1rRmRLYkxEMGt3bGZaTUVWTTNpWWVid0o2MXAzZXowdlpGZkJkS1hQeTVKM1FzVkhmSnBFU3dTQkdheUJJVGQyWmlDRFllZkhrX1FLMTU3M1BLRHR0N0l0Wi1MelRxOE5hbEFIc0NWZ0lOdzNBN01pMmpzSFJ0aTJWQzR4dGkzWjl5dTV4Tk9XS2ZaUXJRS1VUdU5uWUd4YWJheEt5cnJpcVJCU29fZUZNeHM2UXRFSkptUXFMcUQ3RWxxR1o3b0lOaUtUMENiY09vLXlJaGJB?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "فرنسا ستقدم للاتحاد الأوروبي أدلة على هجوم إلكتروني طال متاجرها تتهم إيران بتنفيذه - الشرق الأوسط — فرنسا ستقدم للاتحاد الأوروبي أدلة على هجوم إلكتروني طال متاجرها تتهم إيران بتنفيذه  الشرق الأوسط",
-   "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxPMHpCcmRFWmJsLXBsVUhPaHNYOEZZLVpkVWJtRTktbVM3LWNiU1cwbnpQT0VJbVpNVU11VjJoMElsNUJ1MHZtLXR6U3lCeWF2cUNOV2hhZFNReEZSdHNBTTVIZzdOTTVWUDg3Nk5pc3NLcjd4eXpiT0RZLWNqdlBpeU0wTTNMU0FlUU5DbWxaX3ljc25UQXM0NHJ0WnFkY1JxTHBFSjMyMzZpVVd4WldmWHpHa1BoTlBLUnR2aUdrSWZQQk8tdkd5SnJpV0FqcmpPVWlWUWtkdmxuc1o0NnRPbzlrNWFIOEdPVHhlZmJFR01PWWdHaFRHajRjS0w2ZGNpXy1ZeWlTRTNHNmVXUWJEVTJQQS1nc3M1el9aOU9mSVNUaXNrRDhYeXdxdHRZVlRFOTRBbzMtTzNuYVh4dXFxbGRVSXJYYksyekVuVFNyd1p1ems5LWY1RkJ4NW55Mm1EanA1VS1YOWd6VUVWNUxxaDlKUDJKeGdId0taMDhjMzYxRk5NTjROOWs2eExiYkgwZUtpbVdXQnl3RTRIbXVuVTU2bXhvWUFRZ0pqc2h2MXRvVHVTU2ZlenNuY2tZOGpRSVg0a281MDc2YjVmb3NCaHBUM3FvbGVvUE1rRmRLYkxEMGt3bGZaTUVWTTNpWWVid0o2MXAzZXowdlpGZkJkS1hQeTVKM1FzVkhmSnBFU3dTQkdheUJJVGQyWmlDRFllZkhrX1FLMTU3M1BLRHR0N0l0Wi1MelRxOE5hbEFIc0NWZ0lOdzNBN01pMmpzSFJ0aTJWQzR4dGkzWjl5dTV4Tk9XS2ZaUXJRS1VUdU5uWUd4YWJheEt5cnJpcVJCU29fZUZNeHM2UXRFSkptUXFMcUQ3RWxxR1o3b0lOaUtUMENiY09vLXlJaGJB?oc=5",
-   "time": "2026-12-26T16:02:41+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-27T02:00:01.873270+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMi5gNBVV95cUxOMjJCRUE0LXd4Z0g0d1dSU2JMODlnTEJvdElEMjQ5ZTBUQW9GM3lyS3hfQmZVX0w0dldMVFhiSlNoZzl5Y1ZON3dRVTFBVlpqdFcxeWtYNzBqa2RDVEF5VnJDa1hac0ZwQ2pTOWFwMnFjRUdxSlBtM3lDNTFkMEE5WEVzeUw2VXU4d1k1ZzdUZnZaYjRXcmVFTTgwSjlGdEJyY0MtejdfMmVmZWNVcHNqVnRhNGJOdWFXRU10VFFtc3VZUy16ek1pOGNmLTNfVGt0NjNPck4yQjl1cVZJVlRLSmdlREVoTnFvd1B2N0lwcUFQUVdWaEFLWXpTM2NfcjJZNE5jTkQ2OHIyR3Z1VUY1RlB2anhVaFBUMVVvekJIZzNLRmxyQUtkZlhEM1BPR1RyeHljQVNmX0xicWhxcDBTNlRFU2VSbDQyMXhxWW55STZMS016QW5uSU1qQUZlTU9SVjhLM1laRTBOTXB2aUMyNFQ5QWNZcko2TXNUVXdMcG5MLWFOU3U5bU5XNW9MZkJZNXhMWEZvc09Iem9pdDJOeTdVMUk0T3ZVS2ZKb0h4SUdDdmh6QU9hcVkxZlhNOHl4VTMtcGhST1Z6XzUwbEx4OVZSN01kWW0zb1NKcUpvdGNicmtKR1E?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "إيران تتصدّر تهديدات الإحتلال وإعلامه يطالب بشن هجوم عليها - قناة العالم — إيران تتصدّر تهديدات الإحتلال وإعلامه يطالب بشن هجوم عليها  قناة العالم",
-   "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOMjJCRUE0LXd4Z0g0d1dSU2JMODlnTEJvdElEMjQ5ZTBUQW9GM3lyS3hfQmZVX0w0dldMVFhiSlNoZzl5Y1ZON3dRVTFBVlpqdFcxeWtYNzBqa2RDVEF5VnJDa1hac0ZwQ2pTOWFwMnFjRUdxSlBtM3lDNTFkMEE5WEVzeUw2VXU4d1k1ZzdUZnZaYjRXcmVFTTgwSjlGdEJyY0MtejdfMmVmZWNVcHNqVnRhNGJOdWFXRU10VFFtc3VZUy16ek1pOGNmLTNfVGt0NjNPck4yQjl1cVZJVlRLSmdlREVoTnFvd1B2N0lwcUFQUVdWaEFLWXpTM2NfcjJZNE5jTkQ2OHIyR3Z1VUY1RlB2anhVaFBUMVVvekJIZzNLRmxyQUtkZlhEM1BPR1RyeHljQVNmX0xicWhxcDBTNlRFU2VSbDQyMXhxWW55STZMS016QW5uSU1qQUZlTU9SVjhLM1laRTBOTXB2aUMyNFQ5QWNZcko2TXNUVXdMcG5MLWFOU3U5bU5XNW9MZkJZNXhMWEZvc09Iem9pdDJOeTdVMUk0T3ZVS2ZKb0h4SUdDdmh6QU9hcVkxZlhNOHl4VTMtcGhST1Z6XzUwbEx4OVZSN01kWW0zb1NKcUpvdGNicmtKR1E?oc=5",
-   "time": "2026-12-26T14:48:44+00:00",
-   "keywords": [
-    "هجوم"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:Alibk3/44001",
-   "kind": "tg",
-   "src": "alibk3",
-   "text": "السعودية تعلن وفاة شخصين وإصابة أربعة وعشرين آخرين جراء سقوط شظايا صاروخ كروز تم اعتراضه في منطقة الرياض.",
-   "url": "https://t.me/Alibk3/44001",
-   "time": "2026-12-26T14:25:51+00:00",
-   "keywords": [
-    "صاروخ"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T14:28:39.199398+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmRNRnFDeGw0UEg2SzhwTnEzU3l3TnRXTkJWcGpXdEV1QzlZZ2llc0lPSGR4Vk5xeFRRZHhlYnBPOTByQm5PN21FY19WLWhEel90Z3RZQ1B3aGdCUjEyZE9GMmxYd3BiM1dKNVVXZTAtb0NpazQzWENjSmdJVVpIV3dWZmVRZ9IBiwFBVV95cUxOWU5Jd1pKLWE0ZG5ySlF2cXN0bm9oUThtU3FDNkhETGUyUndpWlBoRjNrM25HeHZ6eGJnaE5iTTd3TlZCTzk1Z2Zqc0YwbWhidjhwUW90OGF5UlotWnNua1g4UWxsTWZ4TnY4ZFI0VW00Z1ByYVM3Unhlam9oWWpLSVVwV0VqMktucjBz?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched - The Hill — Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched  The Hill",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmRNRnFDeGw0UEg2SzhwTnEzU3l3TnRXTkJWcGpXdEV1QzlZZ2llc0lPSGR4Vk5xeFRRZHhlYnBPOTByQm5PN21FY19WLWhEel90Z3RZQ1B3aGdCUjEyZE9GMmxYd3BiM1dKNVVXZTAtb0NpazQzWENjSmdJVVpIV3dWZmVRZ9IBiwFBVV95cUxOWU5Jd1pKLWE0ZG5ySlF2cXN0bm9oUThtU3FDNkhETGUyUndpWlBoRjNrM25HeHZ6eGJnaE5iTTd3TlZCTzk1Z2Zqc0YwbWhidjhwUW90OGF5UlotWnNua1g4UWxsTWZ4TnY4ZFI0VW00Z1ByYVM3Unhlam9oWWpLSVVwV0VqMktucjBz?oc=5",
-   "time": "2026-12-26T14:24:00+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T19:03:12.910313+00:00"
-  },
-  {
-   "id": "tg:presstv/220537",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🔴 Iraqi citizens gather outside the Iranian Embassy in Baghdad to condemn US drone attack on Iranian citizens in southern Iraq that took place a few days ago.\n\n@PressTV",
-   "url": "https://t.me/presstv/220537",
-   "time": "2026-12-26T14:20:12+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T14:28:39.199398+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/373168",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "دفتر فرمانده کل نیروهای مسلح عراق اعلام کرد به تمامی واحدهای نظامی و امنیتی این کشور دستور داده شده است سطح آماده‌باش و آمادگی رزمی خود را به بالاترین حد افزایش دهند و برای تامین امنیت شهروندان در سراسر عراق تدابیر پیشگیرانه اتخاذ کنند.\n\nاین دفتر شنبه پنجم دی در بیانیه‌ای که سعد معن، از مقام‌های رسانه‌ای امنیتی عراق، در شبکه ایکس منتشر کرد، اعلام کرد نیروهای نظامی و امنیتی تحولات سراسر کشور را به‌دقت زیر نظر دارند.\n\nبر اساس این بیانیه، به تمامی نهادهای امنیتی دستور داده شده است با افزایش فعالیت‌های اطلاعاتی و میدانی، تحرکات مشکوکی را که ممکن است امنیت شهروندان یا زیرساخت‌های حیاتی را تهدید کنن",
-   "url": "https://t.me/IranintlTV/373168",
-   "time": "2026-12-26T14:19:27+00:00",
-   "keywords": [
-    "آماده‌باش"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-26T14:28:39.199398+00:00"
-  },
-  {
-   "id": "tg:presstv/220536",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🇮🇷 Iran’s Ali Yazdani and his Serbian partner won the doubles title at the Antalya leg of the ITF World Tennis Tour, defeating another Serbian pair in the final.\n\n@PressTV",
-   "url": "https://t.me/presstv/220536",
-   "time": "2026-12-26T14:15:14+00:00",
-   "keywords": [],
-   "emojis": [
-    "🇮🇷"
-   ],
-   "alert": true,
-   "collected": "2026-12-26T14:28:39.199398+00:00"
-  },
-  {
-   "id": "tg:presstv/220535",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🇮🇷  Amirhossein Zare named the most dominant freestyle wrestler of 2026\n\n@PressTV",
-   "url": "https://t.me/presstv/220535",
-   "time": "2026-12-26T14:05:14+00:00",
-   "keywords": [],
-   "emojis": [
-    "🇮🇷"
-   ],
-   "alert": true,
-   "collected": "2026-12-26T14:28:39.199398+00:00"
   }
  ]
 }
