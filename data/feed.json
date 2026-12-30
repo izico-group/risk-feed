@@ -1,7 +1,1159 @@
 {
- "updated": "2026-12-29T22:08:27.232751+00:00",
- "aircraft": [],
+ "updated": "2026-12-30T02:41:45.305352+00:00",
+ "aircraft": [
+  {
+   "hex": "8940d9",
+   "cs": "BAH700",
+   "type": "GA7C",
+   "lat": 37.459701,
+   "lon": 35.982374,
+   "alt": 43000,
+   "time": "2026-12-30T02:42:05+00:00"
+  },
+  {
+   "hex": "000001",
+   "cs": "ZABEEL03",
+   "type": null,
+   "lat": 24.793977,
+   "lon": 55.14506,
+   "alt": 23000,
+   "time": "2026-12-30T02:42:05+00:00"
+  }
+ ],
  "items": [
+  {
+   "id": "rss:https://www.bbc.co.uk/persian/live/c98rrk41mmp4t?at_medium=RSS&at_campaign=rss",
+   "kind": "rss",
+   "src": "feeds.bbci.co.uk",
+   "text": "ایران به کره جنوبی برای حضور نظامی در تنگه هرمز هشدار داد — اسماعیل بقائی، سخنگوی وزارت خارجه ایران، تصمیم کره جنوبی برای گسترش محدوده عملیاتی یگان «چونگ‌هه» به تنگه هرمز را غیرمسئولانه و غیرقابل توجیه خوانده و نسبت به عواقب آن هشدار داده است. در جلسه اضطراری شورای امنیت در مورد حمله آمریکا به کوبا، چین، روسیه و سازمان ملل متحد این حمله را محکوم کردند. دبیرک",
+   "url": "https://www.bbc.co.uk/persian/live/c98rrk41mmp4t?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-30T02:41:45.305352+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221078",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Yemen stages retaliatory strikes against 4 Saudi targets, brings operations at Abha airport to halt\n\nYemen's Armed Forces have announced carrying out four retaliatory military operations against targets in Saudi Arabia, featuring strikes against two energy storage facilities, an Aramco pumping station, and Abha International Airport, where air traffic was brought to a halt as a result.\n\n@PressTV",
+   "url": "https://t.me/presstv/221078",
+   "time": "2026-12-30T02:40:05+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373684",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "خبرگزاری دولتی لبنان گزارش داد هواداران حزب‌الله، گروه مورد حمایت جمهوری اسلامی، شامگاه سه‌شنبه هشتم دی با آتش زدن لاستیک‌ها، پل رینگ در مرکز بیروت را مسدود کردند.\n\nرسانه‌های لبنانی همچنین از مسدود شدن خیابان‌های سلیم سلام و بشاره الخوری در پایتخت خبر دادند.\n\nاعتراض‌های هواداران حزب‌الله از دهم آذر، در پی تصمیم دولت لبنان برای ارجاع پرونده کامیون حامل مواد منفجره متعلق به این گروه به شورای قضایی، آغاز شده است.\n\nاین اعتراض‌ها هم‌زمان با تشدید اختلاف‌ها میان حزب‌الله و دولت لبنان بر سر ممنوعیت فعالیت‌های نظامی و امنیتی این گروه و تلاش دولت برای انحصار سلاح در دست نیروهای رسمی ادامه دارد.\nhttps:/",
+   "url": "https://t.me/IranintlTV/373684",
+   "time": "2026-12-30T02:34:50+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221077",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "US Senator-elect Abdul El-Sayed condemned the detention of American citizen Hatem Mohtaseb by Israeli authorities, questioning Washington’s failure to protect its citizens despite billions in aid and weapons provided to Israel. He called for Mohtaseb’s safe return and the release of other detained Americans.\n\n@PressTV",
+   "url": "https://t.me/presstv/221077",
+   "time": "2026-12-30T02:31:48+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports — Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+   "time": "2026-12-30T02:30:36+00:00",
+   "keywords": [
+    "attack",
+    "missile"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:farsna/482939",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🎥 صبح‌ها قبل از خروج از خانه، این ۳ ذکر را بخوانید\n\n@Farsna",
+   "url": "https://t.me/farsna/482939",
+   "time": "2026-12-30T02:27:53+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298985",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻به گفته یک اسقف اعظم محلی و یک نهاد خیریه کاتولیک، ۳۴ مرد مسیحی که از کلیسایی در شمال موزامبیک ربوده شده بودند، سر بریده شده‌اند.\n\nسازمان خیریه «کمک به کلیسای نیازمند» اعلام کرد ۵۰ مرد در روز ۲۰ دسامبر از کلیسایی در استان نیاسا ربوده شدند و سرنوشت ۱۶ نفر دیگر همچنان نامعلوم است.\n\nاستان نیاسا در شمال موزامبیک طی سال‌های اخیر با افزایش خشونت گروه‌های اسلام‌گرای مسلح که با گروه موسوم به دولت اسلامی بیعت کرده‌اند، روبه‌رو بوده است.\n\nبه گزارش سازمان خیریه «کمک به کلیسای نیازمند»، در طول ۹ سالی که از آغاز خشونت‌ها در شمال موزامبیک می‌گذرد، حدود ۶ هزار و ۶۰۰ نفر کشته و بیش از یک میلیون نفر آواره شده",
+   "url": "https://t.me/bbcpersian/298985",
+   "time": "2026-12-30T02:20:08+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221076",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "In Pictures: Tehran rally expresses support for Hezbollah  🔹 People gathered at Enghelab Square in Tehran on Monday evening for a rally in support of Lebanon’s resistance movement Hezbollah, featuring a symbolic reenactment of ongoing protests against the…",
+   "url": "https://t.me/presstv/221076",
+   "time": "2026-12-30T02:20:04+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Nigerian presidential candidate pledges to restore fuel subsidies — Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+   "time": "2026-12-30T02:19:40+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221075",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "⚠️ Israel joins UNICEF’s 2027 Executive Board, pledging expertise in child mental health after killing over 21,000 children and injuring 44,500 in Gaza, according to UNICEF.  @PressTV",
+   "url": "https://t.me/presstv/221075",
+   "time": "2026-12-30T02:10:06+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2VSdlJIbkNDd0tDQjVETUludkdOZUk0R0xzRDBIY1l0SEs0UmRyMERoVlNXeWtQN3U2QlZPZjRpRFIwOUlOTElXOWlhRVk1Qzd1VjF2MnJNN3Rwd25sSzJDa1J5OEFmU0laUnBpNG42YXNIdHgwWFdQQ0F4V2lfbU9DcUdWbzVVeGtNMTcwcC1TVVRNR1VMd2dDaFl6eFBBWVAxZ1JhajZzbGViSUF6OWZfbFdKYTBTLU01cDZOVmNELUdzVjdv?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says - www.wfiwradio.com — US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says  www.wfiwradio.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2VSdlJIbkNDd0tDQjVETUludkdOZUk0R0xzRDBIY1l0SEs0UmRyMERoVlNXeWtQN3U2QlZPZjRpRFIwOUlOTElXOWlhRVk1Qzd1VjF2MnJNN3Rwd25sSzJDa1J5OEFmU0laUnBpNG42YXNIdHgwWFdQQ0F4V2lfbU9DcUdWbzVVeGtNMTcwcC1TVVRNR1VMd2dDaFl6eFBBWVAxZ1JhajZzbGViSUF6OWZfbFdKYTBTLU01cDZOVmNELUdzVjdv?oc=5",
+   "time": "2026-12-30T02:05:07+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221073",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Russia and China slam the US attacks on Cuba and raise concerns over their implications for international law.  @PressTV",
+   "url": "https://t.me/presstv/221073",
+   "time": "2026-12-30T02:00:08+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221072",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "\"The truth is that the defense of Cuba's sovereignty today is the defense of the sovereignty of all peoples. And that is what we are defending.\"  Mexican President Claudia Sheinbaum after speaking with President Miguel Díaz-Canel.  @PressTV",
+   "url": "https://t.me/presstv/221072",
+   "time": "2026-12-30T01:59:15+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373683",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "مارکو روبیو، وزیر خارجه آمریکا، گفت واشینگتن خواهان سلطه بر کوبا نیست و تنها می‌خواهد شهروندان این کشور حق انتخاب رهبران خود را داشته باشند.\n روبیو سه‌شنبه شب به وقت محلی، در نشست رهبران «سپر قاره آمریکا» در مارالاگو گفت: «شاید رهبرانی را انتخاب کنند که همیشه با ما کنار نیایند، اما دست‌کم مردم حق اظهارنظر خواهند داشت.»\n\nروبیو از مشخص کردن اینکه آمریکا با چه کسانی در کوبا در تماس است خودداری کرد، اما جریان داشتن گفت‌وگوها را نیز رد نکرد. او گفت «این یک ابتکار مهم دیپلماتیک است.»\nhttps://iranintl.com/202612305790",
+   "url": "https://t.me/IranintlTV/373683",
+   "time": "2026-12-30T01:55:50+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373682",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "دونالد ترامپ، رییس‌جمهوری آمریکا، سه‌شنبه شب به وقت محلی، در نشست رهبران «سپر قاره آمریکا» در مارالاگو گفت مارکو روبیو، وزیر خارجه آمریکا، «هر روز و هر ساعت» با مقام‌های کوبایی در تماس است تا شروط واشینگتن را به آنها اعلام کند.\n\nترامپ افزود صبر آمریکا در برابر آنچه «دیکتاتوری» کوبا خواند، نامحدود نیست. او همچنین گفت در حمله آمریکا به کوبا کسی کشته نشده است.\n\nترامپ بار دیگر تاکید کرد کوبا تهدیدی برای آمریکا بوده است. او اذعان کرد برخی از تسلیحاتی که در حمله روز دوشنبه هدف قرار گرفتند، از «فناوری قدیمی‌تر» برخوردار بودند، اما همچنان «بسیار قدرتمند» هستند.\n\nترامپ گفت آمریکا در حال بررسی این موضوع",
+   "url": "https://t.me/IranintlTV/373682",
+   "time": "2026-12-30T01:50:37+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221071",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Iran FM says embassies mobilized to boost oil exports \n\nIran has mobilized its embassies abroad to help increase oil and petroleum product exports,⁯ Foreign Minister Abbas Araghchi said, adding that specialist personnel from the Oil Ministry will be deployed in diplomatic missions.\n\n@PressTV",
+   "url": "https://t.me/presstv/221071",
+   "time": "2026-12-30T01:45:04+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMieEFVX3lxTE1VT01oRUhfTk5ybHV3Tm14WTFmVXNpSGsyXzBnckpkYndDX3ZMZ0JZb20tNVVOYWNjS1VHbjRnWnE2VGJjZE9Zd2ZyX19nejBMMWpkY1duclZ5YnpPV0pPZzl1VDVJZHVzSnpWRlNUNS1HaXJUck5Jaw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran Update: December 29, 2026 - Critical Threats — Iran Update: December 29, 2026  Critical Threats",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VT01oRUhfTk5ybHV3Tm14WTFmVXNpSGsyXzBnckpkYndDX3ZMZ0JZb20tNVVOYWNjS1VHbjRnWnE2VGJjZE9Zd2ZyX19nejBMMWpkY1duclZ5YnpPV0pPZzl1VDVJZHVzSnpWRlNUNS1HaXJUck5Jaw?oc=5",
+   "time": "2026-12-30T01:37:41+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:farsna/482938",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "نسخهٔ آزادی ترامپ برای کوبا  🔹 رئیس‌جمهور آمریکا: ما خواهان دیدن یک کوبای آزاد هستیم. معتقدم که این امر محقق خواهد شد و امیدواریم که به‌زودی رخ دهد. @Farsna",
+   "url": "https://t.me/farsna/482938",
+   "time": "2026-12-30T01:32:26+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMitAFBVV95cUxPb2YxU0lBV0JYT18ydUlWdHoyX0hNZEpXRmg3bUgwT2haT3Rib3RHV1RUZUM2SjhlQUowazhjZlY1NXFQQzlZQVJMSUQtYVNtTnFGUjhQRHVhZmQ0UW1KaTlFemZReHJQOUkzR1BIU2V2d2NlUnZDLUJzbC1zWFNRMEZBNjh3SVM0enA5c2x1YXpGSW5MdnpzenV6OXFZM1ZjUy1sbVRyUHVqRXBwVHdwTEV0Ul_SAboBQVVfeXFMTVFUM09mYTQ5ZkpqWEphVXI0eTRpNEhLTVhTVUgzU19ZOElPaGtBcjBRZWtQSG5SblhScTBaZElzdmJBdnJZLU43QXR5UVZWZlEzUGtabzVtdzJFZTJMLUlZSnJaZGV2Q254SjNMSXR4SHhGNEtIUU5MQjVkM3F2QlFGR29FNFRkMXVxN0VJcTgyU0d3bHJ4QjJqVWRhYUxJenowcG5SVXAyWThlQURXdHBZQUJROE1aRXdB?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says - Fox News — US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says  Fox News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb2YxU0lBV0JYT18ydUlWdHoyX0hNZEpXRmg3bUgwT2haT3Rib3RHV1RUZUM2SjhlQUowazhjZlY1NXFQQzlZQVJMSUQtYVNtTnFGUjhQRHVhZmQ0UW1KaTlFemZReHJQOUkzR1BIU2V2d2NlUnZDLUJzbC1zWFNRMEZBNjh3SVM0enA5c2x1YXpGSW5MdnpzenV6OXFZM1ZjUy1sbVRyUHVqRXBwVHdwTEV0Ul_SAboBQVVfeXFMTVFUM09mYTQ5ZkpqWEphVXI0eTRpNEhLTVhTVUgzU19ZOElPaGtBcjBRZWtQSG5SblhScTBaZElzdmJBdnJZLU43QXR5UVZWZlEzUGtabzVtdzJFZTJMLUlZSnJaZGV2Q254SjNMSXR4SHhGNEtIUU5MQjVkM3F2QlFGR29FNFRkMXVxN0VJcTgyU0d3bHJ4QjJqVWRhYUxJenowcG5SVXAyWThlQURXdHBZQUJROE1aRXdB?oc=5",
+   "time": "2026-12-30T01:32:20+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:farsna/482937",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🖼️ روزت را با دعای ماه رجب آغاز کن\n\n@Farsna",
+   "url": "https://t.me/farsna/482937",
+   "time": "2026-12-30T01:31:20+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221070",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Majority of Americans oppose US attacks on Cuba: Poll   A new poll has shown that Americans are largely opposed to the US air strikes on Cuba,‍ with almost twice as many respondents rejecting the strikes as supporting them.⁢  @PressTV",
+   "url": "https://t.me/presstv/221070",
+   "time": "2026-12-30T01:29:01+00:00",
+   "keywords": [
+    "strike",
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373681",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "کتائب حزب‌الله عراق، گروه نیابتی جمهوری اسلامی، روز چهارشنبه در بیانیه‌ای اعلام کرد که همچنان به توافق ماه سپتامبر با دولت عراق درباره سامان‌دهی سلاح گروه‌های مسلح پایبند است.\n\nخبرگزاری رویترز اشاره کرد که این موضع می‌تواند نشانه‌ای از کاهش احتمالی تنش‌ها در عراق باشد. پیش‌تر دولت عراق در پی تهدیدهای این گروه، نیروهای امنیتی خود را در وضعیت آماده‌باش کامل قرار داده بود.\n\nدر این ارتباط، علی الزیدی، نخست‌وزیر عراق، از کتائب حزب‌الله و دیگر گروه‌های شبه‌نظامی خواست سلاح‌های خود را تحویل دهند و منحل شوند.\n\nکتائب حزب‌الله اعلام کرد دیدار الزیدی با ابوحسین الحمیداوی، دبیرکل این گروه، تلاش‌ها برای ای",
+   "url": "https://t.me/IranintlTV/373681",
+   "time": "2026-12-30T01:20:58+00:00",
+   "keywords": [
+    "آماده‌باش"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298984",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻آتشفشان کیلاویا در جزیره بزرگ هاوایی، روز دوشنبه ۲۸ دسامبر، برای پنجاه‌ونهمین بار از سال ۲۰۲۴ فوران کرد و فواره‌های گدازه را تا ارتفاع ۱۹۸ متری (۶۵۰ فوتی) به هوا پرتاب کرد.\n\nبه گزارش مرکز زمین‌شناسی آمریکا، این فوران با وجود آنکه از نظر ارتفاع فواره‌های گدازه رکوردشکن نبود، رکورد تازه‌ای از نظر بیشترین نرخ خروج گدازه را به ثبت رساند.\n\nمرکز زمین‌شناسی آمریکا نرخ خروج گدازه در این فوران را نزدیک به یک‌هزار و ۶۰۰ متر مکعب در ثانیه برآورد کرده است.\n\nبر اساس اعلام رصدخانه آتشفشان هاوایی، فوران پیوسته گدازه‌ها از ساعت ۶:۱۵ صبح به وقت محلی آغاز شد و حدود دو ساعت ادامه داشت.\n\nآتشفشان کیلاویا از سال ۲",
+   "url": "https://t.me/bbcpersian/298984",
+   "time": "2026-12-30T01:19:27+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221069",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Iranian Foreign Ministry spokesman Esmaeil Baghaei reacted to Seoul’s decision to extend the operational area of its Cheonghae naval unit toward the Strait of Hormuz in a post on X, warning that the move amounted to involvement in the US-instigated conflict…",
+   "url": "https://t.me/presstv/221069",
+   "time": "2026-12-30T01:15:04+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221068",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Hundreds gathered outside the US Embassy in Copenhagen, Denmark, to show solidarity with Cuba following the US airstrikes on Havana.  Protesters condemned decades of US military aggression and intervention in countries including Libya, Palestine, Iraq, Afghanistan…",
+   "url": "https://t.me/presstv/221068",
+   "time": "2026-12-30T01:14:30+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro — The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+   "time": "2026-12-30T01:13:25+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeF9YSktFZ09YRWUxV19yamcwVjZzaGN4R3lNM01KT0hyRzNfR3ZsZ0pkMV9CLUVTTHhqVWoxclBNNGJ6Sndfc29nNnEwU25mRVRHSmt5cDE0UWpCaFdTajVURWJtTVp4dUZxODBwTUItT3lUQXV1UjlzbWRrcnBjNU1GMDNLZWZXNlFZWmVkVHlrZlFUQUpPdlVXU003M0lZN2ZpczZTcms?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "To Topple Iran’s Regime, America and Israel Must Put Boots on the Ground - Middle East Forum — To Topple Iran’s Regime, America and Israel Must Put Boots on the Ground  Middle East Forum",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeF9YSktFZ09YRWUxV19yamcwVjZzaGN4R3lNM01KT0hyRzNfR3ZsZ0pkMV9CLUVTTHhqVWoxclBNNGJ6Sndfc29nNnEwU25mRVRHSmt5cDE0UWpCaFdTajVURWJtTVp4dUZxODBwTUItT3lUQXV1UjlzbWRrcnBjNU1GMDNLZWZXNlFZWmVkVHlrZlFUQUpPdlVXU003M0lZN2ZpczZTcms?oc=5",
+   "time": "2026-12-30T01:03:06+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373680",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "🔻آنتونی جاشوا، قهرمان بوکس سنگین‌وزن جهان، در مراسم نخستین سالگرد درگذشت سینا قائمی، در گفت‌وگو اختصاصی با علی رشید از ایران‌اینترنشنال، از رابطه برادرانه‌اش با این مربی و دوست ایرانی و نقش مهم او در موفقیت‌های حرفه‌ای خود گفت.\n\n🔹جاشوا با اشاره به شخصیت و نظم و انضباط سینا گفت: «ما با هم بزرگ شدیم. سینا برای من حکم یک فرمانده، یک ژنرال را داشت. او همان کسی بود که در زندگی به او نیاز داشتم.»\n\n🔹این مراسم روز یکشنبه، ۶ دی‌ماه، با حضور خانواده و دوستان سینا قائمی در لندن برگزار شد.\n\nنسخه کامل گفتگو \n\n@iranintltvsport",
+   "url": "https://t.me/IranintlTV/373680",
+   "time": "2026-12-30T01:01:05+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221066",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "▶️ Iran’s UN envoy, Gholamhossein Darzi, strongly condemned US military aggression against Cuba, describing it as a flagrant breach of the UN Charter and international law.  @PressTV",
+   "url": "https://t.me/presstv/221066",
+   "time": "2026-12-30T01:00:41+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14873",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "Shin  @hey_itsmyturn\n\nJet activity over Baghdad\n(Air force drills are  expected to take place today though)\n\nترجمه خودکار فارسی\n\nفعالیت جنگنده‌ها بر فراز بغداد\n(البته قرار است امروز رزمایش‌های نیروی هوایی برگزار شود)\n\n𝕏  ·  @shin_persian",
+   "url": "https://t.me/shin_persian/14873",
+   "time": "2026-12-30T00:59:32+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Muslims in German town to lose prayer space after AfD resolution — Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+   "time": "2026-12-30T00:56:56+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298980",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻نخست‌وزیر عراق با دبیرکل کتائب حزب‌الله دیدار کرد\n\nکتائب حزب‌الله عراق از دیدار ابوحسین حمیداوی، دبیرکل این گروه، با علی زیدی، نخست‌وزیر عراق خبر داده است.\n\nاین گروه در اطلاعیه خود نوشته که دیدار دبیرکل کتائب حزب‌الله و آقای زیدی «نتایج مثبتی» به همراه داشته است.\n\nاین دیدار در حالی صورت می‌گیرد که آقای زیدی در تلاش است تا با کنترل گروه‌های مسلح، از جمله کتائب حزب‌الله، اقتدار یک دولت مرکزی را در عراق تثبیت کند.\n\nhttps://bbc.in/49ON4X7\n@BBCPersian",
+   "url": "https://t.me/bbcpersian/298980",
+   "time": "2026-12-30T00:56:52+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373679",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "اسکات بسنت، وزیر خزانه‌داری آمریکا، سه‌شنبه هشتم دی اعلام کرد اعضای سپاه پاسداران، خانواده‌ها و افراد مرتبط با این نهاد که برای گذراندن تعطیلات به پوکت تایلند سفر کرده بودند، در پی همکاری واشینگتن با مقام‌های تایلند برای توقف پروازهایشان، سرگردان شدند.\n\nبسنت افزود: «در حالی که هم‌وطنانشان از فجایع اقتصادی ناشی از عملکرد سپاه پاسداران رنج می‌برند، صدها نفر برای گذراندن تعطیلات به سفر رفتند.» او هشدار داد هر ایرانی که به خارج از کشور سفر می‌کند، باید انتظار مواجهه با چنین وضعیتی را داشته باشد.\n\nوزیر خزانه‌داری آمریکا گفت سپاه پاسداران از هواپیماهای مسافربری به‌عنوان پوشش تجاری برای انتقال تسلیحا",
+   "url": "https://t.me/IranintlTV/373679",
+   "time": "2026-12-30T00:48:14+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298979",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻پوشش زنده...\n\nاز این که به پوشش زنده وبسایت فارسی بی‌بی‌سی در روز پنجشنبه ۹ دی ماه پیوسته‌اید، سپاسگزاریم.\n\nhttps://bbc.in/49ON4X7\n@BBCPersian",
+   "url": "https://t.me/bbcpersian/298979",
+   "time": "2026-12-30T00:46:53+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy — As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+   "time": "2026-12-30T00:45:12+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiogFBVV95cUxQblFOZ05Td04yeTJuM2htWWxTSzRIV2xQb0R4dFJNSGEwR2R0NE5meS13djBBWTdISnZTTnVDUFQ2TXRlUGc2VXFJY1BkNWUzQk5fNEVuYjBmVXNWQzNwdGJPNGlfRVJ2YkhPbE43TU5PNzE5ajdDajBHZHdCeS1RZUJxS1F0eGtUSVpaTXp2SUw0aG9ITlZCTkJXcjlfamZrX2c?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Trump considers joint military operation with Israel against Iran - جريدة القدس — Trump considers joint military operation with Israel against Iran  جريدة القدس",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQblFOZ05Td04yeTJuM2htWWxTSzRIV2xQb0R4dFJNSGEwR2R0NE5meS13djBBWTdISnZTTnVDUFQ2TXRlUGc2VXFJY1BkNWUzQk5fNEVuYjBmVXNWQzNwdGJPNGlfRVJ2YkhPbE43TU5PNzE5ajdDajBHZHdCeS1RZUJxS1F0eGtUSVpaTXp2SUw0aG9ITlZCTkJXcjlfamZrX2c?oc=5",
+   "time": "2026-12-30T00:45:02+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221065",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "‘Ready to fight until victory’: Cuba vows defiance as Russia, China condemn US attack   Cuba, Russia and China have strongly condemned the US military attack on Cuba as a violation of international law, with Havana vowing to defend its sovereignty and territorial…",
+   "url": "https://t.me/presstv/221065",
+   "time": "2026-12-30T00:45:00+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221064",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Majority of Americans oppose US attacks on Cuba: Poll   A new poll has shown that Americans are largely opposed to the US air strikes on Cuba,‍ with almost twice as many respondents rejecting the strikes as supporting them.⁢  @PressTV",
+   "url": "https://t.me/presstv/221064",
+   "time": "2026-12-30T00:44:02+00:00",
+   "keywords": [
+    "strike",
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:farsna/482936",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "نسخهٔ آزادی ترامپ برای کوبا\n\n🔹 رئیس‌جمهور آمریکا: ما خواهان دیدن یک کوبای آزاد هستیم. معتقدم که این امر محقق خواهد شد و امیدواریم که به‌زودی رخ دهد.\n@Farsna",
+   "url": "https://t.me/farsna/482936",
+   "time": "2026-12-30T00:41:05+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221063",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "Russia and China slam the US attacks on Cuba and raise concerns over their implications for international law.  @PressTV",
+   "url": "https://t.me/presstv/221063",
+   "time": "2026-12-30T00:40:08+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:farsna/482935",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "رئیس‌جمهور آرژانتین: حمایت کامل خود را از عملیات نظامی ترامپ در کوبا اعلام می‌کنم.\n\n@Farsna",
+   "url": "https://t.me/farsna/482935",
+   "time": "2026-12-30T00:36:33+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373678",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "«مرد تانکی تهران» که بود؟\n\n«مرد تانکی تهران» فردی ناشناس است که در بحبوحهٔ خیزش ۱۴۰۴ ایران، در میانهٔ خیابان جمهوری تهران، روبه‌روی پاساژ علاءالدین، سرش را پایین انداخت، کاپشنش را روی سرش کشید و در برابر شمار زیادی از موتورسواران یگان ویژه نشست.\n\nتصویر او بارها در شبکه‌های اجتماعی بازنشر شد و به‌سرعت به یکی از نمادهای این خیزش بدل شد.\n\nاین حرکت او برای بسیاری یادآور تصویر مشهور «مرد تانکی» در جریان اعتراضات میدان تیان‌آن‌من چین بود.\n\nکامبیز حسینی در «برنامه» به ماجرای «مرد تانکی تهران» می‌پردازد.\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\n\n\nتم",
+   "url": "https://t.me/IranintlTV/373678",
+   "time": "2026-12-30T00:30:54+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiW0FVX3lxTE5URHZjd2J5Wk85MmZwWFc1dndMdlhGQ0R1cEF1QVFkc2dwRGZfYkFMenAycy1BTUhNbldFSWl5ZnJlcjdmSHIwWDRqZWdiNTJxOE5oaTBnRzdDaFU?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "המודיעין הישראלי שקיבל טראמפ לפני התקיפה בקובה: \"מאר-א-לאגו על הכוונת\" | דיווח - Ynet — המודיעין הישראלי שקיבל טראמפ לפני התקיפה בקובה: \"מאר-א-לאגו על הכוונת\" | דיווח  Ynet",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5URHZjd2J5Wk85MmZwWFc1dndMdlhGQ0R1cEF1QVFkc2dwRGZfYkFMenAycy1BTUhNbldFSWl5ZnJlcjdmSHIwWDRqZWdiNTJxOE5oaTBnRzdDaFU?oc=5",
+   "time": "2026-12-30T00:29:43+00:00",
+   "keywords": [
+    "תקיפה"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:presstv/221062",
+   "kind": "tg",
+   "src": "presstv",
+   "text": "US senator renews calls for accountability over killings of nine American citizens in West Bank  🔹 Van Hollen renews calls for accountability over the killings of nine American citizens by Israeli settlers or security forces in the occupied West Bank since…",
+   "url": "https://t.me/presstv/221062",
+   "time": "2026-12-30T00:29:01+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:farsna/482934",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "‌ خبرگزاری رسمی عراق: تمام گروه‌های عراقی در الحشدالشعبی ادغام خواهند شد  🔹خبرگزاری رسمی عراق به‌نقل از یک منبع بلندپایه گزارش داد که براساس تفاهم‌های جدید، تمامی گروه‌های مقاومت در سازمان الحشدالشعبی ادغام و ارتباط تشکیلاتی آن‌ها با گروه‌های مادر قطع خواهد…",
+   "url": "https://t.me/farsna/482934",
+   "time": "2026-12-30T00:15:16+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373677",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "🎧نسخه صوتی اخبار شبانگاهی | سه‌شنبه ۸ دی\n@iranintlTV",
+   "url": "https://t.me/IranintlTV/373677",
+   "time": "2026-12-30T00:13:40+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298978",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻پایان پوشش زنده...\n\nبا ورود به بامداد چهارشنبه در لندن، پوشش زنده خبری ما هم در اینجا متوقف و به صفحه جدید ویژه روز نهم دی (چهارشنبه ۳۰ دسامبر) منتقل می‌شود.\n\nاز همراهی شما سپاسگزاریم.\n\n\nhttps://bbc.in/4k3Uj3u\n@BBCPersian",
+   "url": "https://t.me/bbcpersian/298978",
+   "time": "2026-12-30T00:11:05+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298977",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻سازمان عملیات تجارت دریایی بریتانیا درباره حمله به یک نفتکش در تنگه هرمز\n\nسازمان عملیات تجارت دریایی بریتانیا عصر سه‌شنبه، ۲۹ دسامبر/هشتم دی اعلام کرد یک نفتکش هنگام عبور به سمت داخل تنگه هرمز، هدف پرتابه‌ای ناشناس قرار گرفته است.\n\nاین دومین سانحه دریایی است که این سازمان در روز سه‌شنبه ثبت و گزارش کرده است.\n\nسانحه نخست مربوط به یک نفتکش در فاصله ۴۲ مایل دریایی جنوب منطقه فاو عراق بود که سازمان عملیات تجارت دریایی گزارش کرده از انفجار پرتابه‌ای ناشناس در نزدیکی سمت راست کشتی آسیب دیده است.\n\nhttps://bbc.in/4k3Uj3u\n@BBCPersian",
+   "url": "https://t.me/bbcpersian/298977",
+   "time": "2026-12-30T00:10:20+00:00",
+   "keywords": [
+    "حمله",
+    "انفجار"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298976",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد\n\nآمریکا پس از مواجهه با انتقادات شدید قدرت‌های جهانی در سازمان ملل متحد که از این کشور خواستند از حملات بیشتر علیه کوبا خودداری کند، اصرار کرد که کوبا یک «تهدید نظامی تهاجمی رو به رشد» محسوب می‌شود.\n\nhttps://bbc.in/4BaWf07\n@BBCPersian",
+   "url": "https://t.me/bbcpersian/298976",
+   "time": "2026-12-30T00:05:40+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:farsna/482933",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🎥 از فرصت این ماه استفاده کنید\n\n🎙رهبر شهید\n@FarsMaaref 💠",
+   "url": "https://t.me/farsna/482933",
+   "time": "2026-12-30T00:04:45+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border — Border residents weigh security concerns against family ties and livelihoods.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+   "time": "2026-12-30T00:01:08+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Iran war live: Trump says US ‘not fighting very much, just hanging around’ — US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+   "time": "2026-12-30T00:00:00+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373676",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "کامبیز حسینی در مخالفت با مصادرهٔ سیاسی کشته‌شدگان دی‌ماه، از معنای «جاویدنام» می‌گوید و از مسئولیتی که این واژه بر دوش ما می‌گذارد.\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\n\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\nhttps://youtu.be/YLMtIJ4-PNs\n@iranintltv",
+   "url": "https://t.me/IranintlTV/373676",
+   "time": "2026-12-29T23:58:52+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Astronauts complete spacewalk to repair ISS cooling system — NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+   "time": "2026-12-29T23:58:34+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMib0FVX3lxTE9faVBXaFFKUXhyRnR6T2NtZEJIaXFXcEpFZFZTWE4wOEpvWjJFQkctZ0FxX21RaUFaNTU0ak5tUkhsWFpQUWFIZWdVRW5lYzc5amp5c290ZFFucHV5cV96dDlsY2VBV3ZLM0ZoUFc5cw?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Another strike on Iran could be a military success and a strategic failure - Ynetnews — Another strike on Iran could be a military success and a strategic failure  Ynetnews",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9faVBXaFFKUXhyRnR6T2NtZEJIaXFXcEpFZFZTWE4wOEpvWjJFQkctZ0FxX21RaUFaNTU0ak5tUkhsWFpQUWFIZWdVRW5lYzc5amp5c290ZFFucHV5cV96dDlsY2VBV3ZLM0ZoUFc5cw?oc=5",
+   "time": "2026-12-29T23:57:55+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Manchester City draw at Everton to stumble in Premier League title race — Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+   "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+   "time": "2026-12-29T23:52:07+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373675",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "مسعود از کرج: «دخترم رو کشتن، هر روز هم زنگ می‌زنن و تهدیدمون می‌کنن که سالگرد نگیرید»\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\n\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\nhttps://youtu.be/YLMtIJ4-PNs\n@iranintltv",
+   "url": "https://t.me/IranintlTV/373675",
+   "time": "2026-12-29T23:50:43+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373674",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "غزال از قصر شیرین: «یکی از اقوام ما رو کشتن و مجبورمون کردن سکوت کنیم»\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\n\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\nhttps://youtu.be/YLMtIJ4-PNs\n@iranintltv",
+   "url": "https://t.me/IranintlTV/373674",
+   "time": "2026-12-29T23:48:22+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMisgFBVV95cUxQdXRNODJUbThaUXVRSEs1RXl6b1NBbHp2UWxUbFd5eU9OakRRNGVMcnV1MjdlSnZXNTBnYlFNMExuaGxyS3QxMEhTcnhheEMzdm9yaUJ2VjZDTDVxTG9aWE9sY2JISU4zUkpaY1JDLWVpNzQ5MXBmZzhkeThsdEFLNjd5T1pRV1JnaXotbmp1dDZoU0JtWEJHNlh2QXRLYVBzc2VDTkpUV1ZBR2dVRG5rdkdR0gG3AUFVX3lxTE1mQS0tUmlSZlY3SXVJc0NqWktJMVFpX1NtS0Nfd2ItTXB5UDBDdWVQZXgtU2xKUWJETnVPRWZXeHNQSGRKUGlLeUN3cXFlcTl0Yk80TE54UDVzMUZUbi1uOHFjaG1OdndLck1CMDduMnhmODZEWDdMZWtRRXRhYzhScGcxb0c3aUx3a2ZVbWNHWkpvY0p5aVpsZDV1S2ZtTk5xamdxTlZsTkJ6clJzWUJPVHhGUEFQOA?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Iran warns Seoul over expanding naval operations near Strait of Hormuz - Al Jazeera — Iran warns Seoul over expanding naval operations near Strait of Hormuz  Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdXRNODJUbThaUXVRSEs1RXl6b1NBbHp2UWxUbFd5eU9OakRRNGVMcnV1MjdlSnZXNTBnYlFNMExuaGxyS3QxMEhTcnhheEMzdm9yaUJ2VjZDTDVxTG9aWE9sY2JISU4zUkpaY1JDLWVpNzQ5MXBmZzhkeThsdEFLNjd5T1pRV1JnaXotbmp1dDZoU0JtWEJHNlh2QXRLYVBzc2VDTkpUV1ZBR2dVRG5rdkdR0gG3AUFVX3lxTE1mQS0tUmlSZlY3SXVJc0NqWktJMVFpX1NtS0Nfd2ItTXB5UDBDdWVQZXgtU2xKUWJETnVPRWZXeHNQSGRKUGlLeUN3cXFlcTl0Yk80TE54UDVzMUZUbi1uOHFjaG1OdndLck1CMDduMnhmODZEWDdMZWtRRXRhYzhScGcxb0c3aUx3a2ZVbWNHWkpvY0p5aVpsZDV1S2ZtTk5xamdxTlZsTkJ6clJzWUJPVHhGUEFQOA?oc=5",
+   "time": "2026-12-29T23:47:36+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:Alibk3/44279",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "كتائب حزب الله العراق:\n\n​إنّ سلاح المقاومة الإسلامية هو سلاح الشعب والحشد الذي كسر شوكة الغزاة وأرغمهم على الانكفاء، ولم يكن ذلك إلا ببركة دماء الشهداء الزكيّة التي سُكبت دفاعاً عن الدولة، وصوناً لعزة أبنائها.\n\n​إنّ الحكومة هي حكومتنا، والدولة دولتنا؛ فقد بُنيت على أكتافنا وفديناها بدمائنا، وسنبقى لأهلنا دروعاً حصينة تدفع عنهم الأعداء.\n\n​إنّ ما أثمر عنه لقاء اليوم الذي جمع السيد رئيس الوزراء بالحاج الأمين العام (أبو حسين الحميداوي) في مكتب الحاج المجاهد (أبو حسن العامري)، قد وأدَ رهان المتربصين بالعراق سوءاً، والمراهنين على تمزيق صفّه وإيقاظ الفتنة بين بنيه، وإنّ أيّ خطأ أو تباين في المواقف قد",
+   "url": "https://t.me/Alibk3/44279",
+   "time": "2026-12-29T23:44:53+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba? — Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+   "time": "2026-12-29T23:44:52+00:00",
+   "keywords": [
+    "strike",
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Iran warns Seoul over expanding naval operations near Strait of Hormuz — South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+   "time": "2026-12-29T23:42:03+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373673",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «سرنگونی جمهوری اسلامی به خواست اصلی اکثریت مردم ایران تبدیل شده و آنچه باقی مانده، مسئله زمان است؛ حکومتی که مشروعیت، مقبولیت و کارآمدی خود را از دست داده و تنها با تکیه بر سرکوب در قدرت مانده، روزبه‌روز ضعیف‌تر و مردم در برابر آن قدرتمندتر می‌شوند.»\n@iranintlTV",
+   "url": "https://t.me/IranintlTV/373673",
+   "time": "2026-12-29T23:38:53+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373672",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «مسدود شدن راه‌های تغییر مسالمت‌آمیز و تداوم سرکوب، شکاف میان مردم و جمهوری اسلامی را به نقطه‌ای رسانده که دیگر امکان مصالحه وجود ندارد؛ حکومتی که می‌خواهد با سرکوب در قدرت بماند، در برابر اکثریت مردمی قرار گرفته که خواهان سرنگونی هرچه سریع‌تر آن هستند.»\n@iranintlTV",
+   "url": "https://t.me/IranintlTV/373672",
+   "time": "2026-12-29T23:35:30+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373671",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "دوشنبه تهدید به حمله، سه‌شنبه سخن از نزدیکی به توافق؛ ترامپ واقعاً چه می‌خواهد؟\n\nبازی دوگانه ترامپ با جمهوری اسلامی؛ فشار برای توافق یا زمینه‌سازی برای حمله مجدد؟\n\nارزیابی مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال\n@iranintlTV",
+   "url": "https://t.me/IranintlTV/373671",
+   "time": "2026-12-29T23:32:56+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:IranintlTV/373670",
+   "kind": "tg",
+   "src": "iranintltv",
+   "text": "🎧نسخه صوتی سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟\n@iranintlTV",
+   "url": "https://t.me/IranintlTV/373670",
+   "time": "2026-12-29T23:25:39+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack — Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+   "time": "2026-12-29T23:24:49+00:00",
+   "keywords": [
+    "attack",
+    "missile"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:farsna/482932",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "هکرها کدهای نرم‌افزاری هوش مصنوعی را هم به سرقت بردند\n\n🔹شرکت گوگل اعلام کرد یک هکر موفق شده کدهای نرم‌افزاری ۲ مدل هوش مصنوعی جدید این شرکت، به نام‌های «جمنای ۴ هیدروژن» و «جمنای ۴ کربن» را سرقت کند. \n\n🔹این اتفاق در روزهای پنجشنبه و جمعه (۵ و ۶ دی ۱۴۰۵) رخ داده و به گفته کارشناسان، نخستین مورد سرقت افشاشده کدهای فناوری هوش مصنوعی از یک شرکت بزرگ در سیلیکون‌ولی محسوب می‌شود.\n\n🔹هکر با سواستفاده از یک ضعف امنیتی مرتبط با اطلاعات ورود یکی از کارکنان، توانسته به محیط آزمایشی ابری این شرکت دسترسی پیدا کند و کدهای مدل‌ها را به دست آورد.\n@Farsna - Link",
+   "url": "https://t.me/farsna/482932",
+   "time": "2026-12-29T23:18:18+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298975",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻حوثی‌ها می‌گویند به یک انبار نفت و گاز در جازان عربستان حمله کرده‌اند\n\nرسانه‌های وابسته به حوثی‌های یمن از حمله به یک انبار نفت و گاز در استان جازان عربستان خبر داده‌اند.\n\nاین در حالی است که ساعتی پیش، سازمان دفاع مدنی عربستان سعودی برای این استان که در جنوب غربی پادشاهی عربستان واقع شده، هشدار حمله هوایی صادر کرده بود.\n\nتا لحظه تنظیم این خبر، مقام‌های عربستان سعودی این حمله تا تایید یا تکذیب نکرده‌اند.\n\nhttps://bbc.in/4k3Uj3u\n@BBCPersian",
+   "url": "https://t.me/bbcpersian/298975",
+   "time": "2026-12-29T23:14:11+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiV0FVX3lxTE0ydUstdjFnMkxrUFJvRmdITkNHZVFmQ2NrMThTTExfWUdwanJNaU1QZlVSVnRHbWhNNDl4V3JycHN2T25faVd5bFFLNUM4a2JoZ0lwT1pfSQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "From Assad's chemical weapons experts to Iran: Hezbollah's emerging threat and Israel's red line - Ynetnews — From Assad's chemical weapons experts to Iran: Hezbollah's emerging threat and Israel's red line  Ynetnews",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0ydUstdjFnMkxrUFJvRmdITkNHZVFmQ2NrMThTTExfWUdwanJNaU1QZlVSVnRHbWhNNDl4V3JycHN2T25faVd5bFFLNUM4a2JoZ0lwT1pfSQ?oc=5",
+   "time": "2026-12-29T23:12:19+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+   "kind": "rss",
+   "src": "www.aljazeera.com",
+   "text": "Palestinian-American father held in Israel’s Ofer prison without charge — Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+   "time": "2026-12-29T23:12:08+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298974",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟\n\n🖌فرناز قاضی‌زاده, مجری ارشد و از دبیران بی‌بی‌سی فارسی\n\nیک سال پیش، در سوم ژانویه ۲۰۲۶، نیروهای آمریکایی نیکلاس مادورو، رئیس‌جمهور ونزوئلا، و همسرش، سیلیا فلورس، را در کاراکاس دستگیر کردند و به آمریکا بردند. حالا مادورو در نیویورک در انتظار محاکمه به اتهام‌هایی از جمله قاچاق مواد مخدر است، اما بسیاری از همکارانش همچنان در قدرتند.\n\nhttps://bbc.in/4gW0nc4\n@BBCPersian",
+   "url": "https://t.me/bbcpersian/298974",
+   "time": "2026-12-29T23:08:34+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMitAFBVV95cUxQbThtaG9DZ29WRFFwbTd2ZUtuejk0MjlIcGZ3QkdVakd6NS1DelVGalduaUhNUWROb1hBWVhSZ2xOeGd0cmtwT1NsaUFpWnByNUQ0VlBNQ1lBMDFOTU03aTFtWGNhLTZmOVB3RTg3T3A5X1lpelFzM2lnVUtKbS1RUmdKMC1fQW5NaEVPNkhQblZBMi01OU9YVFlFdmVtT2VoRS1UYnhYbDlXUnExcXd3a1lSU00?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago - The Independent — Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago  The Independent",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbThtaG9DZ29WRFFwbTd2ZUtuejk0MjlIcGZ3QkdVakd6NS1DelVGalduaUhNUWROb1hBWVhSZ2xOeGd0cmtwT1NsaUFpWnByNUQ0VlBNQ1lBMDFOTU03aTFtWGNhLTZmOVB3RTg3T3A5X1lpelFzM2lnVUtKbS1RUmdKMC1fQW5NaEVPNkhQblZBMi01OU9YVFlFdmVtT2VoRS1UYnhYbDlXUnExcXd3a1lSU00?oc=5",
+   "time": "2026-12-29T23:08:00+00:00",
+   "keywords": [
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGJmYk0yMlo0dENWVEhUcGcwcHF4ZlNlZ3AwTmZZT3FXblNhUFZrMXluMklocmdxYkM2bG1DMjdiY18xcnZkMUNaRS11clZJbUdrOVFuMEdtY3pBcU1CSUhVTmtJNUNBNExxVnVDemh5S1F6eWt1UFhjX1ZSUGdCbVdlTVZPNl96N0dMQlJ6QVVOcFHSAZgBQVVfeXFMUDdaeExzbnRPeUlMUEFGSmlzeE9ySEZkeHJlOUkweTNabU5EZXd0S0QwaEQyTFloa1p0VXU0WWpvSXFqMWp6M29fbnd5S1RfRFl2TFJ3dXo1c2hPaXZldVBpQlpHX00zNmFnVWEydFZxRjhKTjA2T1U0V2pjUERIb0V2Tk1MSTdoTFdTTUZYX01JUUxXazRjQkM?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters - CNBC — Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters  CNBC",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGJmYk0yMlo0dENWVEhUcGcwcHF4ZlNlZ3AwTmZZT3FXblNhUFZrMXluMklocmdxYkM2bG1DMjdiY18xcnZkMUNaRS11clZJbUdrOVFuMEdtY3pBcU1CSUhVTmtJNUNBNExxVnVDemh5S1F6eWt1UFhjX1ZSUGdCbVdlTVZPNl96N0dMQlJ6QVVOcFHSAZgBQVVfeXFMUDdaeExzbnRPeUlMUEFGSmlzeE9ySEZkeHJlOUkweTNabU5EZXd0S0QwaEQyTFloa1p0VXU0WWpvSXFqMWp6M29fbnd5S1RfRFl2TFJ3dXo1c2hPaXZldVBpQlpHX00zNmFnVWEydFZxRjhKTjA2T1U0V2pjUERIb0V2Tk1MSTdoTFdTTUZYX01JUUxXazRjQkM?oc=5",
+   "time": "2026-12-29T22:58:16+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOW5POTJGM1ZNSUpwcmhUUk9sWjFNcE54bU5ycXRpTGZncGxOY0ZMSFF4LUNldHNiWjFzRnFIX3Mtd0lkdkgwbktEa1otM0tGTjJINFJ5Q3M1MHo5NTAzaVdxenNhdmsyd2pFeVZuSElqeFAxMWhOdGtXNXR5RW42OC1ud1ZDQVNFX1JILUhyeEZSTGJEUEFpUEpLOXRDYlowLXJqenZVMXJnQQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Israel and the Axis of Resistance: Regional Military Overreach as Policy - Arab Center Washington DC — Israel and the Axis of Resistance: Regional Military Overreach as Policy  Arab Center Washington DC",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOW5POTJGM1ZNSUpwcmhUUk9sWjFNcE54bU5ycXRpTGZncGxOY0ZMSFF4LUNldHNiWjFzRnFIX3Mtd0lkdkgwbktEa1otM0tGTjJINFJ5Q3M1MHo5NTAzaVdxenNhdmsyd2pFeVZuSElqeFAxMWhOdGtXNXR5RW42OC1ud1ZDQVNFX1JILUhyeEZSTGJEUEFpUEpLOXRDYlowLXJqenZVMXJnQQ?oc=5",
+   "time": "2026-12-29T22:51:04+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:farsna/482931",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "🎥 نه بهانهٔ تهدید اتمی، نه شعار مرگ بر آمریکا؛ پس چرا کوبا هدف حمله قرار گرفت؟\n\n@Farsna",
+   "url": "https://t.me/farsna/482931",
+   "time": "2026-12-29T22:50:19+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.bbc.com/persian/articles/cq399vw8p2wlo?at_medium=RSS&at_campaign=rss",
+   "kind": "rss",
+   "src": "feeds.bbci.co.uk",
+   "text": "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد — آمریکا پس از مواجهه با انتقادات شدید قدرت‌های جهانی در سازمان ملل متحد که از این کشور خواستند از حملات بیشتر علیه کوبا خودداری کند، اصرار کرد که کوبا یک «تهدید نظامی تهاجمی رو به رشد» محسوب می‌شود. مایک والتز، نماینده آمریکا در سازمان ملل متحد، گفت که این حملات با هدف محافظت از قلمرو آمریکا و خطوط ک",
+   "url": "https://www.bbc.com/persian/articles/cq399vw8p2wlo?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-29T22:50:14+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV2V6LXpyZjBPMFdYUGFXN2I5anZJcVNabmx6R3N3ajdrcUtzc1hwNS1UUzREeDI5bXBBVUFZRlZTN2FScUV5ZHhlbGpjenVMb0xQc1k2d2tDWkt3dTRmeVpVYk92cmhfVmwwZVFsb2UyUEZqNmNYUTZMU2VBYmFWSzdXRXFpdnJLaDFCMURkVFJfOE5XamtsOGFRd2o4OFRQcXB2Q0NmdGhlTEpnS3FiREpnZmN0OVJBLVRUeFVxYmh3RVhHRlR2QlJLSndwcDhkNXhuVXVjN29kWkJ1UUwwRzBn?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Ben Shapiro. . I spoke with the new WH press secretary, Mike Waltz, for the breaking news on the Cuba strike, our China policy, and the latest developments with Iran. - Facebook — Ben Shapiro. . I spoke with the new WH press secretary, Mike Waltz, for the breaking news on the Cuba strike, our China policy, and the latest developments with Iran.  Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV2V6LXpyZjBPMFdYUGFXN2I5anZJcVNabmx6R3N3ajdrcUtzc1hwNS1UUzREeDI5bXBBVUFZRlZTN2FScUV5ZHhlbGpjenVMb0xQc1k2d2tDWkt3dTRmeVpVYk92cmhfVmwwZVFsb2UyUEZqNmNYUTZMU2VBYmFWSzdXRXFpdnJLaDFCMURkVFJfOE5XamtsOGFRd2o4OFRQcXB2Q0NmdGhlTEpnS3FiREpnZmN0OVJBLVRUeFVxYmh3RVhHRlR2QlJLSndwcDhkNXhuVXVjN29kWkJ1UUwwRzBn?oc=5",
+   "time": "2026-12-29T22:45:37+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQblEtMk91MHYwbjBOTUlGZk5LemdPOE5KQ2toTW52TlExTk52S0FReExSaGYtTzJCbmY5R3k5RkV0MGdrX2JtZGtZeW9BeUxtaURXVFRULTZSakF1ZVN3RXdWdVIzNk5aLUtEdnFoSC1VVmptZGZINGdfUFdpNnI0N1BJRFQ4SFNicEFSWmQ5a0M4VnlQZ0xSOTdFeTN5dkNSQ1V3WHJyUlByU2lkeHk0R0kxSU1xSVpmbFJGV25sV0Q1WW10S1Z6OXU4YV9hTUhNZzJWVGVMcEFBUzM30gHjAUFVX3lxTE5ZRE9QM1F3aGdjVzlTUVpONndNdVEycm1rR0o0Nm5uMTFHZTlLWGNadjI2UzlPTGd6OGVFSFloU2ltaWVHRWVWSGZ4bW41RVhxUklBWmdJY3dqVEtUb3V5NkxFajNlTGFMWUZRSmRWT0pvQkFNZ1NMam9TR05TOU4tUGtBcHM4YVYtS2Jxckk4enBSbHZmRU9zdFNXaHRUeW1BaGRXV3VxeHNhN3VJVkJ0LVc0bEdaRGdoTk5ka0htZUYtUjNxdVdCZnM5Q1prQW1kZHduUmZLaEpreUlDUVFSZHpZ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Trump weighs renewed military operations against Iran as US and Israel coordinate strategy - BusinessLine — Trump weighs renewed military operations against Iran as US and Israel coordinate strategy  BusinessLine",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQblEtMk91MHYwbjBOTUlGZk5LemdPOE5KQ2toTW52TlExTk52S0FReExSaGYtTzJCbmY5R3k5RkV0MGdrX2JtZGtZeW9BeUxtaURXVFRULTZSakF1ZVN3RXdWdVIzNk5aLUtEdnFoSC1VVmptZGZINGdfUFdpNnI0N1BJRFQ4SFNicEFSWmQ5a0M4VnlQZ0xSOTdFeTN5dkNSQ1V3WHJyUlByU2lkeHk0R0kxSU1xSVpmbFJGV25sV0Q1WW10S1Z6OXU4YV9hTUhNZzJWVGVMcEFBUzM30gHjAUFVX3lxTE5ZRE9QM1F3aGdjVzlTUVpONndNdVEycm1rR0o0Nm5uMTFHZTlLWGNadjI2UzlPTGd6OGVFSFloU2ltaWVHRWVWSGZ4bW41RVhxUklBWmdJY3dqVEtUb3V5NkxFajNlTGFMWUZRSmRWT0pvQkFNZ1NMam9TR05TOU4tUGtBcHM4YVYtS2Jxckk4enBSbHZmRU9zdFNXaHRUeW1BaGRXV3VxeHNhN3VJVkJ0LVc0bEdaRGdoTk5ka0htZUYtUjNxdVdCZnM5Q1prQW1kZHduUmZLaEpreUlDUVFSZHpZ?oc=5",
+   "time": "2026-12-29T22:41:52+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMimgJBVV95cUxPWGVWWktpREhRLWNsMnh5TVlCS3F0cXhfSWFySGVNM24zN3FhZmtma1FSVFo3Q3RibDlJU01KY2J5ZkJCYm55Z3F5NndOZjBPMVJrZF84NmdmVDJicUZJaXFTdjlGekdLT2JIcjIweHNDcy1qM0xqNmttaG9kUWcyMEd4a243akxfTGgxb3JGZjVERFBoSWNNNFk0N0JsNFktQ0dmTmtySnBGZ0pnM2RjejFlWnloS3p5bzVlNndreGE0NlF0ZnFwT1g4ay1qLUZ0bkxjd3dFNERZSzdsNVFvanRLMjA4c3VaVG13cWl3bTl2X0l1TU9zYllVbzlKOXZ2V1ZlZTJJSVFmS1ZuMmFpMkhpY2FYQWhIeEHSAZ8CQVVfeXFMTUI2U2VheGUwbW9lckRpVmxybjNRd3JVZHBhM3g2T3NHR3Vrekk0eld0NkprV3JfQTFZQVNLLUk1dnNDT0w0WnZaczI4eGl3b2J0VWpHclo3X09FZ1RrUHB5RWI4R0JmVG9fVzlfdzFoSzBMMWF0YTZlVmNucUc1UHFpVGNnX1RYbjZ2VXB6WFM1VlBqT3U0Qm5oOGQzOTZGUHZFb0pBVE5wdW5ESTcwY3pDSE1FWjZrbm1ZSDlpYzFlNVRhZmhXenExdWpfQmlEeHNlM1FUaElyc29XZWdhQ2pfNkFDc3FnUVJNQVdaUmJHT25rMGlXQUpqRkM3eFNHVWVfYW9ON2M3bHFUaVVGcHpQeGQzUjhUOFUtajFWMGc?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Cuba weighs ‘military strike’ with Iran backing after Trump attack on Havana - News24 — Cuba weighs ‘military strike’ with Iran backing after Trump attack on Havana  News24",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPWGVWWktpREhRLWNsMnh5TVlCS3F0cXhfSWFySGVNM24zN3FhZmtma1FSVFo3Q3RibDlJU01KY2J5ZkJCYm55Z3F5NndOZjBPMVJrZF84NmdmVDJicUZJaXFTdjlGekdLT2JIcjIweHNDcy1qM0xqNmttaG9kUWcyMEd4a243akxfTGgxb3JGZjVERFBoSWNNNFk0N0JsNFktQ0dmTmtySnBGZ0pnM2RjejFlWnloS3p5bzVlNndreGE0NlF0ZnFwT1g4ay1qLUZ0bkxjd3dFNERZSzdsNVFvanRLMjA4c3VaVG13cWl3bTl2X0l1TU9zYllVbzlKOXZ2V1ZlZTJJSVFmS1ZuMmFpMkhpY2FYQWhIeEHSAZ8CQVVfeXFMTUI2U2VheGUwbW9lckRpVmxybjNRd3JVZHBhM3g2T3NHR3Vrekk0eld0NkprV3JfQTFZQVNLLUk1dnNDT0w0WnZaczI4eGl3b2J0VWpHclo3X09FZ1RrUHB5RWI4R0JmVG9fVzlfdzFoSzBMMWF0YTZlVmNucUc1UHFpVGNnX1RYbjZ2VXB6WFM1VlBqT3U0Qm5oOGQzOTZGUHZFb0pBVE5wdW5ESTcwY3pDSE1FWjZrbm1ZSDlpYzFlNVRhZmhXenExdWpfQmlEeHNlM1FUaElyc29XZWdhQ2pfNkFDc3FnUVJNQVdaUmJHT25rMGlXQUpqRkM3eFNHVWVfYW9ON2M3bHFUaVVGcHpQeGQzUjhUOFUtajFWMGc?oc=5",
+   "time": "2026-12-29T22:40:14+00:00",
+   "keywords": [
+    "strike",
+    "attack"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://www.bbc.com/persian/articles/cqe99ne38vxko?at_medium=RSS&at_campaign=rss",
+   "kind": "rss",
+   "src": "feeds.bbci.co.uk",
+   "text": "یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟ — یک سال پیش، در سوم ژانویه ۲۰۲۶، نیروهای آمریکایی نیکلاس مادورو، رئیس‌جمهور ونزوئلا، و همسرش، سیلیا فلورس، را در کاراکاس بازداشت کردند و به آمریکا بردند. یک سال بعد، مادورو در نیویورک در انتظار محاکمه به اتهام‌هایی از جمله قاچاق مواد مخدر است، اما بسیاری از همکارانش همچنان در قدرتند.",
+   "url": "https://www.bbc.com/persian/articles/cqe99ne38vxko?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-29T22:28:35+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:ClashReport/112281",
+   "kind": "tg",
+   "src": "clashreport",
+   "text": "Meta AI chief Alexandr Wang privately told startup founders that AI would make human entrepreneurs obsolete.\n\n“We’re such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans,” Wang said.\n\nSource: NYT",
+   "url": "https://t.me/ClashReport/112281",
+   "time": "2026-12-29T22:26:24+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:farsna/482930",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "۴ عملیات ویژهٔ یمن علیه سعودی‌ها\n\n🔹بر اساس بیانیهٔ نیروهای مسلح یمن، چهار هدف راهبردی زیر با موفقیت مورد حمله قرار گرفتند:\n\n🔸تأسیسات ذخیره‌سازی انرژی در نجران\n🔸تأسیسات ذخیره‌سازی انرژی در جازان\n🔸ایستگاه پمپاژ نفت آرامکو در ینبع\n🔸فرودگاه بین‌المللی ابها\n\n🔹یحیی سریع: ما به ملت عزیز خود اطمینان می‌دهیم که از هیچ تلاشی برای واردکردن ضربات دردناک به متجاوزان سعودی و قاتلان زنان و کودکان‌مان دریغ نخواهیم کرد. این روند تا زمانی که آنها به تجاوز خود پایان دهند و محاصرهٔ کشور عزیزمان را لغو کنند، ادامه خواهد یافت.\n@Farsna",
+   "url": "https://t.me/farsna/482930",
+   "time": "2026-12-29T22:26:13+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:Alibk3/44278",
+   "kind": "tg",
+   "src": "alibk3",
+   "text": "إنذار بوجود تهديد على متن طائرة متجهة إلى نيويورك بعد ورود بلاغ عن وجود ما يصل إلى 6 قنابل، وتم نشر فريق إبطال المتفجرات في مطار لاغوارديا مع وصول الطائرة",
+   "url": "https://t.me/Alibk3/44278",
+   "time": "2026-12-29T22:23:51+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14872",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "Treasury Secretary Scott Bessent  @SecScottBessent\n\nIRGC members, their families, and collaborators who vacationed in Phuket, Thailand, were left stranded as the U.S. Treasury worked with Thai officials to ground their flights. \n\nWhile their countrymen suffer from the IRGC’s economic disasters, hundreds tried to escape for an exotic vacation—only to find chaos.\n\nEvery Iranian traveling outside the Islamic Republic should expect this to happen to them.\n\nThe IRGC uses civilian airliners as commercial cover to move weapons, gold, and Qods Force personnel.\n\nUnder Operation Economic Outcast, countr",
+   "url": "https://t.me/shin_persian/14872",
+   "time": "2026-12-29T22:17:40+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wYVQ1clJBdG56dFlaSkh4YURScWNvTnpleG5CUG40RFlaaWlRTlhKMEVkX0pZSE5lSW9mLXZzajVsNFRMelJ4NjBfX2YtMkQwMWJYMXhhUUE?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Israeli intelligence links Iran to alleged Cuban drone threat against US — report - TRT World — Israeli intelligence links Iran to alleged Cuban drone threat against US — report  TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wYVQ1clJBdG56dFlaSkh4YURScWNvTnpleG5CUG40RFlaaWlRTlhKMEVkX0pZSE5lSW9mLXZzajVsNFRMelJ4NjBfX2YtMkQwMWJYMXhhUUE?oc=5",
+   "time": "2026-12-29T22:15:53+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:bbcpersian/298973",
+   "kind": "tg",
+   "src": "bbcpersian",
+   "text": "🔻اسماعیل بقائی، سخنگوی وزارت خارجه ایران، تصمیم کره جنوبی برای گسترش محدوده عملیاتی یگان «چونگ‌هه» به تنگه هرمز را غیرمسئولانه و غیرقابل توجیه خواند.\n\nاو گفت تغییر عنوان یک ماموریت نظامی، ماهیت اقدامی را که ناقض حقوق بین‌الملل و کمک‌کننده به جنگ‌افروزی آمریکا است، تغییر نمی‌دهد. بقائی هشدار داد دولت کره جنوبی مسئول پیامدهای این تصمیم خواهد بود.\n\nسخنگوی وزارت خارجه ایران این اظهارات را روز چهارشنبه در شبکه اجتماعی ایکس منتشر کرد که توییت او را ساعتی بعد نیروی دریایی سپاه پاسداران هم آن را بازنشر کرد.\n\n📸 Reuters\n\nhttps://bbc.in/4k3Uj3u\n@BBCPersian",
+   "url": "https://t.me/bbcpersian/298973",
+   "time": "2026-12-29T22:10:59+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:shin_persian/14871",
+   "kind": "tg",
+   "src": "shin_persian",
+   "text": "UKMTO Operations Centre  @UK_MTO\n\nUKMTO WARNING 279-26\n\nClick here to view the full product ⤵️\nhttps://www.ukmto.org/-/media/ukmto/products/20261229-ukmto_warning_279_26.pdf?rev=0a2db7c551c94303a03f6ac5969332c6\n\n#MaritimeSecurity #MarSec\n\nترجمه خودکار فارسی\n\nهشدار ۲۷۹-۲۶ عملیات تجارت دریایی بریتانیا\n\nبرای مشاهده نسخه کامل، اینجا کلیک کنید ⤵️\nhttps://www.ukmto.org/-/media/ukmto/products/20261229-ukmto_warning_279_26.pdf?rev=0a2db7c551c94303a03f6ac5969332c6\n\n#MaritimeSecurity #MarSec\n\n𝕏  ·  @shin_persian",
+   "url": "https://t.me/shin_persian/14871",
+   "time": "2026-12-29T22:10:40+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
+   "id": "tg:farsna/482929",
+   "kind": "tg",
+   "src": "farsna",
+   "text": "حمله به یک نفتکش متخلف در تنگهٔ هرمز\n\n🔹سازمان عملیات تجارت دریایی انگلیس از اصابت یک پرتابهٔ ناشناس به یک نفتکش هنگام خروج از تنگهٔ هرمز خبر داد.\n@Farsna",
+   "url": "https://t.me/farsna/482929",
+   "time": "2026-12-29T22:08:27+00:00",
+   "keywords": [
+    "حمله"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
   {
    "id": "tg:Alibk3/44276",
    "kind": "tg",
@@ -104,6 +1256,18 @@
    "emojis": [],
    "alert": true,
    "collected": "2026-12-29T22:08:27.232751+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters — EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say  Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+   "time": "2026-12-29T21:43:43+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
   },
   {
    "id": "tg:ClashReport/112280",
@@ -1320,6 +2484,18 @@
    "collected": "2026-12-29T22:08:27.232751+00:00"
   },
   {
+   "id": "rss:https://news.google.com/rss/articles/CBMihwJBVV95cUxOaUVkY01YYl9IaGM0SmNVWVRLYjAxemhFRlZjdFhwWklQdjJmbEhaeGhuTzJKY3ZNazVsTGYwaURpMDFwbmp5MHBHa21zWjU4YjFOZkk3NDhsT1lzOWlnYW51YWVqaEtIWHdncDk1YWdYSVc0ZHNoZE9lTG13NDFqalZwcGx5ajhKMkhqMURKSThyQkVmX3lYZHU3dWpjV3BNN2YxYVpyQmhVdW5qX0RYZVlUWFpLNjBUWU1UWUh6V3hlVmVtelFIdjctaEZTaGhac255RVFxMGZld0h1WXI1OHBzLVk0VWpBRnk4VURvVzNtQVJwWHZPVjF4SDJoZjY5cDIxbDFjVQ?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Trump says Iran is desperate to make a deal but are holding out due to Democrats - KRCR — Trump says Iran is desperate to make a deal but are holding out due to Democrats  KRCR",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOaUVkY01YYl9IaGM0SmNVWVRLYjAxemhFRlZjdFhwWklQdjJmbEhaeGhuTzJKY3ZNazVsTGYwaURpMDFwbmp5MHBHa21zWjU4YjFOZkk3NDhsT1lzOWlnYW51YWVqaEtIWHdncDk1YWdYSVc0ZHNoZE9lTG13NDFqalZwcGx5ajhKMkhqMURKSThyQkVmX3lYZHU3dWpjV3BNN2YxYVpyQmhVdW5qX0RYZVlUWFpLNjBUWU1UWUh6V3hlVmVtelFIdjctaEZTaGhac255RVFxMGZld0h1WXI1OHBzLVk0VWpBRnk4VURvVzNtQVJwWHZPVjF4SDJoZjY5cDIxbDFjVQ?oc=5",
+   "time": "2026-12-29T19:10:49+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
    "id": "tg:IranintlTV/373646",
    "kind": "tg",
    "src": "iranintltv",
@@ -2057,6 +3233,18 @@
    "collected": "2026-12-29T22:08:27.232751+00:00"
   },
   {
+   "id": "rss:https://news.google.com/rss/articles/CBMimwFBVV95cUxQOGN1RTl2UmhIc3R2M2FCUTZVQlpZUjRsX2p2OFlSdGk3RGswLUhUVk1tcFRtZGt5OEVJSVZKa21FSTlmRERNeHlta244OVJFaUJTTEgtV2xzZTZpemwxWElEVUZfYlJhb1RtODlKQkJJN0M2SElYMTNqSlZuRF92TnBNTm1PaS1RbzFRU3NNME1ySF9Nd2kxYnhiZ9IBoAFBVV95cUxNdEZTSXRjQlJrdnpCY3pDVXhtMkw2VHppV3pRVmh3OUhXd1FZTEY5NnMwUXFQZTB1TVNuWGg0RnN3aHVXUUdLbEhWSnVYZ0VxdXJVUWlkUG5HaW5aWWRTUm1ReFRvREpteEktMzNjTG1tMU43MHY5aWxKZENLVWVoNjVyTlVGWTM0NElMMmQxMTh2aHV3cXR3WW53VDZQOEtf?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Why is Trump doubling down on the Monroe Doctrine now? - Al Jazeera — Why is Trump doubling down on the Monroe Doctrine now?  Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOGN1RTl2UmhIc3R2M2FCUTZVQlpZUjRsX2p2OFlSdGk3RGswLUhUVk1tcFRtZGt5OEVJSVZKa21FSTlmRERNeHlta244OVJFaUJTTEgtV2xzZTZpemwxWElEVUZfYlJhb1RtODlKQkJJN0M2SElYMTNqSlZuRF92TnBNTm1PaS1RbzFRU3NNME1ySF9Nd2kxYnhiZ9IBoAFBVV95cUxNdEZTSXRjQlJrdnpCY3pDVXhtMkw2VHppV3pRVmh3OUhXd1FZTEY5NnMwUXFQZTB1TVNuWGg0RnN3aHVXUUdLbEhWSnVYZ0VxdXJVUWlkUG5HaW5aWWRTUm1ReFRvREpteEktMzNjTG1tMU43MHY5aWxKZENLVWVoNjVyTlVGWTM0NElMMmQxMTh2aHV3cXR3WW53VDZQOEtf?oc=5",
+   "time": "2026-12-29T16:52:26+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
    "id": "tg:abualiexpress/136124",
    "kind": "tg",
    "src": "abualiexpress",
@@ -2093,6 +3281,21 @@
    "emojis": [],
    "alert": true,
    "collected": "2026-12-29T22:08:27.232751+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMidkFVX3lxTE9NbmdISDB0X2lYRFBzNy1PcDhxeGtuVkV6cTVScXNqbFdjZ3gyVnFnTG1mMjA1RUZMUjdZUGo5VGNhNXhmQ0pUcWFEZERURGZKQXFwRlI5SkY1RURha1ozX002eWhOZHVCV19TcFkzVEprUnRtbnc?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "דיווח: אלון ייפגש עם ואנס; טראמפ עדיין שוקל תקיפה באיראן - רשת 13 — דיווח: אלון ייפגש עם ואנס; טראמפ עדיין שוקל תקיפה באיראן  רשת 13",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NbmdISDB0X2lYRFBzNy1PcDhxeGtuVkV6cTVScXNqbFdjZ3gyVnFnTG1mMjA1RUZMUjdZUGo5VGNhNXhmQ0pUcWFEZERURGZKQXFwRlI5SkY1RURha1ozX002eWhOZHVCV19TcFkzVEprUnRtbnc?oc=5",
+   "time": "2026-12-29T16:46:57+00:00",
+   "keywords": [
+    "תקיפה",
+    "איראן"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
   },
   {
    "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
@@ -2258,6 +3461,18 @@
    "emojis": [],
    "alert": false,
    "collected": "2026-12-29T22:08:27.232751+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMipAJBVV95cUxOYThrdy1FUm1QRnE3MTN6dmsxeTV5U0FHZU9Fc20yc0E1eXVCWTlmQlhIanA0VjRlSHpSeE14VGRoNDRGM21ROGtaLUdwOUdZSlZHQmNIelBndFBWSExzbXJCS2htWXRQbUNFdWUteFJmM04wMGVhaVo0cEREVHRmNjc3MGd0UFpFSjFXZV81eEZzSnRmbTY0eTc4NGNzcnlVYWtTR3NkamNWdXVIU2oyZ0dPTFhYQzA2ZlBoV0hBNGxJUGh6LUhtZVBhWWtkZE5UVHF1WC1UZnRsYXA0SU5mMlpnTnRjR1ZTMnltS3g3NC1qeTltWFlpS1VHN2lHZlBHbTduMEhaa3NMbURBdmN5c2VNeEhlZkZ0ellVUG5QNUhmazVN?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Israel's National Security Adviser Nitzan Alon to Meet U.S. Vice President Vance - Haaretz — Israel's National Security Adviser Nitzan Alon to Meet U.S. Vice President Vance  Haaretz",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOYThrdy1FUm1QRnE3MTN6dmsxeTV5U0FHZU9Fc20yc0E1eXVCWTlmQlhIanA0VjRlSHpSeE14VGRoNDRGM21ROGtaLUdwOUdZSlZHQmNIelBndFBWSExzbXJCS2htWXRQbUNFdWUteFJmM04wMGVhaVo0cEREVHRmNjc3MGd0UFpFSjFXZV81eEZzSnRmbTY0eTc4NGNzcnlVYWtTR3NkamNWdXVIU2oyZ0dPTFhYQzA2ZlBoV0hBNGxJUGh6LUhtZVBhWWtkZE5UVHF1WC1UZnRsYXA0SU5mMlpnTnRjR1ZTMnltS3g3NC1qeTltWFlpS1VHN2lHZlBHbTduMEhaa3NMbURBdmN5c2VNeEhlZkZ0ellVUG5QNUhmazVN?oc=5",
+   "time": "2026-12-29T16:14:00+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
   },
   {
    "id": "rss:https://news.google.com/rss/articles/CBMi4wJBVV95cUxOcjEteUFtYklYbHlWRlRhQ1hxek5WWjVTY2k1UTNjRFJkb0VnWjZHdEdfekR2RVVuUXVORVpJZ3hLT0VXczhKbDZtNGVXZ2FkVUc2a2ZsZVdUQS1aVVBveTlGMHU0M0lwaXVCRGNUTzZkSnRIeGRJTS1ybG83YjZJRHE1MDRoZ2t6OW1hdHhOTFFKYzk1NGlIUWoyOVJQbEpHXy1Gc2dvWDM0R0pJZDRfcHdYWGxwU2xLQVlxOEtoUGRhMTRBbkV3NklmVjg1OWgtTkRpYl9YcEJGMEFhRjliMlQtc2pyRlIwVXFMQWlydmdXV3ZOWERxaG1Vc0pVMExjRXczYS0wYzRxV2djelVrTlZCNTgycXJXcDRPNVYxa2VXOUtwT0VLNHQ5VUlHTWczUU8ySzc4SWRIWFJuREN0M0tSa25NZHZMMVllcjJBY0h6S0JLNEIteGFwSmhBVUJ0b29F?oc=5",
@@ -2512,6 +3727,18 @@
    "emojis": [],
    "alert": false,
    "collected": "2026-12-29T15:59:07.809589+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pcU1RQzBXYmg3NUwxR2lHMV9YZmZNQjR4LW1pdUU1Nnp3WXdoeVNFc0ttaTgtLVhValdFenFaWXRyeWlXcjNTdUlOejRnRHd4?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Israel boosts readiness for chemical and radiological threats amid concerns over Iran - شبكة يافا الإخبارية — Israel boosts readiness for chemical and radiological threats amid concerns over Iran  شبكة يافا الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pcU1RQzBXYmg3NUwxR2lHMV9YZmZNQjR4LW1pdUU1Nnp3WXdoeVNFc0ttaTgtLVhValdFenFaWXRyeWlXcjNTdUlOejRnRHd4?oc=5",
+   "time": "2026-12-29T15:42:46+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
   },
   {
    "id": "tg:abualiexpress/136121",
@@ -3722,6 +4949,18 @@
    "collected": "2026-12-29T15:59:07.809589+00:00"
   },
   {
+   "id": "rss:https://news.google.com/rss/articles/CBMiXkFVX3lxTE15UzVXV2dtd0NLdkY0S3JGSWMyb3REOTJ2dTZkVVBaeEF4R3BSV1JrTl9aR3hBalNLTGg5T08xQUprUDdLRC1sRm1PeTdNaUFhOUpnXzNuSVZ0R3M0eXc?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Civilian casualties in the Gulf during the Iran war: briefing - Airwars — Civilian casualties in the Gulf during the Iran war: briefing  Airwars",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15UzVXV2dtd0NLdkY0S3JGSWMyb3REOTJ2dTZkVVBaeEF4R3BSV1JrTl9aR3hBalNLTGg5T08xQUprUDdLRC1sRm1PeTdNaUFhOUpnXzNuSVZ0R3M0eXc?oc=5",
+   "time": "2026-12-29T12:46:05+00:00",
+   "keywords": [],
+   "emojis": [],
+   "alert": false,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
    "id": "tg:warmonitors/47228",
    "kind": "tg",
    "src": "warmonitors",
@@ -4202,6 +5441,20 @@
    "collected": "2026-12-29T15:59:07.809589+00:00"
   },
   {
+   "id": "rss:https://news.google.com/rss/articles/CBMiigFBVV95cUxNdzhqZU1Kbk9XZXVpWEVTeXVtVldzaUpZdm9rWHpzU0F5cmhVNUhSSlpKSmdNUi16RnNJcXFpNTBveGtpX1hTZXVIRE9KMS1uQjFMdjBjUWpJVE9wczZRb016MlAyaVNFQ1ZuelFFZUhsdlJzaWpKRTlMOW53aGsxZWZ5SVdvczhZZ3c?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "How Cuba’s Military Defenses Compare With Venezuela, Iran After US Strikes - Newsweek — How Cuba’s Military Defenses Compare With Venezuela, Iran After US Strikes  Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdzhqZU1Kbk9XZXVpWEVTeXVtVldzaUpZdm9rWHpzU0F5cmhVNUhSSlpKSmdNUi16RnNJcXFpNTBveGtpX1hTZXVIRE9KMS1uQjFMdjBjUWpJVE9wczZRb016MlAyaVNFQ1ZuelFFZUhsdlJzaWpKRTlMOW53aGsxZWZ5SVdvczhZZ3c?oc=5",
+   "time": "2026-12-29T11:00:00+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
+  },
+  {
    "id": "rss:https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
    "kind": "rss",
    "src": "www.aljazeera.com",
@@ -4564,6 +5817,20 @@
    "emojis": [],
    "alert": false,
    "collected": "2026-12-29T15:59:07.809589+00:00"
+  },
+  {
+   "id": "rss:https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNFBINkdTWE9OTVQ1RFRRTHFzdWp5N3RuMmdrRlktWWVyU3UxMWlnbHd5czZLOUV3ZjFQMlhfU004eUkwVHRla2pJNlpudHJQNVM5ckpTWU9ocEpnQnJZZlZ0YnNMNzJxMjNJbUJNcEp3MUlEQkUzZVRGZVltMHBjTFduRXhtbVJPMzBvZFpjSWEtUGdBN3NBNHJWNWFERGJZNkQwSTcxUDFNYWxCbE9GaFRpS0M1eFduNkJWYUZKWDBHRFU?oc=5",
+   "kind": "rss",
+   "src": "news.google.com",
+   "text": "Araghchi: Iran Ready To Help Resolve Iraq Disputes, Calls US 'Rogue' Over Cuba Strike - Kurdistan24 — Araghchi: Iran Ready To Help Resolve Iraq Disputes, Calls US 'Rogue' Over Cuba Strike  Kurdistan24",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNFBINkdTWE9OTVQ1RFRRTHFzdWp5N3RuMmdrRlktWWVyU3UxMWlnbHd5czZLOUV3ZjFQMlhfU004eUkwVHRla2pJNlpudHJQNVM5ckpTWU9ocEpnQnJZZlZ0YnNMNzJxMjNJbUJNcEp3MUlEQkUzZVRGZVltMHBjTFduRXhtbVJPMzBvZFpjSWEtUGdBN3NBNHJWNWFERGJZNkQwSTcxUDFNYWxCbE9GaFRpS0M1eFduNkJWYUZKWDBHRFU?oc=5",
+   "time": "2026-12-29T08:49:06+00:00",
+   "keywords": [
+    "strike"
+   ],
+   "emojis": [],
+   "alert": true,
+   "collected": "2026-12-30T02:41:45.305352+00:00"
   },
   {
    "id": "tg:amitsegal/69148",
@@ -8961,1270 +10228,6 @@
    "text": "Trump on Cuba:\n\nYou know, the one thing I hear more than any other statement from people is, \"Thank God it's been done.\"",
    "url": "https://t.me/ClashReport/112136",
    "time": "2026-12-28T15:50:36+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:warmonitors/47208",
-   "kind": "tg",
-   "src": "warmonitors",
-   "text": "⚡Trump: We eliminated two regimes in Iran, not just one.\n\n💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18",
-   "url": "https://t.me/warmonitors/47208",
-   "time": "2026-12-28T15:49:56+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:ClashReport/112135",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump:\n\nWe knocked out two regimes in Iran, and they don't say that's regime change. \n\nI think, in many ways, it's the ultimate regime change.",
-   "url": "https://t.me/ClashReport/112135",
-   "time": "2026-12-28T15:49:22+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220863",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🔴 Yemen's Foreign Ministry:\n\n🔺 The US has taken a hostile stance toward countries that refuse to bow to Washington’s ambitions for domination and insist on independent decision-making and freeing themselves from dependence.\n\n@PressTV",
-   "url": "https://t.me/presstv/220863",
-   "time": "2026-12-28T15:49:01+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Live - Trump tells Iran’s leaders to be smart or risk being ‘taken out’ - Iran International — Live - Trump tells Iran’s leaders to be smart or risk being ‘taken out’  Iran International",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5",
-   "time": "2026-12-28T15:49:00+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:farsna/482636",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 خبرنگار: کدام کشورها به کوبا سلاح داده‌اند؟ ایران؟ روسیه؟ یا کشورهای دیگر؟  🔹ترامپ: نمی‌خواهم بگویم. اطلاعاتی داریم اما نمی‌گویم.  🔸خبرنگار: چرا؟  🔹ترامپ: چون هیچ ربطی به شما ندارد.  @Farsna",
-   "url": "https://t.me/farsna/482636",
-   "time": "2026-12-28T15:48:25+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/373468",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "در پی حملات هوایی آمریکا به یک مرکز نظامی در هاوانا، پایتخت کوبا، یک ساختمان تخریب شد و بخش‌هایی از این مرکز آسیب دید. در تصاویر دوشنبه هفتم دی، سربازان در میان آوار و ساکنان در نزدیکی ورودی بندر دیده می‌شوند. دونالد ترامپ، رییس‌جمهوری آمریکا، گفت: «این حمله پهپادها و دیگر تسلیحات را هدف قرار داده است.» دولت کوبا این حمله را تجاوزکارانه و نقض قوانین بین‌المللی دانست و آن را محکوم کرد.\n@iranintltv",
-   "url": "https://t.me/IranintlTV/373468",
-   "time": "2026-12-28T15:48:10+00:00",
-   "keywords": [
-    "حمله",
-    "پهپاد"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:ClashReport/112134",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Q: The weapons you shared overnight don't look that sophisticated.\n\nTrump: We have a lot of pictures that you will never have. We see the level of sophistication.",
-   "url": "https://t.me/ClashReport/112134",
-   "time": "2026-12-28T15:47:04+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298865",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "🔻برونو رودریگز، وزیر امور خارجه کوبا، در یک نشست خبری گفت که نیروهای مسلح کشورش برای مقابله «با هرگونه تجاوز» آماده‌اند.\n\nآقای رودریگز گفت: «ما می‌خواهیم به ایالات متحده هشدار دهیم که باید پاسخگوی این نقض قوانین بین‌المللی باشد و مسئولیت آن را بپذیرد.»\n\nاو همچنین از مردم کوبا خواست «استوار بمانند» و به دستورالعمل‌های مقام‌های رسمی عمل کنند.\n\nآقای رودریگز حمله آمریکا را «محدود» و «غیرقابل توجیه» توصیف کرد و گفت که بهانه‌ای که ایالات متحده برای این حمله مطرح کرده، «افترا‌ و دروغ» است.\n\nاو گفت: «کوبا هیچ‌گونه سلاح تهاجمی برای حمله به ایالات متحده خریداری یا تولید نکرده است.»\n\nوزیر خارجه کوبا همچن",
-   "url": "https://t.me/bbcpersian/298865",
-   "time": "2026-12-28T15:44:58+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:ClashReport/112133",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump:\n\nVenezuela was a military power. A lot of people in Venezuela wear military uniforms.",
-   "url": "https://t.me/ClashReport/112133",
-   "time": "2026-12-28T15:44:26+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:ClashReport/112132",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Q: Was the vice president opposed to these strikes?\n\nTrump: No. Not at all. No.",
-   "url": "https://t.me/ClashReport/112132",
-   "time": "2026-12-28T15:41:56+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:ClashReport/112131",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Q: Did you feel any pressure to get this done before Democrats take control of Congress and potentially limit your authority?\n\nTrump: No, it had no impact on us.",
-   "url": "https://t.me/ClashReport/112131",
-   "time": "2026-12-28T15:41:23+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:farsna/482635",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 ترامپ: آماده‌ایم که کار کوبا را تمام کنیم   🔹حکومت کوبا در آستانهٔ فروپاشی است. بگذارید ببینیم چه می‌شود. شاید خودش فروبپاشد و ما نیازی به این کار نداشته باشیم. اما ما آماده‌ایم که تا آخر برویم. کوبا آزاد خواهد شد. @Farsna",
-   "url": "https://t.me/farsna/482635",
-   "time": "2026-12-28T15:41:14+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:ClashReport/112130",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Trump:\n\nVenezuela was very unpopular until we won, and now it's very popular.",
-   "url": "https://t.me/ClashReport/112130",
-   "time": "2026-12-28T15:40:56+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/373466",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "دونالد ترامپ، رییس‌جمهوری آمریکا، به دولت کوبا هشدار داد در صورت هرگونه اقدام تلافی‌جویانه، با حمله‌ای گسترده و ویرانگر روبه‌رو خواهد شد. او گفت: «آمریکا برای چنین اقدامی آماده است، اما امیدوارم نیازی به آن نباشد.» ترامپ تاکید کرد که کوبا با نیرویی روبه‌رو خواهد شد که هرگز مشابه آن را تجربه نکرده است.\n@iranintltv",
-   "url": "https://t.me/IranintlTV/373466",
-   "time": "2026-12-28T15:40:42+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/373465",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "دن کین، رییس ستاد مشترک نیروهای مسلح آمریکا، دوشنبه هفتم دی گفت چهار جنگنده اف‌-۳۵ به یک تاسیسات تسلیحاتی در کوبا حمله کردند.\n\nکین گفت این جنگنده‌ها ساعت دو و ۵۷ دقیقه بامداد به وقت هاوانا، با بمب‌های کم‌قطر تاسیساتی مرتبط با برنامه تسلیحات بدون سرنشین کوبا را هدف قرار دادند. به گفته او، زمان حمله با هدف کاهش خطر برای غیرنظامیان انتخاب شد.\n\nاو افزود همه هواپیماها پس از عملیات به پایگاه‌های خود بازگشتند و نیروهای کوبا به هواپیماها یا کشتی‌های آمریکایی شلیک نکردند.\n\nکین اهداف این عملیات را انهدام توان تسلیحات بدون سرنشین کوبا، دفاع از پایگاه دریایی گوانتانامو و آمادگی برای تخلیه احتمالی کارکنان ",
-   "url": "https://t.me/IranintlTV/373465",
-   "time": "2026-12-28T15:40:04+00:00",
-   "keywords": [
-    "حمله",
-    "تخلیه"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/373464",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "رقص سوگ\n@iranintltv",
-   "url": "https://t.me/IranintlTV/373464",
-   "time": "2026-12-28T15:39:01+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:ClashReport/112129",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Q: Are you confident you got everything in terms of the drones and torpedoes?\n\nTrump: Never confident about that.",
-   "url": "https://t.me/ClashReport/112129",
-   "time": "2026-12-28T15:38:42+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:farsna/482632",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 پزشکیان: بساط دلالی دارو را جمع کردیم، اما متهم به مافیای دارو شدیم!\n\n🔹دلال‌ها داروی ۳۰ سنتی را ۳ دلار می‌آوردند؛ با وجود مخالفت محافظان با هواپیمای ریاست‌جمهوری از هند دارو آوردیم.\n@Farsna",
-   "url": "https://t.me/farsna/482632",
-   "time": "2026-12-28T15:38:18+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:ClashReport/112128",
-   "kind": "tg",
-   "src": "clashreport",
-   "text": "Q: The public is opposed to military operations.\n\nTrump: They are not opposed to me.",
-   "url": "https://t.me/ClashReport/112128",
-   "time": "2026-12-28T15:37:55+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298864",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "🔻دونالد ترامپ گفت آمریکا برای «مدتی کوتاه» مایل به گفت‌وگو با رهبران کوباست و بعد از آن آمریکا اقدام خواهد کرد.  رئیس‌جمهور آمریکا گفت که «صبر ما نامحدود نیست» و «ما می‌خواهیم کوبا کشوری باز و آزاد باشد.»  او همچنین گفت مارکو روبیو، وزیر خارجه آمریکا، دیشب…",
-   "url": "https://t.me/bbcpersian/298864",
-   "time": "2026-12-28T15:37:27+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298863",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "🔻دونالد ترامپ گفت آمریکا برای «مدتی کوتاه» مایل به گفت‌وگو با رهبران کوباست و بعد از آن آمریکا اقدام خواهد کرد.\n\nرئیس‌جمهور آمریکا گفت که «صبر ما نامحدود نیست» و «ما می‌خواهیم کوبا کشوری باز و آزاد باشد.»\n\nاو همچنین گفت مارکو روبیو، وزیر خارجه آمریکا، دیشب با رهبران کوبا گفت‌وگو کرده و چشم‌اندازی را برای دستیابی به «آینده‌ای جدید و آزاد» برای مردم کوبا با آنها در میان گذاشته است.\n\nپیش از صحبت‌های آقای ترامپ، برونو رودریگز، وزیر خارجه کوبا، در نشست خبری «قاطعانه» تکذیب کرد که واشنگتن پیش از حمله، در جریان آن یا پس از آن با دولت کوبا گفت‌وگو کرده است و آن را «دروغ» خواند.\n\nاو در حالی وارد محل بر",
-   "url": "https://t.me/bbcpersian/298863",
-   "time": "2026-12-28T15:37:02+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMEljNWJmNWFUN2ZjanBLZ3JkZkd5azdTdHJpYkJTVTEwRWRkMV9kYjJyb0NiaHg3emg4ZzhuR3Vnd3ZQWC1hUDRLdU9IMGNkNHJ1eTV5ZGk2VDItbFZUcTlZRVZBZm5JY09icnRtNVI5dllhMVZIOGE3Ul9BVExXZEloV25ac2xi?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "US could strike Iran’s Kolang Mountain, Trump says - Apa.az — US could strike Iran’s Kolang Mountain, Trump says  Apa.az",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMEljNWJmNWFUN2ZjanBLZ3JkZkd5azdTdHJpYkJTVTEwRWRkMV9kYjJyb0NiaHg3emg4ZzhuR3Vnd3ZQWC1hUDRLdU9IMGNkNHJ1eTV5ZGk2VDItbFZUcTlZRVZBZm5JY09icnRtNVI5dllhMVZIOGE3Ul9BVExXZEloV25ac2xi?oc=5",
-   "time": "2026-12-28T15:35:00+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220862",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "American Journalist Jasper Nathaniel talks about what \"change\" after Netanyahu really means.\n\n@PressTV",
-   "url": "https://t.me/presstv/220862",
-   "time": "2026-12-28T15:34:47+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy? — The US has long maintained an anti-Cuba policy and also sought control over the island.",
-   "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
-   "time": "2026-12-28T15:34:24+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/373463",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "شهروندان با ارسال ویدیوهایی به ایران‌اینترنشنال در دوشنبه هفتم دی، آلودگی شدید هوای تهران را نشان می‌دهند. یکی از شهروندان می‌‌پرسد: «چرا مردم ایران باید در این وضعیت باشند؟»",
-   "url": "https://t.me/IranintlTV/373463",
-   "time": "2026-12-28T15:34:09+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:Alibk3/44217",
-   "kind": "tg",
-   "src": "alibk3",
-   "text": "‏ترامب:  \"إيران في مرحلتها الأخيرة... وإذا لم يكونوا أذكياء، فسوف ننهي الأمر بسرعة كبيرة\".",
-   "url": "https://t.me/Alibk3/44217",
-   "time": "2026-12-28T15:32:46+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298862",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "🔻وزیر خارجه کوبا: هرگونه تجاوز آمریکا را دفع خواهیم کرد\n\nبرونو رودریگز، وزیر امور خارجه کوبا، در یک نشست خبری گفت که نیروهای مسلح کشورش برای مقابله «با هرگونه تجاوز» آماده‌اند.\n\nآقای رودریگز گفت: «ما می‌خواهیم به ایالات متحده هشدار دهیم که باید پاسخگوی این نقض قوانین بین‌المللی باشد و مسئولیت آن را بپذیرد.»\n\nاو همچنین از مردم کوبا خواست «استوار بمانند» و به دستورالعمل‌های مقام‌های رسمی عمل کنند.\n\nآقای رودریگز حمله آمریکا را «محدود» و «غیرقابل توجیه» توصیف کرد و گفت که بهانه‌ای که ایالات متحده برای این حمله مطرح کرده، «افترا‌ و دروغ» است.\n\nاو گفت: «کوبا هیچ‌گونه سلاح تهاجمی برای حمله به ایالات ",
-   "url": "https://t.me/bbcpersian/298862",
-   "time": "2026-12-28T15:31:43+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/373462",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "سخنگوی وزارت خارجه جمهوری اسلامی در حالی پیشنهاد آمریکا برای مذاکره مستقیم بدون لغو تحریم‌ها و محاصره را رد کرد که رسانه‌های سپاه و کارشناسان نزدیک به حکومت می‌گویند هدف واشینگتن از انتشار نامه ونس و بسنت، زمینه‌سازی برای حمله نظامی سوم به ایران است.\n\nگزارشی از مجتبا پورمحسن\n@iranintltv",
-   "url": "https://t.me/IranintlTV/373462",
-   "time": "2026-12-28T15:30:32+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:farsna/482631",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "ترامپ: ممکن است حملات بیشتری به کوبا انجام شود  🔹رئیس‌جمهور آمریکا در مصاحبه با ان‌بی‌سی گفت که پس از حمله امروز ممکن است اقدامات نظامی بیشتری علیه کوبا انجام شود.  🔹ترامپ در پاسخ به سوالی درباره این که آیا کوبا ممکن است از سلاح‌های خود برای حمله به آمریکا…",
-   "url": "https://t.me/farsna/482631",
-   "time": "2026-12-28T15:30:28+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/373461",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "اسماعیل بقایی، سخنگوی وزارت خارجه جمهوری اسلامی، در پی انتشار بیانیه دولت فرانسه علیه جمهوری اسلامی، مقام‌های فرانسوی را به تغییر روایت مذاکرات دوجانبه متهم کرد و این اقدام را «غیرحرفه‌ای» و «مغایر با اصول دیپلماسی» خواند.\n\nگفت‌وگو با ساجده شریفی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
-   "url": "https://t.me/IranintlTV/373461",
-   "time": "2026-12-28T15:29:12+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:IranintlTV/373460",
-   "kind": "tg",
-   "src": "iranintltv",
-   "text": "پیت هگست، وزیر جنگ آمریکا، دوشنبه هفتم دی گفت دونالد ترامپ به کشورها فرصت مذاکره می‌دهد، اما اگر راه‌حلی در گفت‌وگوها به دست نیاید، آمریکا کاری را که آغاز کرده است به پایان می‌رساند. \nاو افزود: «کوبا باید این را بداند؛ ایران نیز باید بداند.»\n\nهگست گفت حمله به کوبا نشان داد دولت ترامپ با تهدیدها علیه مردم و منافع آمریکا مقابله خواهد کرد.\n\nاو افزود پهپادهای تهاجمی یک‌طرفه کوبا در زیر آب، سطح آب و هوا می‌توانستند خاک آمریکا و مسیرهای دریایی تنگه فلوریدا را تهدید کنند.\nhttps://iranintl.com/202612283917",
-   "url": "https://t.me/IranintlTV/373460",
-   "time": "2026-12-28T15:26:01+00:00",
-   "keywords": [
-    "حمله",
-    "پهپاد"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220861",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "✍️ Beyond Headlines -US carries out aggression against Cuba despite warnings at home and abroad\n\nTrump claims US forces struck a Cuban military facility, escalating tensions amid crippling sanctions and oil embargo against the island country.\n\n@PressTV",
-   "url": "https://t.me/presstv/220861",
-   "time": "2026-12-28T15:25:56+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:farsna/482630",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 ترامپ دروغ کنترل آمریکا بر تنگهٔ هرمز را همچنان تکرار می‌کند  🔹ترامپ: ما کنترل کامل تنگه هرمز را در دست داریم. الان نفت بیشتری نسبت به پیش از شروع جنگ خارج می‌کنیم و ایران در دوره پایانی خودش قرار دارد. @Farsna",
-   "url": "https://t.me/farsna/482630",
-   "time": "2026-12-28T15:23:04+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "US launches strike on Cuba: What we know — Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
-   "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
-   "time": "2026-12-28T15:22:57+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:abualiexpress/136055",
-   "kind": "tg",
-   "src": "abualiexpress",
-   "text": "הנשיא טראמפ במסיבת עיתונאים על התקיפה בקובה:\n\n1. הסבלנות שלנו אינה בלתי מוגבלת. אנחנו רוצים שיקרה משהו. אנחנו רוצים שהמצב בקובה יתוקן.\nאנחנו רוצים שקובה תהיה פתוחה וחופשית ושאנשינו יוכלו לשוב אליה.\n\n2. מנהיגי קובה צריכים להבין עד כמה אנחנו רציניים.\nכל האפשרויות תמיד מונחות על השולחן כדי להגן על העם האמריקאי ולהבטיח את ביטחונו.\nאנחנו מוכנים לשוחח איתם במשך פרק זמן קצר, אבל לאחר מכן נפעל.\n\n3. ככל הנראה אשוחח עם ההנהגה הקובנית ונראה מה יקרה.\nאם הדברים לא יתפתחו לשביעות רצוננו, עדיין לא סיימנו את המלאכה.\n\n2 תגובות",
-   "url": "https://t.me/abualiexpress/136055",
-   "time": "2026-12-28T15:22:55+00:00",
-   "keywords": [
-    "תקיפה"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:farsna/482629",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 ترامپ رفتار آمریکا را به ایران نسبت داد  🔹رئیس‌جمهور آمریکا: ایرانی‌ها می‌خواهند گفت‌وگو کنند، اما هربار که با آن‌ها حرف می‌زنید، زیر قولشان می‌زنند! @Farsna",
-   "url": "https://t.me/farsna/482629",
-   "time": "2026-12-28T15:19:33+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:farsna/482628",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 ترامپ رفتار آمریکا را به ایران نسبت داد\n\n🔹رئیس‌جمهور آمریکا: ایرانی‌ها می‌خواهند گفت‌وگو کنند، اما هربار که با آن‌ها حرف می‌زنید، زیر قولشان می‌زنند!\n@Farsna",
-   "url": "https://t.me/farsna/482628",
-   "time": "2026-12-28T15:17:12+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220860",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "\"We'll defend our land and our own independence\"\n\nCuban ambassador to Tehran Jorge Fernando Lefebre Nicolas says the US attack has severely damaged prospects for negotiations, emphasizing Havana's readiness to defend its national sovereignty and independence.\n\n@PressTV",
-   "url": "https://t.me/presstv/220860",
-   "time": "2026-12-28T15:15:35+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:warmonitors/47207",
-   "kind": "tg",
-   "src": "warmonitors",
-   "text": "⚡Trump: We are just hanging around in Iran. If they are not smart we will end it very quickly\n\n💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18",
-   "url": "https://t.me/warmonitors/47207",
-   "time": "2026-12-28T15:14:58+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:warmonitors/47206",
-   "kind": "tg",
-   "src": "warmonitors",
-   "text": "⚡Trump: We will not accept a hostile regime developing deadly drones in our vicinity.\n\n💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18",
-   "url": "https://t.me/warmonitors/47206",
-   "time": "2026-12-28T15:09:54+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMimgFBVV95cUxNU05fSkZfbmd1bm41dDdVNzl3TzlreVplbnRQZVM2alprNHRIZGJlc0VIVVF3ZFQ1OWlkQVludnBLT0ZPUlZ2ZUJOQ3BCaVBLR0Z5N1FMVDF0WXZvcHNwWlpMVktxWWR5T1V3YXFQQ3NsQ21VcV81QWRDSkNzaWNlX0tlYzZCN0xfbXF5a1dYdjBlV3llU2lwREFn?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Israel’s Old Iran Strategy Has A New Target - Forbes — Israel’s Old Iran Strategy Has A New Target  Forbes",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU05fSkZfbmd1bm41dDdVNzl3TzlreVplbnRQZVM2alprNHRIZGJlc0VIVVF3ZFQ1OWlkQVludnBLT0ZPUlZ2ZUJOQ3BCaVBLR0Z5N1FMVDF0WXZvcHNwWlpMVktxWWR5T1V3YXFQQ3NsQ21VcV81QWRDSkNzaWNlX0tlYzZCN0xfbXF5a1dYdjBlV3llU2lwREFn?oc=5",
-   "time": "2026-12-28T15:09:19+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:farsna/482627",
-   "kind": "tg",
-   "src": "farsna",
-   "text": "🎥 سفیر کوبا در ایران: پشت تمام دروغ‌هایی که مقامات آمریکا دربارۀ کوبا می‌گویند، مارکو روبیو قرار دارد که اصالتاً کوبایی است.  @Farsna",
-   "url": "https://t.me/farsna/482627",
-   "time": "2026-12-28T15:08:13+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:amitsegal/69133",
-   "kind": "tg",
-   "src": "amitsegal",
-   "text": "תודה על האמון",
-   "url": "https://t.me/amitsegal/69133",
-   "time": "2026-12-28T15:05:43+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220859",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "George Katsiaficas says the US attack on Cuba is a blatant violation of international law and the UN Charter, arguing that Washington is seeking a military victory against a vulnerable country following its defeat in Iran.\n\n@PressTV",
-   "url": "https://t.me/presstv/220859",
-   "time": "2026-12-28T15:05:11+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Indian students detained during protest against US strike on Cuba — Indian police detained students in New Delhi as they protested the US attack on Cuba.",
-   "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
-   "time": "2026-12-28T15:04:43+00:00",
-   "keywords": [
-    "strike",
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:shin_persian/14851",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "OSINTtechnical  @Osinttechnical\n\nPresident Trump threatens a \"crippling and overwhelming attack\" if Cuba responds to last night's strike.\n\nترجمه خودکار فارسی\n\nرئیس‌جمهور ترامپ تهدید کرد که اگر کوبا به حمله شب گذشته پاسخ دهد، با «حمله‌ای فلج‌کننده و کوبنده» روبه‌رو خواهد شد.\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/14851",
-   "time": "2026-12-28T15:04:20+00:00",
-   "keywords": [
-    "strike",
-    "attack",
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:amitsegal/69132",
-   "kind": "tg",
-   "src": "amitsegal",
-   "text": "״יש אזרחים שהממשלה הזו כואבת להם באמת״   דברי יו״ר הכנסת כהנא במליאה",
-   "url": "https://t.me/amitsegal/69132",
-   "time": "2026-12-28T15:04:10+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:shin_persian/14850",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Israel War Room  @IsraelWarRoom\n\nPresident Trump: “Iran right now is a shell of itself.”\n\nترجمه خودکار فارسی\n\nرئیس‌جمهور ترامپ: «ایران اکنون سایه‌ای از گذشته خود است.»\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/14850",
-   "time": "2026-12-28T15:04:07+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298852",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "🖊خوزه کارلوس کوئتو، بی‌بی‌سی موندو\n\nاین یکی از دیرینه‌ترین رقابت‌ها و دشمنی‌های تاریخ معاصر است؛ قدرتمندترین کشور جهان در برابر جزیره‌ای با کمتر از ۱۰ میلیون نفر جمعیت. آمریکا و کوبا از زمان پیروزی انقلاب سوسیالیستی فیدل کاسترو در بیش از شش دهه پیش، در تقابل با یکدیگر بوده‌اند.\n\nدر این مدت، دو کشور شاهد حمله‌ای با حمایت سازمان اطلاعات مرکزی آمریکا (سیا)، خطر رویارویی هسته‌ای و چندین بحران مهاجرتی بوده‌اند.\n\nزندگی نسل‌هایی از مردم کوبا و آمریکا تحت تاثیر خصومت سیاسی دیرپایی قرار گرفته که همچنان ادامه دارد. در دهه‌های اخیر، دو کشور دوره‌ای از آرامش شکننده را با فراز و نشیب‌هایی پشت سر گذاشتند. ا",
-   "url": "https://t.me/bbcpersian/298852",
-   "time": "2026-12-28T15:03:08+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:Alibk3/44216",
-   "kind": "tg",
-   "src": "alibk3",
-   "text": "ترامب:  الصين وروسيا وإيران سيعودون إلى كوبا إذا سنحت الفرصة.  كوبا سمحت بأن تكون قاعدة لقوى أجنبية بهدف تهديد أميركا.  لن نسمح لكوبا بأن تكون لديها أي أسلحة.",
-   "url": "https://t.me/Alibk3/44216",
-   "time": "2026-12-28T15:01:30+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220857",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🔴 Cuban ambassador to Tehran Jorge Fernando Lefebre Nicolas:\n\n🔺 No reason to believe US is seeking to negotiate diplomacy \n\n🔺 We are determined to fight for nation's sovereignty, independence \n\n@PressTV",
-   "url": "https://t.me/presstv/220857",
-   "time": "2026-12-28T14:59:30+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:Alibk3/44215",
-   "kind": "tg",
-   "src": "alibk3",
-   "text": "ترامب يواجه صعوبة في قراءة بيانه المعد مسبقًا حول استهداف كوبا.",
-   "url": "https://t.me/Alibk3/44215",
-   "time": "2026-12-28T14:57:15+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298851",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "🔻وزیر خارجه کوبا: هرگونه تجاوز آمریکا را دفع خواهیم کرد\n\nبرونو رودریگز، وزیر امور خارجه کوبا، در یک نشست خبری گفت که نیروهای مسلح کشورش برای مقابله «با هرگونه تجاوز» آماده‌اند.\n\nآقای رودریگز گفت: «ما می‌خواهیم به ایالات متحده هشدار دهیم که باید پاسخگوی این نقض قوانین بین‌المللی باشد و مسئولیت آن را بپذیرد.»\n\nاو همچنین از مردم کوبا خواست «استوار بمانند» و به دستورالعمل‌های مقام‌های رسمی عمل کنند.\n\nآقای رودریگز حمله آمریکا را «محدود» و «غیرقابل توجیه» توصیف کرد و گفت که بهانه‌ای که ایالات متحده برای این حمله مطرح کرده، «افترا‌ و دروغ» است.\n\nاو گفت: «کوبا هیچ‌گونه سلاح تهاجمی برای حمله به ایالات ",
-   "url": "https://t.me/bbcpersian/298851",
-   "time": "2026-12-28T14:55:51+00:00",
-   "keywords": [
-    "حمله"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Jerusalem Daily: political divisions spill into Israeli classrooms — A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-   "time": "2026-12-28T14:55:28+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220856",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "US attack on Cuba reflects ‘law of jungle’: Leader’s advisor\n\nThe United States’ treatment of Cuba and President Donald Trump’s threats exemplify interventionism and amount to “the law of the jungle,” says a senior advisor to Leader of the Islamic Revolution Ayatollah Seyyed Mojtaba Khamenei.\n\n@PressTV",
-   "url": "https://t.me/presstv/220856",
-   "time": "2026-12-28T14:55:09+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:Alibk3/44214",
-   "kind": "tg",
-   "src": "alibk3",
-   "text": "ترامب:  بأمر مني الليلة الماضية، قامت القوات المسلحة الأميركية بشن ضربات دقيقة ضد كوبا للقضاء على طائراته المسيرة، والتي كانت كثيرة، وبرنامجه الصاروخي.",
-   "url": "https://t.me/Alibk3/44214",
-   "time": "2026-12-28T14:54:42+00:00",
-   "keywords": [
-    "صاروخ"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:Alibk3/44213",
-   "kind": "tg",
-   "src": "alibk3",
-   "text": "ترامب:\n\nبأمر مني الليلة الماضية، قامت القوات المسلحة الأميركية بشن ضربات دقيقة ضد كوبا للقضاء على طائراته المسيرة، والتي كانت كثيرة، وبرنامجه الصاروخي.",
-   "url": "https://t.me/Alibk3/44213",
-   "time": "2026-12-28T14:53:23+00:00",
-   "keywords": [
-    "صاروخ"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMibkFVX3lxTFBkVHY1dTlfazMxNlNYRTNSRnNENzFyZWVUN2JBQ3JZMG0zaDZNRFZKbGJGVHl1amhjMzR5cF9hY29KaGJiUkNzUEdrT2VsZnNGS0tsUnhGcFc4aks3M1V3M0hkNEpFVENaX0xmUmJn?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "4 Middle East conflicts show how oil prices have reacted to war - qz.com — 4 Middle East conflicts show how oil prices have reacted to war  qz.com",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkVHY1dTlfazMxNlNYRTNSRnNENzFyZWVUN2JBQ3JZMG0zaDZNRFZKbGJGVHl1amhjMzR5cF9hY29KaGJiUkNzUEdrT2VsZnNGS0tsUnhGcFc4aks3M1V3M0hkNEpFVENaX0xmUmJn?oc=5",
-   "time": "2026-12-28T14:53:15+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:warmonitors/47205",
-   "kind": "tg",
-   "src": "warmonitors",
-   "text": "⚡Dutch Foreign Minister: We are monitoring developments in the US attack on Cuba, and it is essential that all parties adhere to international law.\n\n💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18",
-   "url": "https://t.me/warmonitors/47205",
-   "time": "2026-12-28T14:49:54+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220855",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🔴 Cuba’s FM Bruno Rodríguez Parrilla announces a break in diplomatic ties with the US, orders American diplomats to leave, and suspends flights repatriating Cuban migrants.\n\n@PressTV",
-   "url": "https://t.me/presstv/220855",
-   "time": "2026-12-28T14:45:57+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Cubans in Miami celebrate US strikes on Cuba — Cubans in Miami celebrate US strikes on Cuba",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
-   "time": "2026-12-28T14:45:39+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:abualiexpress/136054",
-   "kind": "tg",
-   "src": "abualiexpress",
-   "text": "צ'אק שומר, מנהיג הדמוקרטים בסנאט האמריקאי, על התקיפה האמריקאית בקובה :\n\nההרפתקנות הצבאית חסרת האחריות של דונלד טראמפ הביאה אותנו כעת למצב שבו אנו תוקפים מדינה שכנה, מבלי שהוצגה מראש ולו שמץ של ראיה המצדיקה זאת.\n\nלא אני ולא הקונגרס שותפנו בהתייעצויות, והנשיא לא סיפק לעם האמריקאי כל הסבר בטרם יצא לתקיפות הללו.\n\nכהונה בתפקיד הנשיא אינה מעניקה רישיון לצאת למלחמה על פי גחמה. החל מ-3 בינואר, דונלד טראמפ יעמוד מול סנאט אמריקאי שונה מאוד.\n\n5 תגובות",
-   "url": "https://t.me/abualiexpress/136054",
-   "time": "2026-12-28T14:45:13+00:00",
-   "keywords": [
-    "תקיפה"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMikAFBVV95cUxNT2tKMmhabXgyWkVBZW9XbHdTeXB6dVNOaGVNTk9QZFVzcXpsX04wTzFzNEYtaXJGb0pGVDNyVTluM2J0ZEQ3X2FnVmZxVzRDeEZnLW1MNDNLd2NsblNMMkhENS1fX0NxdF9Gdms2U1Z1eTBlMkVDNmlkUnNwdy1RckdfcW9fTVQ5REdkTElaOFnSAZABQVVfeXFMTkRIb05GUWpHTHRlY3dzd2RtZ2FtMUloZE4xTXV2Rnd1c3Z1Zzg5Y0puQ05fdWdOUzlwSXNNdjkwemd4aUpiTV9CbjlISVRyVXpxZ1lTVVYza3pqS1JVZ25ncy1ibXNRSFBTWXptbDBTOGxnLUZqVEl2c1F2aFFZWGhad1pqMDV5Ni02NEUxTDdj?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Inside the U.S. strike on Cuba: The Venezuelan connection and Iran’s drones - Miami Herald — Inside the U.S. strike on Cuba: The Venezuelan connection and Iran’s drones  Miami Herald",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT2tKMmhabXgyWkVBZW9XbHdTeXB6dVNOaGVNTk9QZFVzcXpsX04wTzFzNEYtaXJGb0pGVDNyVTluM2J0ZEQ3X2FnVmZxVzRDeEZnLW1MNDNLd2NsblNMMkhENS1fX0NxdF9Gdms2U1Z1eTBlMkVDNmlkUnNwdy1RckdfcW9fTVQ5REdkTElaOFnSAZABQVVfeXFMTkRIb05GUWpHTHRlY3dzd2RtZ2FtMUloZE4xTXV2Rnd1c3Z1Zzg5Y0puQ05fdWdOUzlwSXNNdjkwemd4aUpiTV9CbjlISVRyVXpxZ1lTVVYza3pqS1JVZ25ncy1ibXNRSFBTWXptbDBTOGxnLUZqVEl2c1F2aFFZWGhad1pqMDV5Ni02NEUxTDdj?oc=5",
-   "time": "2026-12-28T14:45:13+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.bbc.com/persian/articles/c6lyykj3zr3mo?at_medium=RSS&at_campaign=rss",
-   "kind": "rss",
-   "src": "feeds.bbci.co.uk",
-   "text": "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟ — این یکی از دیرینه‌ترین رقابت‌ها و دشمنی‌های تاریخ معاصر است؛ قدرتمندترین کشور جهان در برابر جزیره‌ای با کمتر از ۱۰ میلیون نفر جمعیت. آمریکا و کوبا از زمان پیروزی انقلاب سوسیالیستی فیدل کاسترو در بیش از شش دهه پیش، در تقابل با یکدیگر بوده‌اند.",
-   "url": "https://www.bbc.com/persian/articles/c6lyykj3zr3mo?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-28T14:41:56+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlc4a0pERC11dUlsei1zd1l3VDZSRFZmVlBMYXk2RDdLR05JVXFBQUVqM0xmT0QyWTFvOC12aWVvR3IwY1ZuXzU0aWhoUF85Wmp4TzZKaGxhd1pKcGJSUUxLdzlkcEpNT3QzY2txN2l5bGphNm11M0xEOFZUUmJKSDRNTUpnX3JsRVNtRGVTZDI2dw?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’ - The Guardian — Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’  The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlc4a0pERC11dUlsei1zd1l3VDZSRFZmVlBMYXk2RDdLR05JVXFBQUVqM0xmT0QyWTFvOC12aWVvR3IwY1ZuXzU0aWhoUF85Wmp4TzZKaGxhd1pKcGJSUUxLdzlkcEpNT3QzY2txN2l5bGphNm11M0xEOFZUUmJKSDRNTUpnX3JsRVNtRGVTZDI2dw?oc=5",
-   "time": "2026-12-28T14:41:00+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Yemeni government forces advance in Taiz, Lahij: What’s the latest? — Yemen's government says it has bombed Houthi positions in Taiz, Lahij and Marib amid intense fighting.",
-   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
-   "time": "2026-12-28T14:40:10+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGk2M2VVOUNtdDRDX09UZWNZdmIyazFQQjlkalVMMjBZcjhwc3hzNFhPU0dGQ0dVR2pfTVRZYk1Oajd1aDdDbXhRd0dnMGU1cjBTdEFZV3dfZ1JlZFJYN2ZZNGIzQVNvUXp6ZWgwbElMSERLV3JyLXpRNTg5UDM0ZF9UT0tLODdVX2NaWEd6WEtMcUVEeFkxbjRQVXUyUDlkMlBPSnc2eVdDdw?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "12 killed in airstrike at Yemeni market, and other Mideast news - CP24 — 12 killed in airstrike at Yemeni market, and other Mideast news  CP24",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGk2M2VVOUNtdDRDX09UZWNZdmIyazFQQjlkalVMMjBZcjhwc3hzNFhPU0dGQ0dVR2pfTVRZYk1Oajd1aDdDbXhRd0dnMGU1cjBTdEFZV3dfZ1JlZFJYN2ZZNGIzQVNvUXp6ZWgwbElMSERLV3JyLXpRNTg5UDM0ZF9UT0tLODdVX2NaWEd6WEtMcUVEeFkxbjRQVXUyUDlkMlBPSnc2eVdDdw?oc=5",
-   "time": "2026-12-28T14:38:11+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220854",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🇮🇷🇨🇺 Iranian FM Araghchi expresses Tehran's solidarity with Cuba, condemning US military aggression and reaffirming support for the country's sovereignty and independence.\n\n@PressTV",
-   "url": "https://t.me/presstv/220854",
-   "time": "2026-12-28T14:38:01+00:00",
-   "keywords": [],
-   "emojis": [
-    "🇮🇷"
-   ],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Can Sudan’s war finally end in 2027? — Military calculations, foreign involvement and the struggle over post-war power will shape Sudan’s search for peace.",
-   "url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
-   "time": "2026-12-28T14:37:38+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:amitsegal/69131",
-   "kind": "tg",
-   "src": "amitsegal",
-   "text": "״יש אזרחים שהממשלה הזו כואבת להם באמת״ \n\nדברי יו״ר הכנסת כהנא במליאה",
-   "url": "https://t.me/amitsegal/69131",
-   "time": "2026-12-28T14:37:18+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMiogFBVV95cUxOdUF4NmZHWnptdVNmMk9McU9vdWVOMndfMHZjT0dUS3oxU253X2tRTlV0S2R1Z0JrdFdvbDBjdnFWTEdYV3d2WW9acGdIQ08tNzhLVzdocllZZzNwdExFTFZQeEFBcnJGOHRydEM1YWxZVHlhdDJjdW51RTRFM3c2ckdwS3dMTE5TaUtqYTE4LVRRLTdRazUyQ0E3bHV2MFRwWkE?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Israel facing an Iran that retains the capacity to influence the region’s future - Tehran Times — Israel facing an Iran that retains the capacity to influence the region’s future  Tehran Times",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdUF4NmZHWnptdVNmMk9McU9vdWVOMndfMHZjT0dUS3oxU253X2tRTlV0S2R1Z0JrdFdvbDBjdnFWTEdYV3d2WW9acGdIQ08tNzhLVzdocllZZzNwdExFTFZQeEFBcnJGOHRydEM1YWxZVHlhdDJjdW51RTRFM3c2ckdwS3dMTE5TaUtqYTE4LVRRLTdRazUyQ0E3bHV2MFRwWkE?oc=5",
-   "time": "2026-12-28T14:35:30+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMijAFBVV95cUxQel9FemtRQU03aUJZeFNzTm0xSl8zbGo1MlBpU1VKd0loQzJWeUpzTTlnNWhXWXR0YTNUZGF1NEV6TnZuSVlodzNXQVQzcVdkQ1dsQ1JYdlg5OW5qUHZLbHBtbFhaMktXNVNDVndOMkRUTThXLTVjUGI5NGUwRm9Hck1WVms0WFVwYkEwdg?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "US War on Iran, Day 304: Vance and Bessent Seek Talks With Tehran - EA WorldView — US War on Iran, Day 304: Vance and Bessent Seek Talks With Tehran  EA WorldView",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQel9FemtRQU03aUJZeFNzTm0xSl8zbGo1MlBpU1VKd0loQzJWeUpzTTlnNWhXWXR0YTNUZGF1NEV6TnZuSVlodzNXQVQzcVdkQ1dsQ1JYdlg5OW5qUHZLbHBtbFhaMktXNVNDVndOMkRUTThXLTVjUGI5NGUwRm9Hck1WVms0WFVwYkEwdg?oc=5",
-   "time": "2026-12-28T14:33:44+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "How months of oil blockades, rhetoric preceded the US strikes on Cuba — Trump warned Cuba repeatedly in 2026, calling it a 'failed state' and hinting at military action throughout the year.",
-   "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
-   "time": "2026-12-28T14:33:25+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:Alibk3/44212",
-   "kind": "tg",
-   "src": "alibk3",
-   "text": "ترامب:   سنرى ما إذا كنا سنشن مزيدا من الضربات العسكرية على كوبا.",
-   "url": "https://t.me/Alibk3/44212",
-   "time": "2026-12-28T14:32:46+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:bbcpersian/298850",
-   "kind": "tg",
-   "src": "bbcpersian",
-   "text": "⭕️سرخط خبرهای دو‌شنبه ۷ دی ۱۴۰۵\n@BBCPersian",
-   "url": "https://t.me/bbcpersian/298850",
-   "time": "2026-12-28T14:31:00+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
-   "kind": "rss",
-   "src": "news.google.com",
-   "text": "Oil prices steady, shaking off US strike on Cuba - Reuters — Oil prices steady, shaking off US strike on Cuba  Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
-   "time": "2026-12-28T14:28:05+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220853",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "“US lacks capacity to occupy Cuba despite airstrikes”\n\nTim Anderson says US airstrikes against Cuba are a provocation aimed at drawing a response from Havana, arguing that while Washington can bomb the island, it lacks the capacity to occupy it.\n\n@PressTV",
-   "url": "https://t.me/presstv/220853",
-   "time": "2026-12-28T14:27:45+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "‘No joy’: Russia steps up attacks on Ukrainians, economy — In 2026, civilians across Ukraine bore the brunt of intensifying attacks amid mounting economic woes.",
-   "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-   "time": "2026-12-28T14:25:55+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:warmonitors/47204",
-   "kind": "tg",
-   "src": "warmonitors",
-   "text": "⚡Trump to NBC: We'll see if we need more attacks against Cuba\n\n💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18",
-   "url": "https://t.me/warmonitors/47204",
-   "time": "2026-12-28T14:24:52+00:00",
-   "keywords": [
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:shin_persian/14849",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "Trey Yingst  @TreyYingst\n\nUS STRIKES ON CUBA. Here's what you should know.\n\nترجمه خودکار فارسی\n\nحملات آمریکا به کوبا. آنچه باید بدانید.\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/14849",
-   "time": "2026-12-28T14:21:18+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Sikh temple shooting in California leaves multiple injured — Six people have been injured after a shooting occurred at a Sikh temple in California’s San Joaquin County.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
-   "time": "2026-12-28T14:19:38+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220852",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "“The presidency is not a license to wage war on a whim”\n\nUS Senator Chuck Schumer condemns Trump's military strikes against Cuba, saying Congress was not consulted and no evidence was presented to justify the attack.\n\n@PressTV",
-   "url": "https://t.me/presstv/220852",
-   "time": "2026-12-28T14:18:20+00:00",
-   "keywords": [
-    "strike",
-    "attack"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:shin_persian/14845",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "↩️ Quoted tweet:\nFabian Hinz  @fab_hinz\n\nQuick analysis of the Cuban suicide drone design revealed by the US government. 1/9\n\n↩️ توییت نقل‌قول شده — برای پاسخ، پست زیر را ببینید.\n\nترجمه خودکار فارسی\n\nتحلیل کوتاهی از طراحی پهپاد انتحاری کوبا که دولت آمریکا از آن رونمایی کرده است. ۱/۹\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/14845",
-   "time": "2026-12-28T14:18:20+00:00",
-   "keywords": [
-    "پهپاد"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:shin_persian/14848",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "🔁 Quoting above tweet:\nShin  @hey_itsmyturn\n\n\"Cuban\" OWA UAV analysis thread ⬇️\n\nترجمه خودکار فارسی\n\nرشته‌توییت تحلیل پهپاد حمله یک‌طرفه «کوبایی» ⬇️\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/14848",
-   "time": "2026-12-28T14:18:20+00:00",
-   "keywords": [
-    "حمله",
-    "پهپاد"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:shin_persian/14844",
-   "kind": "tg",
-   "src": "shin_persian",
-   "text": "The White House  @WhiteHouse\n\nPresident Trump Hosts a Press Conference on Cuba, Dec. 28, 2026 https://x.com/i/broadcasts/2KoNNXjMjjEmaR\n\nترجمه خودکار فارسی\n\nرئیس‌جمهور ترامپ در ۲۸ دسامبر ۲۰۲۶ یک نشست خبری درباره کوبا برگزار می‌کند https://x.com/i/broadcasts/2KoNNXjMjjEmaR\n\n𝕏  ·  @shin_persian",
-   "url": "https://t.me/shin_persian/14844",
-   "time": "2026-12-28T14:16:10+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina — Protesters used an excavator to demolish an Awami League office in Bangladesh’s capital, Dhaka.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
-   "time": "2026-12-28T14:11:25+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.bbc.com/persian/articles/cmqxx9737r48o?at_medium=RSS&at_campaign=rss",
-   "kind": "rss",
-   "src": "feeds.bbci.co.uk",
-   "text": "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند — دونالد ترامپ، رئیس‌جمهور آمریکا، می‌گوید طرحی را که صادرات تراشه‌های هوش مصنوعی را محدودتر می‌کند، امضا نخواهد کرد. او این طرح را «غیرضروری» خواند، گفت که به رابطه آمریکا و چین «آسیب جدی» می‌زند و اجازه خواهد داد این طرح بدون امضای او پیش برود.",
-   "url": "https://www.bbc.com/persian/articles/cmqxx9737r48o?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-28T14:11:17+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "rss:https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
-   "kind": "rss",
-   "src": "www.aljazeera.com",
-   "text": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile — Ousted leader facing a death sentence says she will 'try again next month' after she was refused entry to Bangladesh.",
-   "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
-   "time": "2026-12-28T14:06:41+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:Alibk3/44211",
-   "kind": "tg",
-   "src": "alibk3",
-   "text": "وزير خارجية كوبا:   نحذر من أن كوبا سترد عسكريا على أي عدوان وندعو إلى التعبئة للدفاع عن السلام",
-   "url": "https://t.me/Alibk3/44211",
-   "time": "2026-12-28T14:06:20+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220851",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🔴 Iran’s Foreign Ministry spokesman dismisses the leak of a US message proposing direct negotiations as part of Washington’s psychological warfare\n\n@PressTV",
-   "url": "https://t.me/presstv/220851",
-   "time": "2026-12-28T14:05:01+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:Alibk3/44210",
-   "kind": "tg",
-   "src": "alibk3",
-   "text": "ترامب: \n\nسنرى ما إذا كنا سنشن مزيدا من الضربات العسكرية على كوبا.",
-   "url": "https://t.me/Alibk3/44210",
-   "time": "2026-12-28T14:02:16+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:abualiexpress/136052",
-   "kind": "tg",
-   "src": "abualiexpress",
-   "text": "יש לכם נכס? זה בשבילכם\n\nאני אוריאל לוי, יועץ מימון ומילואימניק.\n\nבניתי הדרכה חינמית בזום לבעלי נכסים: איך להפוך חלק מהבית לכסף זמין,\nבלי למכור אותו. אסביר גם כמה זה עולה ולמי זה לא מתאים.\n\nיום שלישי, 29.12, בשעה 20:30\nלהרשמה להדרכת כמה כסף יש לך מתחת לבלטות: https://bit.ly/uriel-abuali\n\nתעבירו לחברים שיש להם נכס, ויהנו מעוד 500 אלף ש\"ח בעו\"ש",
-   "url": "https://t.me/abualiexpress/136052",
-   "time": "2026-12-28T14:01:07+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:abualiexpress/136051",
-   "kind": "tg",
-   "src": "abualiexpress",
-   "text": "°תוכן שיווקי",
-   "url": "https://t.me/abualiexpress/136051",
-   "time": "2026-12-28T14:00:27+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:presstv/220850",
-   "kind": "tg",
-   "src": "presstv",
-   "text": "🇮🇷🛢 Iran has successfully installed the 2,300-ton Q4 accommodation platform at the Rashadat oil field in the Persian Gulf, as part of a development project aimed at boosting the field’s daily oil production from 8,000 to 35,000 barrels using domestic engineering expertise.\n\n@PressTV",
-   "url": "https://t.me/presstv/220850",
-   "time": "2026-12-28T13:55:37+00:00",
-   "keywords": [],
-   "emojis": [
-    "🇮🇷"
-   ],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:Alibk3/44209",
-   "kind": "tg",
-   "src": "alibk3",
-   "text": "مجلس الدفاع الوطني في كوبا يعقد اجتماعًا على إثر الضربات الأميركية التي استهدفت هافانا.",
-   "url": "https://t.me/Alibk3/44209",
-   "time": "2026-12-28T13:53:18+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:warmonitors/47203",
-   "kind": "tg",
-   "src": "warmonitors",
-   "text": "⚡Al-Mayadeen correspondent: A woman was killed by Israeli occupation forces in the Al-Bayouk neighborhood of Khan Younis city, southern Gaza Strip.\n\n💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18",
-   "url": "https://t.me/warmonitors/47203",
-   "time": "2026-12-28T13:49:53+00:00",
-   "keywords": [],
-   "emojis": [],
-   "alert": false,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:warmonitors/47202",
-   "kind": "tg",
-   "src": "warmonitors",
-   "text": "⚡Trump to Fox News: The strike on Cuba was limited\n\n💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18",
-   "url": "https://t.me/warmonitors/47202",
-   "time": "2026-12-28T13:49:51+00:00",
-   "keywords": [
-    "strike"
-   ],
-   "emojis": [],
-   "alert": true,
-   "collected": "2026-12-28T16:16:37.510813+00:00"
-  },
-  {
-   "id": "tg:amitsegal/69130",
-   "kind": "tg",
-   "src": "amitsegal",
-   "text": "היו ימים",
-   "url": "https://t.me/amitsegal/69130",
-   "time": "2026-12-28T13:48:41+00:00",
    "keywords": [],
    "emojis": [],
    "alert": false,
