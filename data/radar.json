@@ -1,15 +1,8 @@
 {
-  "updated": "2027-01-01T23:44:58Z",
+  "updated": "2027-01-02T06:31:15Z",
   "http": {
     "serie_0": {
       "timestamps": [
-        "2026-12-25T23:00:00Z",
-        "2026-12-26T00:00:00Z",
-        "2026-12-26T01:00:00Z",
-        "2026-12-26T02:00:00Z",
-        "2026-12-26T03:00:00Z",
-        "2026-12-26T04:00:00Z",
-        "2026-12-26T05:00:00Z",
         "2026-12-26T06:00:00Z",
         "2026-12-26T07:00:00Z",
         "2026-12-26T08:00:00Z",
@@ -170,16 +163,15 @@
         "2027-01-01T19:00:00Z",
         "2027-01-01T20:00:00Z",
         "2027-01-01T21:00:00Z",
-        "2027-01-01T22:00:00Z"
+        "2027-01-01T22:00:00Z",
+        "2027-01-01T23:00:00Z",
+        "2027-01-02T00:00:00Z",
+        "2027-01-02T01:00:00Z",
+        "2027-01-02T02:00:00Z",
+        "2027-01-02T03:00:00Z",
+        "2027-01-02T04:00:00Z"
       ],
       "values": [
-        "0.292296",
-        "0.220233",
-        "0.185094",
-        "0.206314",
-        "0.257513",
-        "0.357741",
-        "0.435767",
         "0.508365",
         "0.535028",
         "0.560486",
@@ -340,23 +332,40 @@
         "0.836736",
         "0.784139",
         "0.675777",
-        "0.641754"
+        "0.642036",
+        "0.445254",
+        "0.046262",
+        "0.023124",
+        "0.019525",
+        "0.019555",
+        "0.009577"
       ]
     },
     "meta": {
       "dateRange": [
         {
-          "startTime": "2026-12-25T23:00:00Z",
-          "endTime": "2027-01-01T23:00:00Z"
+          "startTime": "2026-12-26T06:00:00Z",
+          "endTime": "2027-01-02T06:00:00Z"
         }
       ],
       "confidenceInfo": {
         "level": null,
-        "annotations": []
+        "annotations": [
+          {
+            "dataSource": "ALL",
+            "startDate": "2027-01-01T23:15:15Z",
+            "endDate": null,
+            "eventType": "OUTAGE",
+            "description": "Reports of government directed shutdown coinciding with reports of US-Israeli attacks",
+            "linkedUrl": "https://x.com/CloudflareRadar/status/2139171690005270926",
+            "isInstantaneous": false,
+            "tags": []
+          }
+        ]
       },
       "normalization": "MIN0_MAX",
       "aggInterval": "ONE_HOUR",
-      "lastUpdated": "2027-01-01T23:05:00Z",
+      "lastUpdated": "2027-01-02T05:50:00Z",
       "units": [
         {
           "name": "*",
@@ -368,13 +377,6 @@
   "netflows": {
     "serie_0": {
       "timestamps": [
-        "2026-12-25T23:00:00Z",
-        "2026-12-26T00:00:00Z",
-        "2026-12-26T01:00:00Z",
-        "2026-12-26T02:00:00Z",
-        "2026-12-26T03:00:00Z",
-        "2026-12-26T04:00:00Z",
-        "2026-12-26T05:00:00Z",
         "2026-12-26T06:00:00Z",
         "2026-12-26T07:00:00Z",
         "2026-12-26T08:00:00Z",
@@ -534,16 +536,16 @@
         "2027-01-01T18:00:00Z",
         "2027-01-01T19:00:00Z",
         "2027-01-01T20:00:00Z",
-        "2027-01-01T21:00:00Z"
+        "2027-01-01T21:00:00Z",
+        "2027-01-01T22:00:00Z",
+        "2027-01-01T23:00:00Z",
+        "2027-01-02T00:00:00Z",
+        "2027-01-02T01:00:00Z",
+        "2027-01-02T02:00:00Z",
+        "2027-01-02T03:00:00Z",
+        "2027-01-02T04:00:00Z"
       ],
       "values": [
-        "0.311509",
-        "0.212988",
-        "0.15738",
-        "0.146203",
-        "0.173132",
-        "0.230246",
-        "0.267576",
         "0.293197",
         "0.31135",
         "0.331312",
@@ -703,23 +705,41 @@
         "0.969223",
         "0.977472",
         "0.997233",
-        "0.974597"
+        "0.974597",
+        "0.839431",
+        "0.626153",
+        "0.057128",
+        "0.01581",
+        "0.011779",
+        "0.01075",
+        "0.010155"
       ]
     },
     "meta": {
       "dateRange": [
         {
-          "startTime": "2026-12-25T23:00:00Z",
-          "endTime": "2027-01-01T23:00:00Z"
+          "startTime": "2026-12-26T06:00:00Z",
+          "endTime": "2027-01-02T06:00:00Z"
         }
       ],
       "confidenceInfo": {
         "level": 5,
-        "annotations": []
+        "annotations": [
+          {
+            "dataSource": "ALL",
+            "startDate": "2027-01-01T23:15:15Z",
+            "endDate": null,
+            "eventType": "OUTAGE",
+            "description": "Reports of government directed shutdown coinciding with reports of US-Israeli attacks",
+            "linkedUrl": "https://x.com/CloudflareRadar/status/2139171690005270926",
+            "isInstantaneous": false,
+            "tags": []
+          }
+        ]
       },
       "normalization": "MIN0_MAX",
       "aggInterval": "ONE_HOUR",
-      "lastUpdated": "2027-01-01T22:15:00Z",
+      "lastUpdated": "2027-01-02T05:00:00Z",
       "units": [
         {
           "name": "*",
@@ -729,6 +749,121 @@
     }
   },
   "outages": {
-    "annotations": []
+    "annotations": [
+      {
+        "id": "1763",
+        "dataSource": "ALL",
+        "description": "Reports of government directed shutdown coinciding with reports of US-Israeli attacks",
+        "tags": [],
+        "scope": null,
+        "startDate": "2027-01-01T23:15:15Z",
+        "endDate": null,
+        "locations": [
+          "IR"
+        ],
+        "asns": [
+          197207,
+          206065,
+          44244,
+          50810,
+          58224
+        ],
+        "geoIds": [],
+        "origins": [],
+        "entities": [
+          {
+            "entityType": "LOCATION",
+            "entityValue": "IR",
+            "entityName": "Iran",
+            "entityLocation": null
+          },
+          {
+            "entityType": "AS",
+            "entityValue": "197207",
+            "entityName": "MCCI-AS",
+            "entityLocation": "IR"
+          },
+          {
+            "entityType": "AS",
+            "entityValue": "206065",
+            "entityName": "FDI",
+            "entityLocation": "IR"
+          },
+          {
+            "entityType": "AS",
+            "entityValue": "44244",
+            "entityName": "IranCell-AS",
+            "entityLocation": "IR"
+          },
+          {
+            "entityType": "AS",
+            "entityValue": "50810",
+            "entityName": "Mobinnet-AS",
+            "entityLocation": "IR"
+          },
+          {
+            "entityType": "AS",
+            "entityValue": "58224",
+            "entityName": "TCI",
+            "entityLocation": "IR"
+          }
+        ],
+        "eventType": "OUTAGE",
+        "linkedUrl": "https://x.com/CloudflareRadar/status/2139171690005270926",
+        "asnsDetails": [
+          {
+            "asn": "197207",
+            "name": "MCCI-AS",
+            "location": {
+              "code": "IR",
+              "name": "Iran"
+            }
+          },
+          {
+            "asn": "206065",
+            "name": "FDI",
+            "location": {
+              "code": "IR",
+              "name": "Iran"
+            }
+          },
+          {
+            "asn": "44244",
+            "name": "IranCell-AS",
+            "location": {
+              "code": "IR",
+              "name": "Iran"
+            }
+          },
+          {
+            "asn": "50810",
+            "name": "Mobinnet-AS",
+            "location": {
+              "code": "IR",
+              "name": "Iran"
+            }
+          },
+          {
+            "asn": "58224",
+            "name": "TCI",
+            "location": {
+              "code": "IR",
+              "name": "Iran"
+            }
+          }
+        ],
+        "locationsDetails": [
+          {
+            "name": "Iran",
+            "code": "IR"
+          }
+        ],
+        "originsDetails": [],
+        "outage": {
+          "outageCause": "GOVERNMENT_DIRECTED",
+          "outageType": "NATIONWIDE"
+        }
+      }
+    ]
   }
 }
